@@ -5091,17 +5091,38 @@ function initReveals(){
 
 document.addEventListener('DOMContentLoaded',()=>{
   applySvcDetailHeroPhotos();
-  // Auto-detect browser language (URL path wins for /{lang}/blog/…, /{lang}/svcN/)
+  // URL locale wins on /pl|/en|/ru|/uk/… — browser auto-detect only on bare /
 var route0 = parsePathToPage();
-var list = (typeof navigator.languages !== 'undefined' && navigator.languages && navigator.languages.length) ? Array.prototype.slice.call(navigator.languages) : [navigator.language || navigator.userLanguage || 'en'];
-var detectedLang = 'en';
-for (var ri = 0; ri < list.length; ri++) {
-  var userLang = String(list[ri] || '').toLowerCase();
-  if (userLang.startsWith('ru')) { detectedLang = 'ru'; break; }
-  if (userLang.startsWith('uk') || userLang.startsWith('ua')) { detectedLang = 'ua'; break; }
-  if (userLang.startsWith('pl')) { detectedLang = 'pl'; break; }
+var urlLangSeg = (function(){
+  try{
+    if(location.protocol==='file:') return null;
+    var parts=new URL(location.href).pathname.split('/').filter(Boolean);
+    if(parts.length&&parts[parts.length-1].toLowerCase()==='index.html') parts.pop();
+    if(!parts.length) return null;
+    if(parts[0]==='ua') parts[0]='uk';
+    return /^(pl|en|ru|uk)$/.test(parts[0]) ? parts[0] : null;
+  }catch(e){ return null; }
+})();
+var startLang;
+if(urlLangSeg){
+  startLang = urlLangSeg === 'uk' ? 'ua' : urlLangSeg;
+}else{
+  var list = (typeof navigator.languages !== 'undefined' && navigator.languages && navigator.languages.length) ? Array.prototype.slice.call(navigator.languages) : [navigator.language || navigator.userLanguage || 'pl'];
+  var detectedLang = 'pl';
+  for (var ri = 0; ri < list.length; ri++) {
+    var userLang = String(list[ri] || '').toLowerCase();
+    if (userLang.startsWith('uk') || userLang.startsWith('ua')) { detectedLang = 'ua'; break; }
+  }
+  if(detectedLang==='pl'){
+    for (var rj = 0; rj < list.length; rj++) {
+      var u2 = String(list[rj] || '').toLowerCase();
+      if (u2.startsWith('ru')) { detectedLang = 'ru'; break; }
+      if (u2.startsWith('pl')) { detectedLang = 'pl'; break; }
+      if (u2.startsWith('en')) { detectedLang = 'en'; break; }
+    }
+  }
+  startLang = detectedLang;
 }
-var startLang = route0 ? (route0.langSeg === 'uk' ? 'ua' : route0.langSeg) : detectedLang;
 SL(startLang);
   var _svcHome=document.getElementById('svc-grid-home');
   if(_svcHome) _svcHome.innerHTML=SVCS.map(function(s){return buildSvcCard(s,'home');}).join('');

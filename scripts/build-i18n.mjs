@@ -250,17 +250,38 @@ const LOCALES = {
   },
 };
 
-const AUTO_DETECT_SNIPPET = `  // Auto-detect browser language (URL path wins for /{lang}/blog/…, /{lang}/svcN/)
+const AUTO_DETECT_SNIPPET = `  // URL locale wins on /pl|/en|/ru|/uk/… — browser auto-detect only on bare /
 var route0 = parsePathToPage();
-var list = (typeof navigator.languages !== 'undefined' && navigator.languages && navigator.languages.length) ? Array.prototype.slice.call(navigator.languages) : [navigator.language || navigator.userLanguage || 'en'];
-var detectedLang = 'en';
-for (var ri = 0; ri < list.length; ri++) {
-  var userLang = String(list[ri] || '').toLowerCase();
-  if (userLang.startsWith('ru')) { detectedLang = 'ru'; break; }
-  if (userLang.startsWith('uk') || userLang.startsWith('ua')) { detectedLang = 'ua'; break; }
-  if (userLang.startsWith('pl')) { detectedLang = 'pl'; break; }
+var urlLangSeg = (function(){
+  try{
+    if(location.protocol==='file:') return null;
+    var parts=new URL(location.href).pathname.split('/').filter(Boolean);
+    if(parts.length&&parts[parts.length-1].toLowerCase()==='index.html') parts.pop();
+    if(!parts.length) return null;
+    if(parts[0]==='ua') parts[0]='uk';
+    return /^(pl|en|ru|uk)$/.test(parts[0]) ? parts[0] : null;
+  }catch(e){ return null; }
+})();
+var startLang;
+if(urlLangSeg){
+  startLang = urlLangSeg === 'uk' ? 'ua' : urlLangSeg;
+}else{
+  var list = (typeof navigator.languages !== 'undefined' && navigator.languages && navigator.languages.length) ? Array.prototype.slice.call(navigator.languages) : [navigator.language || navigator.userLanguage || 'pl'];
+  var detectedLang = 'pl';
+  for (var ri = 0; ri < list.length; ri++) {
+    var userLang = String(list[ri] || '').toLowerCase();
+    if (userLang.startsWith('uk') || userLang.startsWith('ua')) { detectedLang = 'ua'; break; }
+  }
+  if(detectedLang==='pl'){
+    for (var rj = 0; rj < list.length; rj++) {
+      var u2 = String(list[rj] || '').toLowerCase();
+      if (u2.startsWith('ru')) { detectedLang = 'ru'; break; }
+      if (u2.startsWith('pl')) { detectedLang = 'pl'; break; }
+      if (u2.startsWith('en')) { detectedLang = 'en'; break; }
+    }
+  }
+  startLang = detectedLang;
 }
-var startLang = route0 ? (route0.langSeg === 'uk' ? 'ua' : route0.langSeg) : detectedLang;
 SL(startLang);
   var _svcHome=document.getElementById('svc-grid-home');
   if(_svcHome) _svcHome.innerHTML=SVCS.map(function(s){return buildSvcCard(s,'home');}).join('');
@@ -623,34 +644,12 @@ function seoMetaForTail(raw, localePathSeg, tail) {
 
   if (trimmed === 'dzielnice') {
     const meta = getDistrictsIndexSeoMeta(langCl);
-    return {
-      title: seoPageTitle(meta.title),
-      desc: truncSeoDesc(meta.desc),
-      kw:
-        langCl === 'ru'
-          ? 'районы варшавы, помощь на дороге район, пригороды варшава, INNSER'
-          : langCl === 'ua'
-            ? 'райони варшави, допомога на дорозі район, передмістя варшава, INNSER'
-            : langCl === 'en'
-              ? 'warsaw districts, roadside assistance district, suburbs warsaw, INNSER'
-              : 'dzielnice warszawa, pomoc drogowa dzielnica, okolice warszawy, INNSER',
-    };
+    return { title: seoPageTitle(meta.title), desc: truncSeoDesc(meta.desc), kw: null };
   }
 
   if (trimmed === 'trasy') {
     const meta = getRoadsIndexSeoMeta(langCl);
-    return {
-      title: seoPageTitle(meta.title),
-      desc: truncSeoDesc(meta.desc),
-      kw:
-        langCl === 'ru'
-          ? 'трассы варшава, помощь на трассе, A2 S7 S8, INNSER'
-          : langCl === 'ua'
-            ? 'траси варшава, допомога на трасі, A2 S7 S8, INNSER'
-            : langCl === 'en'
-              ? 'warsaw highways, roadside assistance motorway, A2 S7 S8, INNSER'
-              : 'trasy warszawa, pomoc drogowa autostrada, A2 S7 S8, INNSER',
-    };
+    return { title: seoPageTitle(meta.title), desc: truncSeoDesc(meta.desc), kw: null };
   }
 
   if (trimmed === PRIVACY_PAGE_TAIL) {
@@ -664,22 +663,14 @@ function seoMetaForTail(raw, localePathSeg, tail) {
   if (distM) {
     const meta = getDistrictSeoMeta(langCl, distM[1]);
     if (!meta) return null;
-    return {
-      title: seoPageTitle(meta.title),
-      desc: truncSeoDesc(meta.desc),
-      kw: meta.kw || null,
-    };
+    return { title: seoPageTitle(meta.title), desc: truncSeoDesc(meta.desc), kw: null };
   }
 
   const roadM = /^trasy\/([a-z0-9-]+)$/.exec(trimmed);
   if (roadM) {
     const meta = getRoadSeoMeta(langCl, roadM[1]);
     if (!meta) return null;
-    return {
-      title: seoPageTitle(meta.title),
-      desc: truncSeoDesc(meta.desc),
-      kw: meta.kw || null,
-    };
+    return { title: seoPageTitle(meta.title), desc: truncSeoDesc(meta.desc), kw: null };
   }
 
   return null;
@@ -1398,7 +1389,8 @@ function bakeLocaleImgAlts(html, langCl) {
 }
 
 function writeRootRedirect() {
-  // Fallback only: Vercel/Netlify should 301 / → /pl/ before this file is served.
+  // Fallback when Edge Middleware is unavailable (e.g. local/static). Vercel uses middleware.js for `/`.
+  // Browser detect only here; uk/ua before ru. Locale URLs must never use this page.
   const ogImg = `${SITE}${OG_IMAGE_PATH}`;
   const redirectHtml = `<!DOCTYPE html>
 <html lang="pl">
@@ -1412,8 +1404,16 @@ ${hreflangBlock(`${SITE}/pl/`, `${SITE}/pl/`)}
 <meta property="og:url" content="${SITE}/pl/">
 <meta property="og:image" content="${ogImg}">
 <link rel="alternate" hreflang="x-default" href="${SITE}/pl/">
-<meta http-equiv="refresh" content="0;url=/pl/">
-<script>location.replace('/pl/');</script>
+<script>
+(function(){
+  var list=(typeof navigator.languages!=='undefined'&&navigator.languages&&navigator.languages.length)?Array.prototype.slice.call(navigator.languages):[navigator.language||navigator.userLanguage||'pl'];
+  var dest='pl';
+  var i,L;
+  for(i=0;i<list.length;i++){L=String(list[i]||'').toLowerCase();if(L.indexOf('uk')===0||L.indexOf('ua')===0){dest='uk';break;}}
+  if(dest==='pl'){for(i=0;i<list.length;i++){L=String(list[i]||'').toLowerCase();if(L.indexOf('ru')===0){dest='ru';break;}if(L.indexOf('pl')===0){dest='pl';break;}if(L.indexOf('en')===0){dest='en';break;}}}
+  location.replace('/'+dest+'/');
+})();
+</script>
 </head>
 <body>
 <p><a href="/pl/">INNSER — Pomoc Drogowa Warszawa</a></p>
@@ -1702,7 +1702,7 @@ function writeNetlifyRedirects(html) {
   // Brand apex → www (permanent)
   lines.push(`https://${PRIMARY_APEX_HOST}/*  ${SITE}/:splat  301!`);
   lines.push(`https://${PRIMARY_APEX_HOST}/  ${SITE}/  301!`);
-  // Netlify has no Vercel middleware — hard 301 to PL home (Vercel uses middleware.js instead).
+  // Netlify has no Edge Middleware — 301 / → /pl/ (x-default). On Vercel, middleware.js negotiates / only (uk before ru); locale URLs are never rewritten by Accept-Language.
   lines.push(`/  /pl/  301`);
   // Кореневий /favicon.ico у dist (copyRootFaviconIco); для Netlify — рядки 200! вище.
   // Legacy /ua → canonical /uk/ (hreflang uk). Absolute URL + trailing slash = один 301 (без /ua/→/uk→/uk/).

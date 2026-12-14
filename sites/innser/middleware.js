@@ -3,6 +3,9 @@
  * - Crawlers → 301 /pl/ (x-default)
  * - Humans → 302 by cookie `innser_lang`, else Accept-Language, else /pl/
  *
+ * Locale URLs (/pl/, /ru/, /uk/, /en/…) are NOT matched — URL language wins.
+ * uk-* / ua-* Accept-Language must map to /uk/ (checked before ru).
+ *
  * Must NOT be overridden by vercel.json `/` → `/pl/` (redirects run before middleware).
  */
 export const config = {
@@ -23,9 +26,12 @@ function localeFromCookie(cookieHeader) {
 function localeFromAcceptLanguage(header) {
   if (!header) return null;
   const tags = header.split(',').map((s) => s.trim().split(';')[0].toLowerCase());
+  // uk/ua before ru — bilingual UA browsers often list ru too
+  for (const nav of tags) {
+    if (nav.startsWith('uk') || nav.startsWith('ua')) return 'uk';
+  }
   for (const nav of tags) {
     if (nav.startsWith('ru')) return 'ru';
-    if (nav.startsWith('uk') || nav.startsWith('ua')) return 'uk';
     if (nav.startsWith('pl')) return 'pl';
     if (nav.startsWith('en')) return 'en';
   }
