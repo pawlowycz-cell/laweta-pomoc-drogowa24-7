@@ -7615,5 +7615,15 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="foot-bot"><span><span id="admin-trigger" style="cursor:default;">© 2024-2026 INNSER Pomoc Drogowa Warszawa.</span> <span data-t="foot_rights">Wszelkie prawa zastrzeżone.</span></span><span data-t="foot_line">Pomoc drogowa Warszawa | Holowanie | Laweta 24h</span></div>
 </div></footer>
 
+<script>
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  if (t && t.nodeType !== 1) t = t.parentElement;
+  var a = t && t.closest && t.closest('a[href*="wa.me"], a[href*="whatsapp"], a[href*="t.me"], a[href^="viber:"]');
+  if (a && typeof gtag === 'function') {
+    gtag('event', 'conversion', {'send_to': 'AW-11471366950/F7yECNHTrbYaEKbW_N0q'});
+  }
+});
+</script>
 </body>
 </html>
