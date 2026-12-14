@@ -7,7 +7,7 @@ alwaysApply: true
 
 - On `/pl/`, `/en/`, `/ru/`, `/uk/` (and deeper paths) **never** switch UI language from `navigator` / `Accept-Language`. Language comes from the URL.
 - Browser / Accept-Language auto-detect is **only** for bare `/`.
-- Prefer **uk / ua before ru** when detecting (Ukrainian browsers must go to `/uk/`, not `/ru/).
+- Prefer **uk / ua before ru** when detecting (Ukrainian browsers must go to `/uk/`, not `/ru/`).
 - Vercel: `sites/innser/middleware.js` (`matcher: '/'` only). Do not add vercel.json `/` → `/pl/` (blocks middleware).
 - Client fallback lives in `innser-v6.html` init + `writeRootRedirect()` in `scripts/build-i18n.mjs`; keep `AUTO_DETECT_SNIPPET` in sync with `fixedLangSnippet` replacement.
 - Manual switcher `goLang()` may change locale (user action) and rewrite the path prefix.
