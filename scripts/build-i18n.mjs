@@ -331,7 +331,7 @@ function extractTranslationField(raw, langCl, field) {
   }
   const chunk = raw.slice(start, end);
   const esc = field.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const re = new RegExp(`${esc}:"((?:\\\\.|[^"\\\\])*)"`);
+  const re = new RegExp(`(?:^|[^A-Za-z0-9_])${esc}:"((?:\\\\.|[^"\\\\])*)"`);
   const m = chunk.match(re);
   if (!m) return null;
   return m[1]
@@ -388,6 +388,73 @@ function bakeDataTTranslations(html, raw, langCl) {
     out = replaceDataTContent(out, key, decodeJsTranslation(val));
   }
   return out;
+}
+
+/** Static aria-label for data-t-aria, so call buttons are in the page language before JS. */
+function bakeDataTAria(html, raw, langCl) {
+  return html.replace(
+    /<([a-zA-Z0-9-]+)(\s[^>]*\bdata-t-aria="([^"]+)"[^>]*)>/g,
+    (full, tag, attrs, key) => {
+      const val = extractTranslationField(raw, langCl, key);
+      if (val == null) return full;
+      const text = escHtmlAttr(decodeJsTranslation(val));
+      let next = attrs;
+      if (/\baria-label="/.test(next)) {
+        next = next.replace(/\baria-label="[^"]*"/, `aria-label="${text}"`);
+      } else {
+        next += ` aria-label="${text}"`;
+      }
+      return `<${tag}${next}>`;
+    }
+  );
+}
+
+/** Language switcher is a real link to the same page in the other locale. */
+function patchLangSwitcher(html, pathSeg, tail) {
+  const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
+  const suffix = trimmed ? `${trimmed}/` : '';
+  const idToSeg = { pl: 'pl', en: 'en', ru: 'ru', ua: 'uk' };
+  return html.replace(
+    /<a class="lb(?: on)?" href="\/(?:pl|en|ru|uk)\/[^"]*" id="lb-(pl|en|ru|ua)"/g,
+    (_full, id) => {
+      const seg = idToSeg[id];
+      const on = seg === pathSeg ? ' on' : '';
+      return `<a class="lb${on}" href="/${seg}/${suffix}" id="lb-${id}"`;
+    }
+  );
+}
+
+/** District/road article + gallery photos: only on the page that renders them. */
+function stripGeoScripts(html, pathSeg) {
+  return html.replace(
+    new RegExp(`<script src="/assets/geo/${pathSeg}/[^"]+\\.js" defer></script>`, 'g'),
+    ''
+  );
+}
+
+function injectGeoScripts(html, pathSeg, tail) {
+  const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
+  const srcs = [];
+  const needsPlaces =
+    trimmed === '' ||
+    trimmed === 'dzielnice' ||
+    trimmed.startsWith('dzielnice/') ||
+    trimmed === 'trasy' ||
+    trimmed.startsWith('trasy/');
+  if (needsPlaces) srcs.push(`/assets/geo/${pathSeg}/places.js`);
+  let m;
+  if ((m = /^dzielnice\/([a-z0-9-]+)$/.exec(trimmed))) {
+    srcs.push(`/assets/geo/${pathSeg}/dzielnice/${m[1]}.js`);
+    srcs.push(`/assets/geo/${pathSeg}/gallery.js`);
+  } else if ((m = /^trasy\/([a-z0-9-]+)$/.exec(trimmed))) {
+    srcs.push(`/assets/geo/${pathSeg}/trasy/${m[1]}.js`);
+    srcs.push(`/assets/geo/${pathSeg}/gallery.js`);
+  }
+  if (!srcs.length) return html;
+  const tag = `<script src="/assets/innser-app-${pathSeg}.js" defer></script>`;
+  if (!html.includes(tag)) throw new Error('app tag missing for geo inject: ' + pathSeg);
+  const extra = srcs.map((s) => `<script src="${s}" defer></script>`).join('');
+  return html.replace(tag, tag + extra);
 }
 
 const LOCAL_BUSINESS_SCHEMA = {
@@ -1229,6 +1296,9 @@ function writeDeepRouteHtmlCopies(raw) {
         html = injectStaticSvcGrids(html, extract, langCl, seg);
       }
       html = bakeGoogleReviewsForPage(html, langCl, keepId || 'home', tail);
+      html = patchLangSwitcher(html, seg, tail);
+      html = stripGeoScripts(html, seg);
+      html = injectGeoScripts(html, seg, tail);
       fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
       n++;
     }
@@ -1326,6 +1396,7 @@ function buildLocaleHtml(raw, key) {
 
   const langCl = L.cl;
   html = bakeDataTTranslations(html, raw, langCl);
+  html = bakeDataTAria(html, raw, langCl);
   html = patchLocalBusinessSchema(html, langCl);
   html = injectFaqJsonLd(html, raw, langCl);
   html = injectHowToOrderJsonLd(html, raw, langCl);
@@ -1355,6 +1426,8 @@ function buildLocaleHtml(raw, key) {
   html = html.replace(/\s*<meta name="keywords" content="[^"]*">/g, '');
   html = externalizeMainCss(html);
   html = externalizeHeavyScripts(html, langCl, L.pathSeg);
+  html = patchLangSwitcher(html, L.pathSeg, '');
+  html = injectGeoScripts(html, L.pathSeg, '');
 
   return html;
 }
@@ -1369,6 +1442,7 @@ const EXTERNAL_APP_JS = new Map();
 let EXTERNAL_UI_JS = null;
 const EXTERNAL_UI_EXTRA = new Map();
 let EXTERNAL_CSS = null;
+const EXTERNAL_GEO_JS = new Map();
 
 function externalizeMainCss(html) {
   const open = html.indexOf('<style>');
@@ -1446,6 +1520,114 @@ function cutScript(html, openExact) {
   return { open, closeEnd: close + '</script>'.length, code };
 }
 
+function matchDelim(src, openIdx, open, close) {
+  if (src[openIdx] !== open) throw new Error('expected ' + open + ' at ' + openIdx);
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  for (let i = openIdx; i < src.length; i++) {
+    const ch = src[i];
+    if (inStr) {
+      if (esc) {
+        esc = false;
+        continue;
+      }
+      if (ch === '\\') {
+        esc = true;
+        continue;
+      }
+      if (ch === '"') inStr = false;
+      continue;
+    }
+    if (ch === '"') {
+      inStr = true;
+      continue;
+    }
+    if (ch === open) depth++;
+    else if (ch === close) {
+      depth--;
+      if (depth === 0) return i;
+    }
+  }
+  throw new Error('unclosed ' + open);
+}
+
+function takeRuntimeAssignment(code, varName) {
+  const needle = `var ${varName}=`;
+  const start = code.indexOf(needle);
+  if (start < 0) throw new Error('missing var ' + varName);
+  const i = start + needle.length;
+  const open = code[i];
+  const close = open === '{' ? '}' : open === '[' ? ']' : '';
+  if (!close) throw new Error(varName + ' is not a JSON literal');
+  const endBrace = matchDelim(code, i, open, close);
+  let end = endBrace + 1;
+  if (code[end] === ';') end++;
+  const json = code.slice(i, endBrace + 1);
+  const empty = open === '{' ? '{}' : '[]';
+  return {
+    code: code.slice(0, start) + `var ${varName}=${empty};` + code.slice(end),
+    json,
+  };
+}
+
+/** District articles, road articles and landing photos leave the shared app script. */
+function splitGeoFromApp(appCode, langCl, pathSeg) {
+  let code = appCode;
+  const districts = takeRuntimeAssignment(code, 'DISTRICTS');
+  code = districts.code;
+  const roadsList = takeRuntimeAssignment(code, 'ROADS');
+  code = roadsList.code;
+  EXTERNAL_GEO_JS.set(
+    `geo/${pathSeg}/places.js`,
+    `DISTRICTS=${districts.json};\nROADS=${roadsList.json};\n`
+  );
+  const district = takeRuntimeAssignment(code, 'DISTRICT_RICH');
+  code = district.code;
+  const road = takeRuntimeAssignment(code, 'ROAD_RICH');
+  code = road.code;
+  const gallery = takeRuntimeAssignment(code, 'LANDING_GALLERY');
+  code = gallery.code;
+  const rich = JSON.parse(district.json);
+  const roads = JSON.parse(road.json);
+  const gal = JSON.parse(gallery.json);
+  for (const slug of Object.keys(rich)) {
+    const block = rich[slug];
+    const text = block && (block[langCl] || block.pl);
+    if (!text) continue;
+    EXTERNAL_GEO_JS.set(
+      `geo/${pathSeg}/dzielnice/${slug}.js`,
+      `DISTRICT_RICH[${JSON.stringify(slug)}]=${JSON.stringify({ [langCl]: text })};\n`
+    );
+  }
+  for (const slug of Object.keys(roads)) {
+    const block = roads[slug];
+    const text = block && (block[langCl] || block.pl);
+    if (!text) continue;
+    EXTERNAL_GEO_JS.set(
+      `geo/${pathSeg}/trasy/${slug}.js`,
+      `ROAD_RICH[${JSON.stringify(slug)}]=${JSON.stringify({ [langCl]: text })};\n`
+    );
+  }
+  const slimGal = gal.map((item) => {
+    const alt = (item.alt && (item.alt[langCl] || item.alt.pl)) || '';
+    const alts = { pl: alt };
+    if (langCl !== 'pl') alts[langCl] = alt;
+    return { src: item.src, alt: alts };
+  });
+  EXTERNAL_GEO_JS.set(
+    `geo/${pathSeg}/gallery.js`,
+    `LANDING_GALLERY=${JSON.stringify(slimGal)};\n`
+  );
+  const bytes = Buffer.byteLength(code);
+  if (bytes > 200 * 1024) {
+    throw new Error(
+      `innser-app-${pathSeg}.js is ${(bytes / 1024).toFixed(1)} KB, limit is 200 KB`
+    );
+  }
+  return code;
+}
+
 function rememberUiScript(pathSeg, code) {
   if (EXTERNAL_UI_JS == null) {
     EXTERNAL_UI_JS = code;
@@ -1464,7 +1646,7 @@ function externalizeHeavyScripts(html, langCl, pathSeg) {
   if (moduleAt < app.closeEnd || moduleAt > ui.open) {
     throw new Error('firebase module must sit between app and UI scripts');
   }
-  const appCode = keepOnlyTranslationLang(app.code, langCl);
+  const appCode = splitGeoFromApp(keepOnlyTranslationLang(app.code, langCl), langCl, pathSeg);
   if (appCode.includes('\nen:{') || appCode.includes('\nru:{') || appCode.includes('\nua:{') || appCode.includes('\npl:{')) {
     const kept = langCl;
     const others = ['pl', 'en', 'ru', 'ua'].filter((k) => k !== kept);
@@ -1498,6 +1680,19 @@ function flushExternalScripts() {
     console.log(`Wrote assets/${name} (${(Buffer.byteLength(code) / 1024).toFixed(1)} KB)`);
   }
   for (const [seg, code] of EXTERNAL_APP_JS) writeJs(`innser-app-${seg}.js`, code);
+  let geoBytes = 0;
+  for (const [rel, code] of EXTERNAL_GEO_JS) {
+    const file = path.join(dir, rel);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, code);
+    written.push(file);
+    geoBytes += Buffer.byteLength(code);
+  }
+  if (EXTERNAL_GEO_JS.size) {
+    console.log(
+      `Wrote ${EXTERNAL_GEO_JS.size} geo scripts (${(geoBytes / 1024).toFixed(1)} KB total)`
+    );
+  }
   if (EXTERNAL_UI_JS != null) writeJs('innser-ui.js', EXTERNAL_UI_JS);
   for (const [seg, code] of EXTERNAL_UI_EXTRA) writeJs(`innser-ui-${seg}.js`, code);
   if (EXTERNAL_CSS != null) writeJs('innser.css', EXTERNAL_CSS);
