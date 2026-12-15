@@ -5,6 +5,7 @@
  * sites/innser/vercel.json в git: мост laweta-pomoc-* → warszawa-laweta.com (без laweta-warszawa.net).
  */
 import crypto from 'crypto';
+import { spawnSync } from 'child_process';
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
@@ -180,11 +181,9 @@ const LOCALES = {
     pathSeg: 'pl',
     htmlLang: 'pl',
     cl: 'pl',
-    title: 'Tania laweta Warszawa 24/7 | Tanio ~30 min | 506-001-057',
+    title: 'Tania laweta Warszawa 24/7 | Dojazd ~30 min | 506-001-057',
     description:
       'Tania laweta i tanie holowanie Warszawa 24/7. Dojazd ok. 30 min, uczciwa wycena telefonem. Odpalanie, wymiana koła, otwieranie aut. 506-001-057.',
-    keywords:
-      'laweta warszawa, pomoc drogowa warszawa 24h, tania laweta warszawa, holowanie warszawa, ewakuator warszawa, autolaweta warszawa, evakuator warszawa, tow truck warszawa, INNSER',
     ogTitle: 'Tania laweta Warszawa 24/7 — INNSER',
     ogDescription:
       'Tanio: pomoc drogowa Warszawa 24/7 — laweta, holowanie, odpalanie, wymiana koła. Dojazd ~30 min. 506-001-057.',
@@ -201,8 +200,6 @@ const LOCALES = {
     title: 'Affordable Tow Truck Warsaw 24/7 | ~30 min | 506-001-057',
     description:
       'Affordable tow truck & towing Warsaw 24/7. ~30 min arrival, fair quote by phone. Jump start, tire change, lockout. Call 506-001-057.',
-    keywords:
-      'tow truck warsaw, towing warsaw 24h, affordable tow truck warsaw, roadside assistance warsaw, car recovery warsaw, tow truck, evakuator warszawa, ewakuator warszawa, INNSER',
     ogTitle: 'Affordable Tow Truck Warsaw 24/7 — INNSER',
     ogDescription:
       'Affordable tow truck & towing Warsaw 24/7: jump start, tire change, lockout. ~30 min ETA. Call 506-001-057.',
@@ -219,8 +216,6 @@ const LOCALES = {
     title: 'Эвакуатор Варшава 24/7 | Лавета | 506-001-057',
     description:
       'Как заказать эвакуатор в Варшаве: звоните 506-001-057 или WhatsApp / Telegram / Viber. Услуги эвакуатора 24/7 — от 250 зл, приезд ~30 мин.',
-    keywords:
-      'эвакуатор варшава, как заказать эвакуатор в варшаве, как вызвать эвакуатор, как вызвать эвакуатор в варшаве, услуги эвакуатора в варшаве, услуги эвакуатора, заказать эвакуатор в варшаве, эвакуатор в варшаве, дешевый эвакуатор варшава, эвакуатор варшава 24/7, лавета варшава, помощь на дороге варшава, как вызвать эвакуатор в польше, автоэвакуатор, эвакуация автомобиля варшава, evakuator warszawa, ewakuator warszawa, INNSER',
     ogTitle: 'Эвакуатор Варшава 24/7 | Лавета | 506-001-057',
     ogDescription:
       'Как вызвать эвакуатор в Варшаве: телефон 506-001-057 или мессенджеры. Услуги эвакуатора 24/7, приезд ~30 мин.',
@@ -237,8 +232,6 @@ const LOCALES = {
     title: 'Евакуатор і лавета Варшава 24/7 | ~30 хв | 506-001-057',
     description:
       'Евакуатор і лавета Варшава 24/7: дешевий евакуатор, прикурити авто, евакуація. Фіксована ціна, без прихованих доплат. 506-001-057.',
-    keywords:
-      'евакуатор варшава, дешевий евакуатор варшава, евакуатор варшава 24/7, лавета варшава, лафета варшава, замовити евакуатор варшава, недорогий евакуатор варшава, допомога на дорозі варшава, евакуатор варшава ціна, евакуатор варшава 24 7, евакуатор в варшаве, евакуация автомобиля варшава, evakuator warszawa, ewakuator warszawa, tow truck warszawa, INNSER',
     ogTitle: 'Евакуатор і лавета Варшава 24/7 — INNSER',
     ogDescription:
       'Евакуатор і лавета Варшава 24/7: допомога на дорозі, прикур, евакуація. Приїзд ~30 хв. 506-001-057.',
@@ -1010,12 +1003,6 @@ function patchHtmlSeoForTail(html, localePathSeg, tail, raw) {
       `<meta name="twitter:description" content="${d}">`
     );
   }
-  if (meta?.kw) {
-    out = out.replace(
-      /<meta name="keywords" content="[^"]*">/,
-      `<meta name="keywords" content="${escHtmlAttr(meta.kw)}">`
-    );
-  }
   return out;
 }
 
@@ -1274,12 +1261,7 @@ function buildLocaleHtml(raw, key) {
     `<meta name="description" content="${L.description.replace(/"/g, '&quot;')}">`
   );
 
-  if (L.keywords) {
-    html = html.replace(
-      /<meta name="keywords" content="[^"]*">/,
-      `<meta name="keywords" content="${L.keywords.replace(/"/g, '&quot;')}">`
-    );
-  }
+  html = html.replace(/\s*<meta name="keywords" content="[^"]*">/g, '');
 
   html = html.replace(
     /<!--innser-seo-links-->[\s\S]*?<!--\/innser-seo-links-->/,
@@ -1370,8 +1352,162 @@ function buildLocaleHtml(raw, key) {
   html = patchHtmlLinkHrefs(html, L.pathSeg);
   html = bakeLocaleImgAlts(html, langCl);
   html = bakeGoogleReviewsForPage(html, langCl, 'home', '');
+  html = html.replace(/\s*<meta name="keywords" content="[^"]*">/g, '');
+  html = externalizeMainCss(html);
+  html = externalizeHeavyScripts(html, langCl, L.pathSeg);
 
   return html;
+}
+
+/**
+ * Built pages must not ship every locale's dictionary or the ~167KB app script.
+ * One language stays in /assets/innser-app-{locale}.js; shared UI is innser-ui.js.
+ * Both are classic scripts with defer so they run in document order, before DOMContentLoaded,
+ * and the UI file is placed before the Firebase module so it can hear fbReady.
+ */
+const EXTERNAL_APP_JS = new Map();
+let EXTERNAL_UI_JS = null;
+const EXTERNAL_UI_EXTRA = new Map();
+let EXTERNAL_CSS = null;
+
+function externalizeMainCss(html) {
+  const open = html.indexOf('<style>');
+  const close = html.indexOf('</style>', open);
+  if (open < 0 || close < 0) throw new Error('main stylesheet not found');
+  const css = html.slice(open + '<style>'.length, close).replace(/^\n/, '');
+  if (css.length < 10000) throw new Error('main stylesheet unexpectedly short');
+  if (EXTERNAL_CSS == null) EXTERNAL_CSS = css;
+  else if (EXTERNAL_CSS !== css) throw new Error('main stylesheet differs between locales');
+  return (
+    html.slice(0, open) +
+    '<link rel="stylesheet" href="/assets/innser.css">' +
+    html.slice(close + '</style>'.length)
+  );
+}
+
+function matchBrace(src, openIdx) {
+  if (src[openIdx] !== '{') throw new Error('expected { at ' + openIdx);
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  for (let i = openIdx; i < src.length; i++) {
+    const ch = src[i];
+    if (inStr) {
+      if (esc) {
+        esc = false;
+        continue;
+      }
+      if (ch === '\\') {
+        esc = true;
+        continue;
+      }
+      if (ch === '"') inStr = false;
+      continue;
+    }
+    if (ch === '"') {
+      inStr = true;
+      continue;
+    }
+    if (ch === '{') depth++;
+    else if (ch === '}') {
+      depth--;
+      if (depth === 0) return i;
+    }
+  }
+  throw new Error('unclosed {');
+}
+
+function keepOnlyTranslationLang(script, langCl) {
+  const head = 'const T = {';
+  const start = script.indexOf(head);
+  if (start < 0) throw new Error('const T = { not found in app script');
+  const braceAt = start + head.length - 1;
+  const end = matchBrace(script, braceAt);
+  const inner = script.slice(braceAt + 1, end);
+  const mark = `${langCl}:{`;
+  const idx = inner.indexOf(mark);
+  if (idx < 0) throw new Error('translation block missing: ' + langCl);
+  const langBrace = inner.indexOf('{', idx);
+  const langEnd = matchBrace(inner, langBrace);
+  const langObj = inner.slice(langBrace, langEnd + 1);
+  const slim = `const T = {\n${langCl}:${langObj}\n}`;
+  return script.slice(0, start) + slim + script.slice(end + 1);
+}
+
+function cutScript(html, openExact) {
+  const open = html.indexOf(openExact);
+  if (open < 0) throw new Error('script not found: ' + openExact.slice(0, 48));
+  const gt = html.indexOf('>', open);
+  const close = html.indexOf('</script>', gt);
+  if (close < 0) throw new Error('script not closed: ' + openExact.slice(0, 48));
+  const code = html.slice(gt + 1, close).replace(/^\n/, '');
+  if (code.length < 8000) throw new Error('script unexpectedly short: ' + openExact.slice(0, 48));
+  if (code.includes('</script>')) throw new Error('nested </script> in ' + openExact.slice(0, 48));
+  return { open, closeEnd: close + '</script>'.length, code };
+}
+
+function rememberUiScript(pathSeg, code) {
+  if (EXTERNAL_UI_JS == null) {
+    EXTERNAL_UI_JS = code;
+    return 'innser-ui.js';
+  }
+  if (EXTERNAL_UI_JS === code) return 'innser-ui.js';
+  EXTERNAL_UI_EXTRA.set(pathSeg, code);
+  return `innser-ui-${pathSeg}.js`;
+}
+
+function externalizeHeavyScripts(html, langCl, pathSeg) {
+  const app = cutScript(html, '<script>\nconst T = {');
+  const ui = cutScript(html, '<script>\nfunction toggleMenu(){');
+  if (!(app.closeEnd < ui.open)) throw new Error('app script must precede UI script');
+  const moduleAt = html.indexOf('<script type="module">');
+  if (moduleAt < app.closeEnd || moduleAt > ui.open) {
+    throw new Error('firebase module must sit between app and UI scripts');
+  }
+  const appCode = keepOnlyTranslationLang(app.code, langCl);
+  if (appCode.includes('\nen:{') || appCode.includes('\nru:{') || appCode.includes('\nua:{') || appCode.includes('\npl:{')) {
+    const kept = langCl;
+    const others = ['pl', 'en', 'ru', 'ua'].filter((k) => k !== kept);
+    for (const k of others) {
+      if (appCode.includes(`\n${k}:{`)) throw new Error('failed to drop language ' + k + ' from ' + pathSeg);
+    }
+  }
+  EXTERNAL_APP_JS.set(pathSeg, appCode);
+  const uiFile = rememberUiScript(pathSeg, ui.code);
+  const appTag = `<script src="/assets/innser-app-${pathSeg}.js" defer></script>`;
+  const uiTag = `<script src="/assets/${uiFile}" defer></script>`;
+  return (
+    html.slice(0, app.open) +
+    appTag +
+    html.slice(app.closeEnd, moduleAt) +
+    uiTag +
+    '\n' +
+    html.slice(moduleAt, ui.open) +
+    html.slice(ui.closeEnd)
+  );
+}
+
+function flushExternalScripts() {
+  const dir = path.join(OUT, 'assets');
+  fs.mkdirSync(dir, { recursive: true });
+  const written = [];
+  function writeJs(name, code) {
+    const file = path.join(dir, name);
+    fs.writeFileSync(file, code);
+    written.push(file);
+    console.log(`Wrote assets/${name} (${(Buffer.byteLength(code) / 1024).toFixed(1)} KB)`);
+  }
+  for (const [seg, code] of EXTERNAL_APP_JS) writeJs(`innser-app-${seg}.js`, code);
+  if (EXTERNAL_UI_JS != null) writeJs('innser-ui.js', EXTERNAL_UI_JS);
+  for (const [seg, code] of EXTERNAL_UI_EXTRA) writeJs(`innser-ui-${seg}.js`, code);
+  if (EXTERNAL_CSS != null) writeJs('innser.css', EXTERNAL_CSS);
+  for (const file of written) {
+    if (!file.endsWith('.js')) continue;
+    const check = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
+    if (check.status !== 0) {
+      throw new Error(`syntax error in ${path.basename(file)}:\n${check.stderr || check.stdout}`);
+    }
+  }
 }
 
 /** Set img alt from data-alt-{lang} for static HTML (crawlers don't run applyLang). */
@@ -2151,6 +2287,7 @@ async function main() {
   console.log('Wrote', path.relative(REPO_ROOT, path.join(INNSER_DIST_ROOT, 'vercel.json')));
 
   copyAssetsIntoDist();
+  flushExternalScripts();
   copyServiceImagesIntoDist();
   copyPublicRootFiles();
   fs.writeFileSync(path.join(OUT, 'assets', FAVICON_ASSET_NAME), faviconBuf);
