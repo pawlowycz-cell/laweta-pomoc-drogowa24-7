@@ -492,7 +492,7 @@ const SERVICE_TYPE_BY_LANG = {
   ua: 'Евакуатор',
 };
 
-/** Polish `name` in hasOfferCatalog → page language. /pl/ keeps the template. */
+/** Polish `name` in hasOfferCatalog → page language; Polish stays in alternateName. /pl/ keeps the template. */
 const OFFER_CATALOG_TITLE = {
   en: 'Tow truck services',
   ru: 'Услуги эвакуатора',
@@ -549,9 +549,14 @@ function applyOfferCatalogLang(obj, langCl) {
   for (const offer of items) {
     const svc = offer && offer.itemOffered;
     if (!svc || typeof svc.name !== 'string') continue;
-    const next = names[svc.name];
-    if (!next) throw new Error(`offer catalog name has no ${langCl} translation: ${svc.name}`);
+    const polish = svc.name;
+    const next = names[polish];
+    if (!next) throw new Error(`offer catalog name has no ${langCl} translation: ${polish}`);
     svc.name = next;
+    const alt = svc.alternateName;
+    const list = Array.isArray(alt) ? alt.slice() : alt ? [alt] : [];
+    if (!list.includes(polish)) list.unshift(polish);
+    svc.alternateName = list;
   }
 }
 
