@@ -529,6 +529,9 @@ function patchLocalBusinessSchema(html, langCl) {
     };
     obj.openingHours = 'Mo-Su 00:00-23:59';
     obj.sameAs = ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'];
+    if (langCl === 'ru' && obj.hasOfferCatalog) {
+      obj.hasOfferCatalog.name = 'Услуги эвакуатора';
+    }
     const newBlock =
       block.slice(0, jsonStart) + JSON.stringify(obj) + block.slice(jsonEnd + 1);
     return html.slice(0, idx) + newBlock + html.slice(endIdx + 9);
