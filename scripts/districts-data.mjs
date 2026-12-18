@@ -542,7 +542,10 @@ const COPY = {
       'Roadside assistance in Warsaw districts and suburbs — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24/7, 506-001-057.',
   },
   ru: {
-    h1: (n) => n,
+    h1: (n) =>
+      n === 'Срудместье'
+        ? 'Эвакуатор Срудместье (центр Варшавы) 24/7'
+        : `Эвакуатор ${n} 24/7`,
     intro: (n, f) =>
       `INNSER в ${n}. Знаем ${f}. Приезд обычно 20–30 минут, круглосуточно.`,
     p2: (n) =>
@@ -554,15 +557,17 @@ const COPY = {
     indexDesc: 'INNSER в районах Варшавы и пригородах (Зомбки, Марки, Отвоцк, Прушкув, Пясечно…). Выберите свой — приезд 24/7.',
     seoTitle: (n) => `${n}: помощь на дороге 24/7 | район Варшавы | INNSER`,
     seoDesc: (n) =>
-      `Помощь на дороге в районе ${n} — приезд ~30 мин, 24/7. Разговариваем на русском. Городская услуга — на /ru/ и /ru/svc1/. INNSER: 506-001-057.`,
+      n === 'Срудместье'
+        ? 'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.'
+        : `Эвакуатор в районе ${n} — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.`,
     indexSeoTitle: 'Районы Варшавы и пригороды | INNSER',
     indexSeoDesc:
-      'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Городская услуга: /ru/ и /ru/svc1/. INNSER 24/7.',
+      'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Приезд ~30 мин, 24/7. INNSER: 506-001-057.',
     citywideHtml: (seg) =>
-      `<p class="sd">Нужен городской <a href="/${seg}/svc1/"><strong>эвакуатор Варшава</strong></a>? Смотрите <a href="/${seg}/"><strong>главную</strong></a> и страницу услуги — здесь только помощь в районе. Платформа: <a href="/${seg}/svc6/"><strong>лавета Варшава</strong></a>.</p>`,
+      `Нужен городской <a href="/${seg}/"><strong>эвакуатор Варшава</strong></a>? Здесь только помощь в районе. Платформа: <a href="/${seg}/svc6/"><strong>лавета Варшава</strong></a>.`,
   },
   ua: {
-    h1: (n) => n,
+    h1: (n) => `Евакуатор ${n} 24/7`,
     intro: (n, f) =>
       `INNSER у ${n}. Знаємо ${f}. Приїзд зазвичай 20–30 хвилин, цілодобово.`,
     p2: (n) =>
@@ -574,12 +579,12 @@ const COPY = {
     indexDesc: 'INNSER у районах Варшави та передмістях (Зомбки, Маркі, Отвоцьк, Прушкув, Пясечно…). Оберіть свій — приїзд 24/7.',
     seoTitle: (n) => `${n}: допомога на дорозі 24/7 | район Варшави | INNSER`,
     seoDesc: (n) =>
-      `Допомога на дорозі в районі ${n} — приїзд ~30 хв, 24/7. Розмовляємо українською. Міська послуга — на /uk/ і /uk/svc1/. INNSER: 506-001-057.`,
+      `Евакуатор у районі ${n} — приїзд ~30 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.`,
     indexSeoTitle: 'Райони Варшави та передмістя | INNSER',
     indexSeoDesc:
-      'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Міська послуга: /uk/ і /uk/svc1/. INNSER 24/7.',
+      'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Приїзд ~30 хв, 24/7. INNSER: 506-001-057.',
     citywideHtml: (seg) =>
-      `<p class="sd">Потрібен міський <a href="/${seg}/svc1/"><strong>евакуатор Варшава</strong></a>? Дивіться <a href="/${seg}/"><strong>головну</strong></a> і сторінку послуги — тут лише допомога в районі. Платформа: <a href="/${seg}/svc6/"><strong>лафета Варшава</strong></a>.</p>`,
+      `Потрібен міський <a href="/${seg}/"><strong>евакуатор Варшава</strong></a>? Тут лише допомога в районі. Платформа: <a href="/${seg}/svc6/"><strong>лафета Варшава</strong></a>.`,
   },
 };
 
@@ -603,7 +608,7 @@ const SVC_LABELS = {
     'Price calculator',
   ],
   ru: [
-    'Эвакуатор Варшава (вся услуга)',
+    'Помощь на дороге',
     'Лавета Варшава',
     'Прикур',
     'Замена колеса',
@@ -612,7 +617,7 @@ const SVC_LABELS = {
     'Цены',
   ],
   ua: [
-    'Евакуатор Варшава (вся послуга)',
+    'Допомога на дорозі',
     'Лафета Варшава',
     'Прикур',
     'Заміна колеса',
@@ -641,6 +646,14 @@ function esc(s) {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/"/g, '&quot;');
+}
+
+/** Citywide sentence belongs in the first paragraph, not as its own block. */
+function prependDistrictCitywide(rich, citywide) {
+  if (!citywide) return rich;
+  const lead = '<p class="dist-lead">';
+  if (rich.startsWith(lead)) return lead + citywide + ' ' + rich.slice(lead.length);
+  return `<p class="dist-lead">${citywide}</p>${rich}`;
 }
 
 /** Static HTML for Googlebot (baked into /{lang}/dzielnice/{slug}/). */
@@ -696,11 +709,11 @@ export function renderDistrictStaticHtml(lang, slug, localePathSeg) {
     ],
   };
   const citywide = typeof c.citywideHtml === 'function' ? c.citywideHtml(seg) : '';
+  const rich = prependDistrictCitywide(renderDistrictRichHtml(lang, slug), citywide);
   return `<article class="dist-article">
 <nav class="dist-crumb" aria-label="Breadcrumb"><a href="/${seg}/">${esc(homeLabel)}</a> · <a href="/${seg}/dzielnice/">${esc(distLabel)}</a> · <span>${esc(n)}</span></nav>
 <h1 class="sh">${esc(c.h1(n, kind))}</h1>
-${citywide}
-${renderDistrictRichHtml(lang, slug)}
+${rich}
 <h2 class="ar-title">${esc(c.svc)}</h2>
 <ul class="dist-links">${svcItems}</ul>
 <h2 class="ar-title">${esc(c.near(n))}</h2>

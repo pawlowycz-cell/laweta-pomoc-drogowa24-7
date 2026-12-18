@@ -4163,8 +4163,8 @@ function districtSvcLabels(lang){
   var m={
     pl:['Pomoc drogowa 24h','Holowanie / laweta','Odpalanie na kable','Wymiana koła','Otwieranie aut','Parking podziemny / rów','Cennik lawety'],
     en:['Roadside assistance 24/7','Towing / flatbed','Jump start','Tyre change','Car lockout','Underground parking / ditch','Price calculator'],
-    ru:['Эвакуатор Варшава (вся услуга)','Лавета Варшава','Прикур','Замена колеса','Открытие авто','Подземный паркинг / кювет','Цены'],
-    ua:['Евакуатор Варшава (вся послуга)','Лафета Варшава','Прикур','Заміна колеса','Відкриття авто','Підземний паркінг / кювет','Ціни']
+    ru:['Помощь на дороге','Лавета Варшава','Прикур','Замена колеса','Открытие авто','Подземный паркинг / кювет','Цены'],
+    ua:['Допомога на дорозі','Лафета Варшава','Прикур','Заміна колеса','Відкриття авто','Підземний паркінг / кювет','Ціни']
   };
   return m[lang]||m.pl;
 }
@@ -4195,29 +4195,29 @@ function districtCopy(lang){
     idxDist:'Warsaw districts',idxSub:'Suburban towns',idxRoads:'Highways & roads'
   };
   var ru={
-    h1:function(n){return n;},
+    h1:function(n){return n==='Срудместье'?'Эвакуатор Срудместье (центр Варшавы) 24/7':'Эвакуатор '+n+' 24/7';},
     intro:function(n,f){return 'INNSER в '+n+'. Знаем '+f+'. Приезд обычно 20–30 минут, круглосуточно.';},
     p2:function(n){return 'Эвакуация, прикур, замена колеса и открытие авто в '+n+'. Цена согласована заранее. Звоните: 506-001-057.';},
     svc:'Наши услуги в Варшаве',near:function(n){return 'Также обслуживаем соседние районы и пригороды рядом с '+n+':';},
     link:function(n){return n;},
     seoT:function(n){return n+': помощь на дороге 24/7 | район Варшавы | INNSER';},
-    seoD:function(n){return 'Помощь на дороге в районе '+n+' — приезд ~30 мин, 24/7. Разговариваем на русском. Городская услуга — на /ru/ и /ru/svc1/. INNSER: 506-001-057.';},
+    seoD:function(n){return n==='Срудместье'?'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.':'Эвакуатор в районе '+n+' — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.';},
     idxT:'Районы Варшавы и пригороды',idxD:'INNSER в районах Варшавы и пригородах (Зомбки, Марки, Отвоцк, Прушкув, Пясечно…). Выберите свой — приезд 24/7.',
-    idxSeoT:'Районы Варшавы и пригороды | INNSER',idxSeoD:'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Городская услуга: /ru/ и /ru/svc1/. INNSER 24/7.',
-    citywide:function(seg){return '<p class="sd">Нужен городской <a href="/'+(seg||'ru')+'/svc1/" data-p="svc1" onclick="SP(\'svc1\');return false;"><strong class="xb">эвакуатор Варшава</strong></a>? Смотрите <a href="/'+(seg||'ru')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">главную</strong></a> — здесь только помощь в районе. Платформа: <a href="/'+(seg||'ru')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лавета Варшава</strong></a>.</p>';},
+    idxSeoT:'Районы Варшавы и пригороды | INNSER',idxSeoD:'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Приезд ~30 мин, 24/7. INNSER: 506-001-057.',
+    citywide:function(seg){return 'Нужен городской <a href="/'+(seg||'ru')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">эвакуатор Варшава</strong></a>? Здесь только помощь в районе. Платформа: <a href="/'+(seg||'ru')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лавета Варшава</strong></a>.';},
     idxDist:'Районы Варшавы',idxSub:'Пригороды',idxRoads:'Трассы'
   };
   var ua={
-    h1:function(n){return n;},
+    h1:function(n){return 'Евакуатор '+n+' 24/7';},
     intro:function(n,f){return 'INNSER у '+n+'. Знаємо '+f+'. Приїзд зазвичай 20–30 хвилин, цілодобово.';},
     p2:function(n){return 'Евакуація, прикур, заміна колеса та відкриття авто в '+n+'. Ціна домовлена наперед. Телефон: 506-001-057.';},
     svc:'Наші послуги у Варшаві',near:function(n){return 'Також обслуговуємо сусідні райони та передмістя біля '+n+':';},
     link:function(n){return n;},
     seoT:function(n){return n+': допомога на дорозі 24/7 | район Варшави | INNSER';},
-    seoD:function(n){return 'Допомога на дорозі в районі '+n+' — приїзд ~30 хв, 24/7. Розмовляємо українською. Міська послуга — на /uk/ і /uk/svc1/. INNSER: 506-001-057.';},
+    seoD:function(n){return 'Евакуатор у районі '+n+' — приїзд ~30 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.';},
     idxT:'Райони Варшави та передмістя',idxD:'INNSER у районах Варшави та передмістях (Зомбки, Маркі, Отвоцьк, Прушкув, Пясечно…). Оберіть свій — приїзд 24/7.',
-    idxSeoT:'Райони Варшави та передмістя | INNSER',idxSeoD:'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Міська послуга: /uk/ і /uk/svc1/. INNSER 24/7.',
-    citywide:function(seg){return '<p class="sd">Потрібен міський <a href="/'+(seg||'uk')+'/svc1/" data-p="svc1" onclick="SP(\'svc1\');return false;"><strong class="xb">евакуатор Варшава</strong></a>? Дивіться <a href="/'+(seg||'uk')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">головну</strong></a> — тут лише допомога в районі. Платформа: <a href="/'+(seg||'uk')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лафета Варшава</strong></a>.</p>';},
+    idxSeoT:'Райони Варшави та передмістя | INNSER',idxSeoD:'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Приїзд ~30 хв, 24/7. INNSER: 506-001-057.',
+    citywide:function(seg){return 'Потрібен міський <a href="/'+(seg||'uk')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">евакуатор Варшава</strong></a>? Тут лише допомога в районі. Платформа: <a href="/'+(seg||'uk')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лафета Варшава</strong></a>.';},
     idxDist:'Райони Варшави',idxSub:'Передмістя',idxRoads:'Траси'
   };
   return ({pl:pl,en:en,ru:ru,ua:ua})[lang]||pl;
@@ -4291,7 +4291,11 @@ function buildDistrictPageHtml(slug,lang){
   var rich=renderDistrictRichBody(slug,lang);
   var kind=d.kind||'district';
   var citywide=typeof c.citywide==='function'?c.citywide(seg):'';
-  return '<h1 class="sh">'+c.h1(n,kind)+'</h1>'+citywide+rich+'<h2 class="ar-title">'+c.svc+'</h2><ul class="dist-links">'+svc+'</ul><h2 class="ar-title">'+c.near(n)+'</h2><div class="ar-list dist-near">'+near+'</div><p style="text-align:center;margin-top:28px"><a href="tel:+48506001057" class="btn btn-y">📞 506-001-057</a></p>';
+  if(citywide){
+    var leadOpen='<p class="dist-lead">';
+    rich=rich.indexOf(leadOpen)===0?leadOpen+citywide+' '+rich.slice(leadOpen.length):'<p class="dist-lead">'+citywide+'</p>'+rich;
+  }
+  return '<h1 class="sh">'+c.h1(n,kind)+'</h1>'+rich+'<h2 class="ar-title">'+c.svc+'</h2><ul class="dist-links">'+svc+'</ul><h2 class="ar-title">'+c.near(n)+'</h2><div class="ar-list dist-near">'+near+'</div><p style="text-align:center;margin-top:28px"><a href="tel:+48506001057" class="btn btn-y">📞 506-001-057</a></p>';
 }
 function buildDistrictsIndexHtml(lang){
   lang=lang||CL;
