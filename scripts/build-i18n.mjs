@@ -492,6 +492,69 @@ const SERVICE_TYPE_BY_LANG = {
   ua: 'Евакуатор',
 };
 
+/** Polish `name` in hasOfferCatalog → page language. /pl/ keeps the template. */
+const OFFER_CATALOG_TITLE = {
+  en: 'Tow truck services',
+  ru: 'Услуги эвакуатора',
+  ua: 'Послуги евакуатора',
+};
+
+const OFFER_NAMES_BY_LANG = {
+  en: {
+    'Pomoc drogowa 24h': 'Tow truck 24/7',
+    'Awaryjne odpalanie samochodu na kable': 'Jump start with cables',
+    'Awaryjne odpalanie z Boostera': 'Jump start with booster',
+    'Wymiana koła na drodze': 'Wheel change',
+    'Awaryjne otwieranie samochodów': 'Emergency car opening',
+    'Holowanie z parkingów podziemnych': 'Recovery from underground parking',
+    'Holowanie samochodów osobowych dostawczych motocykli': 'Towing cars, vans and motorcycles',
+    'Skup samochodów': 'Car buyout',
+    'Złomowanie pojazdów': 'Vehicle scrapping',
+    'Laweta Warszawa 24h': 'Flatbed Warsaw 24/7',
+    'Współpraca B2B — pomoc drogowa dla firm': 'B2B partnership — tow truck for companies',
+  },
+  ru: {
+    'Pomoc drogowa 24h': 'Эвакуатор 24/7',
+    'Awaryjne odpalanie samochodu na kable': 'Прикуривание кабелями',
+    'Awaryjne odpalanie z Boostera': 'Прикуривание бустером',
+    'Wymiana koła na drodze': 'Замена колеса',
+    'Awaryjne otwieranie samochodów': 'Аварийное открытие авто',
+    'Holowanie z parkingów podziemnych': 'Эвакуация с подземного паркинга',
+    'Holowanie samochodów osobowych dostawczych motocykli': 'Эвакуация легковых, фургонов и мотоциклов',
+    'Skup samochodów': 'Скупка авто',
+    'Złomowanie pojazdów': 'Утилизация авто',
+    'Laweta Warszawa 24h': 'Лавета Варшава 24/7',
+    'Współpraca B2B — pomoc drogowa dla firm': 'Сотрудничество B2B — эвакуатор для фирм',
+  },
+  ua: {
+    'Pomoc drogowa 24h': 'Евакуатор 24/7',
+    'Awaryjne odpalanie samochodu na kable': 'Прикурювання кабелями',
+    'Awaryjne odpalanie z Boostera': 'Прикурювання бустером',
+    'Wymiana koła na drodze': 'Заміна колеса',
+    'Awaryjne otwieranie samochodów': 'Аварійне відкриття авто',
+    'Holowanie z parkingów podziemnych': 'Евакуація з підземного паркінгу',
+    'Holowanie samochodów osobowych dostawczych motocykli': 'Евакуація легкових, фургонів і мотоциклів',
+    'Skup samochodów': 'Викуп авто',
+    'Złomowanie pojazdów': 'Утилізація авто',
+    'Laweta Warszawa 24h': 'Лафета Варшава 24/7',
+    'Współpraca B2B — pomoc drogowa dla firm': 'Співпраця B2B — евакуатор для фірм',
+  },
+};
+
+function applyOfferCatalogLang(obj, langCl) {
+  const names = OFFER_NAMES_BY_LANG[langCl];
+  if (!names || !obj.hasOfferCatalog) return;
+  if (OFFER_CATALOG_TITLE[langCl]) obj.hasOfferCatalog.name = OFFER_CATALOG_TITLE[langCl];
+  const items = obj.hasOfferCatalog.itemListElement || [];
+  for (const offer of items) {
+    const svc = offer && offer.itemOffered;
+    if (!svc || typeof svc.name !== 'string') continue;
+    const next = names[svc.name];
+    if (!next) throw new Error(`offer catalog name has no ${langCl} translation: ${svc.name}`);
+    svc.name = next;
+  }
+}
+
 /** Generic Service JSON-LD is Polish in the template; bake the page language. */
 function patchServiceType(html, langCl) {
   const label = SERVICE_TYPE_BY_LANG[langCl] || SERVICE_TYPE_BY_LANG.pl;
@@ -503,7 +566,7 @@ function patchServiceType(html, langCl) {
 
 function patchLocalBusinessSchema(html, langCl) {
   const patch = LOCAL_BUSINESS_SCHEMA[langCl];
-  if (!patch) return html;
+  if (!patch && !OFFER_NAMES_BY_LANG[langCl]) return html;
   const marker = '<script type="application/ld+json">';
   const idx = html.indexOf(marker);
   if (idx < 0) return html;
@@ -516,26 +579,27 @@ function patchLocalBusinessSchema(html, langCl) {
   try {
     const obj = JSON.parse(block.slice(jsonStart, jsonEnd + 1));
     if (obj['@type'] !== 'LocalBusiness') return html;
-    obj.name = patch.name;
-    obj.alternateName = patch.alternateName;
-    obj.description = patch.description;
-    obj.address = {
-      '@type': 'PostalAddress',
-      streetAddress: 'Płowiecka 2',
-      postalCode: '04-501',
-      addressLocality: 'Warszawa',
-      addressRegion: 'Mazowieckie',
-      addressCountry: 'PL',
-    };
-    obj.openingHours = 'Mo-Su 00:00-23:59';
-    obj.sameAs = ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'];
-    if (langCl === 'ru' && obj.hasOfferCatalog) {
-      obj.hasOfferCatalog.name = 'Услуги эвакуатора';
+    if (patch) {
+      obj.name = patch.name;
+      obj.alternateName = patch.alternateName;
+      obj.description = patch.description;
+      obj.address = {
+        '@type': 'PostalAddress',
+        streetAddress: 'Płowiecka 2',
+        postalCode: '04-501',
+        addressLocality: 'Warszawa',
+        addressRegion: 'Mazowieckie',
+        addressCountry: 'PL',
+      };
+      obj.openingHours = 'Mo-Su 00:00-23:59';
+      obj.sameAs = ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'];
     }
+    applyOfferCatalogLang(obj, langCl);
     const newBlock =
       block.slice(0, jsonStart) + JSON.stringify(obj) + block.slice(jsonEnd + 1);
     return html.slice(0, idx) + newBlock + html.slice(endIdx + 9);
-  } catch {
+  } catch (err) {
+    if (!(err instanceof SyntaxError)) throw err;
     return html;
   }
 }
