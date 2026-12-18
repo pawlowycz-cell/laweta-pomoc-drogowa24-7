@@ -102,8 +102,8 @@ export function stripGlobalServiceJsonLd(html) {
   return html.replace(
     /<script type="application\/ld\+json">([\s\S]*?)<\/script>\s*/g,
     (full, body) => {
-      if (!/"@type"\s*:\s*"Service"/.test(body)) return full;
-      // Keep only if we already injected a page-scoped one marked later — strip all bare Service here.
+      // Root type only. LocalBusiness embeds Service items in its offer catalog.
+      if (!/^\s*\{[^}]*"@type"\s*:\s*"Service"/.test(body)) return full;
       return '';
     }
   );
@@ -131,10 +131,14 @@ export function buildSvcServiceJsonLd(extractField, langCl, pathSeg, svcId) {
       url: SITE,
       address: {
         '@type': 'PostalAddress',
+        streetAddress: 'Płowiecka 2',
+        postalCode: '04-501',
         addressLocality: 'Warszawa',
         addressRegion: 'Mazowieckie',
         addressCountry: 'PL',
       },
+      openingHours: 'Mo-Su 00:00-23:59',
+      sameAs: ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'],
     },
     areaServed: {
       '@type': 'City',
@@ -214,6 +218,18 @@ export function stripArticleJsonLd(html) {
   return html.replace(
     /<script type="application\/ld\+json">([\s\S]*?)<\/script>\s*/g,
     (full, body) => (/"@type"\s*:\s*"Article"/.test(body) ? '' : full)
+  );
+}
+
+/** Keep only the Article block whose url is this post. */
+export function keepArticleJsonLdForSlug(html, slug) {
+  const needle = `/blog/${slug}/`;
+  return html.replace(
+    /<script type="application\/ld\+json">([\s\S]*?)<\/script>\s*/g,
+    (full, body) => {
+      if (!/"@type"\s*:\s*"Article"/.test(body)) return full;
+      return body.includes(needle) ? full : '';
+    }
   );
 }
 

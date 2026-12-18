@@ -42,6 +42,7 @@ import {
   injectSvcPageJsonLd,
   stripServiceJsonLdOnDeepRoute,
   stripArticleJsonLd,
+  keepArticleJsonLdForSlug,
 } from './svc-seo.mjs';
 import {
   getSvcReviews,
@@ -484,6 +485,22 @@ const LOCAL_BUSINESS_SCHEMA = {
   },
 };
 
+const SERVICE_TYPE_BY_LANG = {
+  pl: 'Pomoc drogowa',
+  en: 'Tow truck',
+  ru: 'Эвакуатор',
+  ua: 'Евакуатор',
+};
+
+/** Generic Service JSON-LD is Polish in the template; bake the page language. */
+function patchServiceType(html, langCl) {
+  const label = SERVICE_TYPE_BY_LANG[langCl] || SERVICE_TYPE_BY_LANG.pl;
+  const encoded = JSON.stringify(label);
+  return html
+    .replace(/"serviceType":"Pomoc drogowa"/g, `"serviceType":${encoded}`)
+    .replace(/"category":"Pomoc drogowa"/g, `"category":${encoded}`);
+}
+
 function patchLocalBusinessSchema(html, langCl) {
   const patch = LOCAL_BUSINESS_SCHEMA[langCl];
   if (!patch) return html;
@@ -502,6 +519,16 @@ function patchLocalBusinessSchema(html, langCl) {
     obj.name = patch.name;
     obj.alternateName = patch.alternateName;
     obj.description = patch.description;
+    obj.address = {
+      '@type': 'PostalAddress',
+      streetAddress: 'Płowiecka 2',
+      postalCode: '04-501',
+      addressLocality: 'Warszawa',
+      addressRegion: 'Mazowieckie',
+      addressCountry: 'PL',
+    };
+    obj.openingHours = 'Mo-Su 00:00-23:59';
+    obj.sameAs = ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'];
     const newBlock =
       block.slice(0, jsonStart) + JSON.stringify(obj) + block.slice(jsonEnd + 1);
     return html.slice(0, idx) + newBlock + html.slice(endIdx + 9);
@@ -1276,7 +1303,9 @@ function writeDeepRouteHtmlCopies(raw) {
       html = pruneInactivePages(html, keepId);
       html = scopeRichRuntimeJson(html, tail);
       const extract = (lc, field) => extractTranslationField(raw, lc, field);
-      if (!(keepId && String(keepId).startsWith('blog-post-'))) {
+      if (keepId && String(keepId).startsWith('blog-post-')) {
+        html = keepArticleJsonLdForSlug(html, String(keepId).replace(/^blog-post-/, ''));
+      } else {
         html = stripArticleJsonLd(html);
       }
       if (keepId === 'blog' || (keepId && String(keepId).startsWith('blog-post-'))) {
@@ -1398,14 +1427,16 @@ function buildLocaleHtml(raw, key) {
   html = bakeDataTTranslations(html, raw, langCl);
   html = bakeDataTAria(html, raw, langCl);
   html = patchLocalBusinessSchema(html, langCl);
+  html = patchServiceType(html, langCl);
   html = injectFaqJsonLd(html, raw, langCl);
   html = injectHowToOrderJsonLd(html, raw, langCl);
   // Lockout Service JSON-LD belongs on svc5 only — remove from locale homes.
+  // Match the root type only: LocalBusiness lists that service inside its catalog.
   html = html.replace(
     /<script type="application\/ld\+json">([\s\S]*?)<\/script>\s*/g,
     (full, body) => {
       if (
-        /"@type"\s*:\s*"Service"/.test(body) &&
+        /^\s*\{[^}]*"@type"\s*:\s*"Service"/.test(body) &&
         /otwieranie|lockout|Открытие|Відкриття/i.test(body)
       )
         return '';
@@ -2463,6 +2494,7 @@ async function main() {
     const homePath = path.join(OUT, L.pathSeg, 'index.html');
     let html = fs.readFileSync(homePath, 'utf8');
     html = pruneInactivePages(html, 'home');
+    html = stripArticleJsonLd(html);
     fs.writeFileSync(homePath, html, 'utf8');
   }
 
