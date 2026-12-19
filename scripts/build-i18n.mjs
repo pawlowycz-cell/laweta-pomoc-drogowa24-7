@@ -1221,28 +1221,23 @@ function patchHtmlSeoForTail(html, localePathSeg, tail, raw) {
 
 /** Blog posts: strip shared Google reviews + inject topic links (unique content ratio). */
 const BLOG_RELATED_POSTS = {
-  b1: ['b5', 'b2', 'b3'],
-  b2: ['b8', 'b1', 'b6'],
-  b3: ['b6', 'b2', 'b1'],
-  b4: ['b9', 'b3', 'b6'],
-  b5: ['b1', 'b2', 'b3'],
-  b6: ['b3', 'b2', 'b1'],
-  b7: ['b5', 'b1', 'b2'],
-  b8: ['b2', 'b6', 'b3'],
-  b9: ['b10', 'b7', 'b4'],
-  b10: ['b9', 'b7', 'b3'],
+  b4: [],
 };
 const BLOG_RELATED_SVCS = {
-  b1: ['svc3', 'svc2', 'svc1'],
-  b2: ['svc1', 'svc6'],
-  b3: ['svc6', 'svc1'],
   b4: ['svc9', 'svc6'],
-  b5: ['svc2', 'svc3'],
-  b6: ['svc1', 'svc6'],
-  b7: ['svc5', 'svc1'],
-  b8: ['svc1', 'svc6'],
-  b9: ['svc8', 'svc7'],
-  b10: ['svc7', 'svc8'],
+};
+
+/** Retired blog posts → closest service page (same locale). Keep b4. */
+const RETIRED_BLOG_REDIRECTS = {
+  b1: 'svc2',
+  b2: 'svc1',
+  b3: 'svc6',
+  b5: 'svc2',
+  b6: 'svc1',
+  b7: 'svc5',
+  b8: 'svc1',
+  b9: 'svc8',
+  b10: 'svc7',
 };
 
 function buildBlogSeoExtrasHtml(pid, langCl, seg, extract) {
@@ -1937,6 +1932,34 @@ function appendRetiredSvcRedirects(redirects) {
   }
 }
 
+/** Retired blog posts → service pages (301). Must run before trailing-slash / SPA rewrites. */
+function appendRetiredBlogRedirects(redirects) {
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const [slug, dest] of Object.entries(RETIRED_BLOG_REDIRECTS)) {
+      redirects.push({
+        source: `/${seg}/blog/${slug}`,
+        destination: `/${seg}/${dest}/`,
+        permanent: true,
+      });
+      redirects.push({
+        source: `/${seg}/blog/${slug}/`,
+        destination: `/${seg}/${dest}/`,
+        permanent: true,
+      });
+    }
+  }
+}
+
+function appendRetiredBlogNetlify(lines) {
+  lines.push('# retired blog posts → closest service (301)');
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const [slug, dest] of Object.entries(RETIRED_BLOG_REDIRECTS)) {
+      lines.push(`/${seg}/blog/${slug}  /${seg}/${dest}/  301`);
+      lines.push(`/${seg}/blog/${slug}/  /${seg}/${dest}/  301`);
+    }
+  }
+}
+
 /** Drop stale retired service folders left from previous builds (OUT is not wiped). */
 function removeRetiredSvcOrphans() {
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -1944,6 +1967,19 @@ function removeRetiredSvcOrphans() {
     if (fs.existsSync(dir)) {
       fs.rmSync(dir, { recursive: true, force: true });
       console.log('Removed orphan', path.relative(REPO_ROOT, dir));
+    }
+  }
+}
+
+/** Drop retired blog post folders from previous builds so catch-all SPA rewrites cannot 200 them. */
+function removeRetiredBlogOrphans() {
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const slug of Object.keys(RETIRED_BLOG_REDIRECTS)) {
+      const dir = path.join(OUT, seg, 'blog', slug);
+      if (fs.existsSync(dir)) {
+        fs.rmSync(dir, { recursive: true, force: true });
+        console.log('Removed orphan', path.relative(REPO_ROOT, dir));
+      }
     }
   }
 }
@@ -2210,6 +2246,7 @@ function writeNetlifyRedirects(html) {
     lines.push(`/${seg}/map  ${SITE}/${seg}/about/  301`);
     lines.push(`/${seg}/map/  ${SITE}/${seg}/about/  301`);
   }
+  appendRetiredBlogNetlify(lines);
   appendTrailingSlashNetlify(lines, html);
   lines.push('# SPA: отдельный HTML на каждый URL (каноникал + title для Google)');
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2293,8 +2330,9 @@ function writeVercelProjectJson(html) {
       { source: `/${seg}/map/`, destination: `/${seg}/about/`, permanent: true }
     );
   }
-  // Retired URLs first so /svc10 never becomes a trailing-slash rewrite to orphan HTML.
+  // Retired URLs first so /svc10 and old blog posts never hit SPA/orphan HTML.
   appendRetiredSvcRedirects(redirects);
+  appendRetiredBlogRedirects(redirects);
   appendTrailingSlashRedirects(redirects, html);
   const rewrites = [];
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2625,6 +2663,7 @@ async function main() {
 
   writeDeepRouteHtmlCopies(raw);
   removeRetiredSvcOrphans();
+  removeRetiredBlogOrphans();
 
   // Prune locale homes AFTER deep copies (deep routes need the full SPA base).
   for (const key of Object.keys(LOCALES)) {
