@@ -69,7 +69,7 @@ const NAMES = {
     "pl": "Obwodnica Warszawy",
     "en": "Warsaw Ring Road",
     "ru": "Окружная Варшавы",
-    "ua": "Об’їзна Варшавы"
+    "ua": "Об’їзна Варшави"
   }
 };
 
@@ -167,7 +167,7 @@ const COPY = {
     p2: (n) =>
       `Holowanie z pasa awaryjnego, awaryjne odpalanie, wymiana koła i otwieranie aut na ${n} i wokół Warszawy. Cena ustalana z góry — bez ukrytych opłat. Zadzwoń: 506-001-057.`,
     svc: 'Nasze usługi w Warszawie',
-    near: (n) => `Obsługujemy również sąsiednie trasy obok ${n}:`,
+    near: (n) => `Obsługujemy również sąsiednie trasy obok trasy ${n}:`,
     linkLaweta: (n) => `Laweta ${n}`,
     indexTitle: 'Laweta Warszawa — trasy i autostrady',
     indexDesc: 'Pomoc drogowa INNSER na A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 i obwodnicy Warszawy. Wybierz trasę — dojazd 24/7.',
@@ -203,7 +203,7 @@ const COPY = {
     p2: (n) =>
       `Эвакуация с аварийной полосы, прикур, замена колеса и открытие авто на ${n} вокруг Варшавы. Цена согласована заранее. Звоните: 506-001-057.`,
     svc: 'Наши услуги в Варшаве',
-    near: (n) => `Также обслуживаем соседние трассы рядом с ${n}:`,
+    near: (n) => `Также обслуживаем соседние трассы рядом с трассой ${n}:`,
     linkLaweta: (n) => n,
     indexTitle: 'Трассы у Варшавы',
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 и окружной Варшавы. Выберите трассу — приезд 24/7.',
@@ -221,7 +221,7 @@ const COPY = {
     p2: (n) =>
       `Евакуація з аварійної смуги, прикур, заміна колеса та відкриття авто на ${n} навколо Варшави. Ціна домовлена наперед. Телефон: 506-001-057.`,
     svc: 'Наші послуги у Варшаві',
-    near: (n) => `Також обслуговуємо сусідні траси біля ${n}:`,
+    near: (n) => `Також обслуговуємо сусідні траси біля траси ${n}:`,
     linkLaweta: (n) => n,
     indexTitle: 'Траси біля Варшави',
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 та об’їзній Варшави. Оберіть трасу — приїзд 24/7.',

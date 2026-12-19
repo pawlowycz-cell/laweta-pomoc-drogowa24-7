@@ -867,32 +867,32 @@ function seoMetaForTail(raw, localePathSeg, tail) {
 /** Keyword-rich <title> для nav-страниц (H1/data-t не меняем — только SEO title). */
 const NAV_TITLE_OVERRIDE = {
   pl: {
-    services: 'Laweta i pomoc drogowa Warszawa 24/7 — usługi | 506-001-057',
+    services: 'Laweta i pomoc drogowa Warszawa 24/7 — usługi | INNSER',
     prices: 'Ceny holowania Warszawa — kalkulator wyceny | INNSER 506-001-057',
     about: 'O nas — laweta i pomoc drogowa Warszawa 24/7 | INNSER',
     map: 'Laweta Warszawa — obszar działania i dojazd 24/7 | INNSER',
-    contact: 'Kontakt — laweta i pomoc drogowa Warszawa 24/7 | 506-001-057',
+    contact: 'Kontakt — laweta i pomoc drogowa Warszawa 24/7 | INNSER',
   },
   ru: {
     services: 'Эвакуатор и лавета Варшава 24/7 — услуги | 506-001-057',
-    prices: 'Цены эвакуатора Варшава — калькулятор стоимости | INNSER 506-001-057',
+    prices: 'Цены эвакуатора Варшава — калькулятор стоимости | INNSER',
     about: 'О нас — эвакуатор и лавета Варшава 24/7 | INNSER',
     map: 'Эвакуатор Варшава — зона обслуживания и приезд 24/7 | INNSER',
     contact: 'Контакт — эвакуатор и лавета Варшава 24/7 | 506-001-057',
   },
   ua: {
     services: 'Евакуатор і лавета Варшава 24/7 — послуги | 506-001-057',
-    prices: 'Ціни евакуатора Варшава — калькулятор вартості | INNSER 506-001-057',
+    prices: 'Ціни евакуатора Варшава — калькулятор вартості | INNSER',
     about: 'Про нас — евакуатор і лавета Варшава 24/7 | INNSER',
     map: 'Евакуатор Варшава — зона обслуговування та приїзд 24/7 | INNSER',
     contact: 'Контакт — евакуатор і лавета Варшава 24/7 | 506-001-057',
   },
   en: {
-    services: 'Tow truck & roadside assistance Warsaw 24/7 — services | 506-001-057',
+    services: 'Tow truck & roadside assistance Warsaw 24/7 — services | INNSER',
     prices: 'Tow truck prices Warsaw — price calculator | INNSER 506-001-057',
     about: 'About us — tow truck & roadside assistance Warsaw 24/7 | INNSER',
     map: 'Tow truck Warsaw — service area & arrival 24/7 | INNSER',
-    contact: 'Contact — tow truck & roadside assistance Warsaw 24/7 | 506-001-057',
+    contact: 'Contact — tow truck & roadside assistance Warsaw 24/7 | INNSER',
   },
 };
 

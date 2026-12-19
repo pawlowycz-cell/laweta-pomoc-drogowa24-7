@@ -499,7 +499,7 @@ const COPY = {
     p2: (n) =>
       `Holowanie, awaryjne odpalanie, wymiana koła i otwieranie aut w ${n} i całej Warszawie. Cena ustalana z góry — bez ukrytych opłat. Zadzwoń: 506-001-057.`,
     svc: 'Nasze usługi w Warszawie',
-    near: (n) => `Obsługujemy również dzielnice sąsiadujące z ${n}:`,
+    near: (n) => `${n} — obsługujemy również sąsiednie dzielnice:`,
     linkLaweta: (n, kind) => (isSuburb(kind) ? `Laweta ${n}` : `Laweta Warszawa ${n}`),
     indexTitle: 'Laweta Warszawa — dzielnice i miasta podmiejskie',
     indexDesc: 'Pomoc drogowa INNSER w dzielnicach Warszawy i miastach podmiejskich (Ząbki, Marki, Otwock, Pruszków, Piaseczno…). Wybierz swój rejon — dojazd 24/7.',
@@ -551,14 +551,16 @@ const COPY = {
     p2: (n) =>
       `Эвакуация, прикур, замена колеса и открытие авто в ${n}. Цена согласована заранее. Звоните: 506-001-057.`,
     svc: 'Наши услуги в Варшаве',
-    near: (n) => `Также обслуживаем соседние районы рядом с ${n}:`,
+    near: (n) => `${n} — также обслуживаем соседние районы:`,
     linkLaweta: (n) => n,
     indexTitle: 'Районы Варшавы и пригороды',
     indexDesc: 'INNSER в районах Варшавы и пригородах (Зомбки, Марки, Отвоцк, Прушкув, Пясечно…). Выберите свой — приезд 24/7.',
-    seoTitle: (n) =>
+    seoTitle: (n, kind) =>
       n === 'Срудместье'
         ? 'Эвакуатор Срудместье (центр Варшавы) 24/7 | INNSER'
-        : `${n}: помощь на дороге 24/7 | район Варшавы | INNSER`,
+        : isSuburb(kind)
+          ? `${n}: эвакуатор 24/7 под Варшавой | INNSER`
+          : `${n}: помощь на дороге 24/7 | район Варшавы | INNSER`,
     seoDesc: (n) =>
       n === 'Срудместье'
         ? 'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.'
@@ -576,11 +578,14 @@ const COPY = {
     p2: (n) =>
       `Евакуація, прикур, заміна колеса та відкриття авто в ${n}. Ціна домовлена наперед. Телефон: 506-001-057.`,
     svc: 'Наші послуги у Варшаві',
-    near: (n) => `Також обслуговуємо сусідні райони біля ${n}:`,
+    near: (n) => `${n} — також обслуговуємо сусідні райони:`,
     linkLaweta: (n) => n,
     indexTitle: 'Райони Варшави та передмістя',
     indexDesc: 'INNSER у районах Варшави та передмістях (Зомбки, Маркі, Отвоцьк, Прушкув, Пясечно…). Оберіть свій — приїзд 24/7.',
-    seoTitle: (n) => `${n}: допомога на дорозі 24/7 | район Варшави | INNSER`,
+    seoTitle: (n, kind) =>
+      isSuburb(kind)
+        ? `${n}: евакуатор 24/7 біля Варшави | INNSER`
+        : `${n}: допомога на дорозі 24/7 | район Варшави | INNSER`,
     seoDesc: (n) =>
       `Евакуатор у районі ${n} — приїзд ~30 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.`,
     indexSeoTitle: 'Райони Варшави та передмістя | INNSER',
