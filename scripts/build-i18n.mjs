@@ -1105,6 +1105,24 @@ function patchHtmlLinkHrefs(html, localePathSeg) {
   });
 }
 
+/**
+ * Logo / «Главная» must be /{pl|en|ru|uk}/, never bare "/".
+ * Do NOT rewrite WebSite / Organization / LocalBusiness "url" — site name in SERP uses the root.
+ * Locale home is OK only in WebPage / BreadcrumbList (already baked per route).
+ */
+function patchLocaleHomeUrls(html, localePathSeg) {
+  const relHome = `/${localePathSeg}/`;
+  return html.replace(/<a(\s[^>]*?)>/gi, (full, attrs) => {
+    if (!/\bhref="\/"/.test(attrs)) return full;
+    const isHome =
+      /\bclass="[^"]*\blogo\b/.test(attrs) ||
+      /\bdata-p="home"/.test(attrs) ||
+      /\bdata-t="nav_home"/.test(attrs);
+    if (!isHome) return full;
+    return `<a${attrs.replace(/\bhref="\/"/, `href="${relHome}"`)}>`;
+  });
+}
+
 /** В сыром HTML только .page.on видна (display:block). Без этого GSC видит главную при URL /pl/svc3/ и т.д. */
 function patchHtmlActivePage(html, tail) {
   const pageId = tailToPageId(tail);
@@ -1398,6 +1416,7 @@ function writeDeepRouteHtmlCopies(raw) {
       }
       html = bakeGoogleReviewsForPage(html, langCl, keepId || 'home', tail);
       html = patchLangSwitcher(html, seg, tail);
+      html = patchLocaleHomeUrls(html, seg);
       html = stripGeoScripts(html, seg);
       html = injectGeoScripts(html, seg, tail);
       fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
@@ -1524,6 +1543,7 @@ function buildLocaleHtml(raw, key) {
   html = injectInactiveDetailShells(html, langCl);
 
   html = patchHtmlLinkHrefs(html, L.pathSeg);
+  html = patchLocaleHomeUrls(html, L.pathSeg);
   html = bakeLocaleImgAlts(html, langCl);
   html = bakeGoogleReviewsForPage(html, langCl, 'home', '');
   html = html.replace(/\s*<meta name="keywords" content="[^"]*">/g, '');
