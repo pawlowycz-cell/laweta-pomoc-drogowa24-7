@@ -461,9 +461,13 @@ function injectGeoScripts(html, pathSeg, tail) {
   return html.replace(tag, tag + extra);
 }
 
+/** LocalBusiness `name` always matches Google Business Profile; ru/ua only localize alt/description. */
+const LOCAL_BUSINESS_NAME = 'INNSER Pomoc Drogowa';
+const LOCAL_BUSINESS_HAS_MAP =
+  'https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw';
+
 const LOCAL_BUSINESS_SCHEMA = {
   ru: {
-    name: 'INNSER — Эвакуатор и лавета Варшава',
     alternateName: [
       'Эвакуатор Варшава',
       'Лавета Варшава',
@@ -475,7 +479,6 @@ const LOCAL_BUSINESS_SCHEMA = {
       'Эвакуатор и лавета Варшава 24/7. Дешевый эвакуатор, помощь на дороге: прикурить машину, эвакуация авто, замена колеса. Приезд ~30 мин. 506-001-057.',
   },
   ua: {
-    name: 'INNSER — Евакуатор і лавета Варшава',
     alternateName: [
       'Евакуатор Варшава',
       'Лавета Варшава',
@@ -574,7 +577,6 @@ function patchServiceType(html, langCl) {
 
 function patchLocalBusinessSchema(html, langCl) {
   const patch = LOCAL_BUSINESS_SCHEMA[langCl];
-  if (!patch && !OFFER_NAMES_BY_LANG[langCl]) return html;
   const marker = '<script type="application/ld+json">';
   const idx = html.indexOf(marker);
   if (idx < 0) return html;
@@ -587,20 +589,12 @@ function patchLocalBusinessSchema(html, langCl) {
   try {
     const obj = JSON.parse(block.slice(jsonStart, jsonEnd + 1));
     if (obj['@type'] !== 'LocalBusiness') return html;
+    // GBP parity: same business name + hasMap on every locale; leave url/address/geo/telephone/openingHours/sameAs as in source.
+    obj.name = LOCAL_BUSINESS_NAME;
+    obj.hasMap = LOCAL_BUSINESS_HAS_MAP;
     if (patch) {
-      obj.name = patch.name;
       obj.alternateName = patch.alternateName;
       obj.description = patch.description;
-      obj.address = {
-        '@type': 'PostalAddress',
-        streetAddress: 'Płowiecka 2',
-        postalCode: '04-501',
-        addressLocality: 'Warszawa',
-        addressRegion: 'Mazowieckie',
-        addressCountry: 'PL',
-      };
-      obj.openingHours = 'Mo-Su 00:00-23:59';
-      obj.sameAs = ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'];
     }
     applyOfferCatalogLang(obj, langCl);
     const newBlock =
