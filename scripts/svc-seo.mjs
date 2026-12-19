@@ -139,6 +139,7 @@ export function buildSvcServiceJsonLd(extractField, langCl, pathSeg, svcId) {
       },
       openingHours: 'Mo-Su 00:00-23:59',
       sameAs: ['https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw'],
+      hasMap: 'https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw',
     },
     areaServed: {
       '@type': 'City',

@@ -575,35 +575,67 @@ function patchServiceType(html, langCl) {
     .replace(/"category":"Pomoc drogowa"/g, `"category":${encoded}`);
 }
 
+/** Walk any JSON-LD tree and force GBP-matching LocalBusiness name + hasMap. */
+function normalizeLocalBusinessNodes(node) {
+  if (!node || typeof node !== 'object') return;
+  if (Array.isArray(node)) {
+    for (const item of node) normalizeLocalBusinessNodes(item);
+    return;
+  }
+  const typ = node['@type'];
+  const isLb =
+    typ === 'LocalBusiness' || (Array.isArray(typ) && typ.includes('LocalBusiness'));
+  if (isLb) {
+    node.name = LOCAL_BUSINESS_NAME;
+    node.hasMap = LOCAL_BUSINESS_HAS_MAP;
+  }
+  for (const v of Object.values(node)) normalizeLocalBusinessNodes(v);
+}
+
 function patchLocalBusinessSchema(html, langCl) {
   const patch = LOCAL_BUSINESS_SCHEMA[langCl];
   const marker = '<script type="application/ld+json">';
-  const idx = html.indexOf(marker);
-  if (idx < 0) return html;
-  const endIdx = html.indexOf('</script>', idx);
-  if (endIdx < 0) return html;
-  const block = html.slice(idx, endIdx + 9);
-  const jsonStart = block.indexOf('{');
-  const jsonEnd = block.lastIndexOf('}');
-  if (jsonStart < 0 || jsonEnd < 0) return html;
-  try {
-    const obj = JSON.parse(block.slice(jsonStart, jsonEnd + 1));
-    if (obj['@type'] !== 'LocalBusiness') return html;
-    // GBP parity: same business name + hasMap on every locale; leave url/address/geo/telephone/openingHours/sameAs as in source.
-    obj.name = LOCAL_BUSINESS_NAME;
-    obj.hasMap = LOCAL_BUSINESS_HAS_MAP;
-    if (patch) {
-      obj.alternateName = patch.alternateName;
-      obj.description = patch.description;
+  let from = 0;
+  let out = '';
+  let cursor = 0;
+  while (true) {
+    const idx = html.indexOf(marker, from);
+    if (idx < 0) break;
+    const endIdx = html.indexOf('</script>', idx);
+    if (endIdx < 0) break;
+    const block = html.slice(idx, endIdx + 9);
+    const jsonStart = block.indexOf('{');
+    const jsonEnd = block.lastIndexOf('}');
+    out += html.slice(cursor, idx);
+    if (jsonStart >= 0 && jsonEnd > jsonStart) {
+      try {
+        const obj = JSON.parse(block.slice(jsonStart, jsonEnd + 1));
+        // Root LocalBusiness: also localize alternateName/description + offer catalog.
+        if (obj['@type'] === 'LocalBusiness') {
+          obj.name = LOCAL_BUSINESS_NAME;
+          obj.hasMap = LOCAL_BUSINESS_HAS_MAP;
+          if (patch) {
+            obj.alternateName = patch.alternateName;
+            obj.description = patch.description;
+          }
+          applyOfferCatalogLang(obj, langCl);
+        } else {
+          normalizeLocalBusinessNodes(obj);
+        }
+        out +=
+          block.slice(0, jsonStart) + JSON.stringify(obj) + block.slice(jsonEnd + 1);
+      } catch (err) {
+        if (!(err instanceof SyntaxError)) throw err;
+        out += block;
+      }
+    } else {
+      out += block;
     }
-    applyOfferCatalogLang(obj, langCl);
-    const newBlock =
-      block.slice(0, jsonStart) + JSON.stringify(obj) + block.slice(jsonEnd + 1);
-    return html.slice(0, idx) + newBlock + html.slice(endIdx + 9);
-  } catch (err) {
-    if (!(err instanceof SyntaxError)) throw err;
-    return html;
+    cursor = endIdx + 9;
+    from = cursor;
   }
+  out += html.slice(cursor);
+  return out || html;
 }
 
 /** FAQPage JSON-LD из faq_q и faq_a переводов; ставим только на главную локали. */
