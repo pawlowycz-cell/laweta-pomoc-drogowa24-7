@@ -435,6 +435,25 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
 .tow-calc-individual .tow-calc-phone{color:var(--y);font-weight:700;}
 .tow-calc-call{width:100%;max-width:340px;justify-content:center;margin:0 auto;}
 .tow-calc-footnote{margin:14px 0 0;font-size:.78rem;color:var(--g);line-height:1.5;text-align:center;}
+.hcard-prices-teaser{text-align:center;padding:26px 22px 24px;}
+.hcard-prices-teaser .hcard-teaser-line{margin:0 0 18px;color:var(--gl);font-size:clamp(.95rem,2.4vw,1.08rem);line-height:1.55;font-weight:600;}
+.hcard-prices-teaser .btn{width:100%;max-width:280px;justify-content:center;}
+.prices-static{margin:36px 0 8px;}
+.prices-static h2{font-family:var(--ff-d);font-size:clamp(1.35rem,3.2vw,1.75rem);letter-spacing:1.5px;color:var(--y);margin:28px 0 14px;text-align:center;text-transform:uppercase;}
+.prices-static h2:first-child{margin-top:8px;}
+.prices-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(255,209,0,.22);border-radius:14px;background:var(--b3);box-shadow:0 0 0 1px rgba(255,209,0,.05) inset;}
+.prices-table{width:100%;border-collapse:collapse;min-width:280px;font-size:.92rem;}
+.prices-table th,.prices-table td{padding:12px 14px;text-align:left;border-bottom:1px solid rgba(255,209,0,.1);vertical-align:middle;}
+.prices-table th{background:rgba(255,209,0,.08);color:var(--y);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.6px;}
+.prices-table td:last-child,.prices-table th:last-child{text-align:right;white-space:nowrap;font-weight:700;color:var(--w);}
+.prices-table tbody tr:last-child td{border-bottom:none;}
+.prices-table tbody tr:nth-child(even){background:rgba(255,255,255,.02);}
+.prices-table-note{margin:16px 0 0;font-size:.82rem;color:var(--g);line-height:1.5;text-align:center;}
+@media(max-width:560px){
+  .prices-table th,.prices-table td{padding:10px 12px;font-size:.86rem;}
+  .hcard-prices-teaser .hcard-teaser-line{font-size:.92rem;}
+}
+
 @media(max-width:640px){
   .tow-calc-grid{grid-template-columns:1fr;}
   .tow-calc-extras{padding:14px 12px;}
@@ -833,56 +852,11 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
       <a href="/pl/svc1/" class="btn btn-o" data-p="svc1" onclick="SP('svc1');return false;"><span data-t="hero_order">Zamów holowanie</span> →</a>
       <a href="/pl/services/" class="btn btn-o" data-p="services" onclick="SP('services');return false;"><span data-t="hero_svc">Nasze usługi</span> →</a>
     </div>
-    <a href="/pl/prices/" class="hero-calc-mob" data-p="prices" data-t="hcard_more" onclick="SP('prices');return false;" style="display:none;">Policz cenę sam →</a>
 </section>
-<section class="hero-calc-band" aria-label="Kalkulator holowania">
-    <div class="hcard hcard-calc">
-      <h2 data-t="hcard_t">Policz cenę sam</h2>
-      <p class="hcard-calc-hint" data-t="hcard_d">Skąd–dokąd lub km — orientacyjna cena od razu.</p>
-      <div class="hero-tow" id="hero-tow-calc">
-        <div class="tow-calc-field tow-ac-wrap">
-          <label for="hero-tow-from" data-t="tow_calc_from">Punkt A</label>
-          <input type="text" id="hero-tow-from" class="tow-calc-input" autocomplete="off" spellcheck="false" data-t-ph="tow_calc_from_ph" placeholder="Punkt A">
-          <ul class="tow-ac-list" id="hero-tow-from-list" hidden role="listbox"></ul>
-        </div>
-        <div class="tow-calc-field tow-ac-wrap">
-          <label for="hero-tow-to" data-t="tow_calc_to">Punkt B</label>
-          <input type="text" id="hero-tow-to" class="tow-calc-input" autocomplete="off" spellcheck="false" data-t-ph="tow_calc_to_ph" placeholder="Punkt B">
-          <ul class="tow-ac-list" id="hero-tow-to-list" hidden role="listbox"></ul>
-        </div>
-        <div class="hero-tow-extras">
-          <p class="hero-tow-extras-title" data-t="tow_calc_extras">Dodatkowe opcje</p>
-          <div class="hero-tow-extras-top">
-            <div class="tow-calc-wheels-cell">
-              <span id="hero-tow-wheels-label" class="tow-wheels-label" data-t="tow_calc_wheels0">Zablokowane koło</span>
-              <div class="tow-calc-wheels-step" id="hero-tow-wheels-step">
-                <button type="button" id="hero-tow-wheels-minus" aria-label="−">−</button>
-                <span id="hero-tow-wheels-count">0</span>
-                <button type="button" id="hero-tow-wheels-plus" aria-label="+">+</button>
-              </div>
-              <span id="hero-tow-wheels-price" class="tow-wheels-price" aria-live="polite"></span>
-            </div>
-            <div class="tow-calc-km-field hero-tow-km-compact">
-              <label for="hero-tow-km-manual" data-t="tow_calc_km">Dystans (km)</label>
-              <input type="number" id="hero-tow-km-manual" class="tow-calc-input" min="0" step="0.1" inputmode="decimal" placeholder="—">
-            </div>
-          </div>
-          <div class="hero-tow-extras-grid">
-            <label class="tow-calc-check"><input type="checkbox" id="hero-tow-jeep"> <span data-t="tow_calc_jeep">SUV (+50 zł)</span></label>
-            <label class="tow-calc-check"><input type="checkbox" id="hero-tow-lowered"> <span data-t="tow_calc_lowered">Niskie auto (+50 zł)</span></label>
-            <label class="tow-calc-check"><input type="checkbox" id="hero-tow-bus-short"> <span data-t="tow_calc_bus_short">Bus (+50)</span></label>
-            <label class="tow-calc-check"><input type="checkbox" id="hero-tow-parking"> <span data-t="tow_calc_parking">Parking −1 (+200 zł)</span></label>
-            <label class="tow-calc-check"><input type="checkbox" id="hero-tow-bus-long"> <span data-t="tow_calc_bus_long">Długi Bus (+150)</span></label>
-          </div>
-        </div>
-        <div class="hero-tow-result">
-          <span class="tow-calc-result-label" data-t="tow_calc_est">Szacunkowa cena</span>
-          <p class="tow-calc-price" id="hero-tow-price">—</p>
-          <p class="tow-calc-breakdown" id="hero-tow-breakdown"></p>
-          <a href="tel:+48506001057" class="btn btn-y tow-calc-call">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a>
-          <a href="/pl/prices/" class="hero-tow-more" data-p="prices" data-t="hcard_more" onclick="SP('prices');return false;">Policz cenę sam →</a>
-        </div>
-      </div>
+<section class="hero-calc-band" aria-label="Cennik">
+    <div class="hcard hcard-prices-teaser">
+      <p class="hcard-teaser-line" data-t="hcard_teaser">Laweta od 250 zł · Odpalanie od 150 zł · Otwieranie auta od 300 zł</p>
+      <a href="/pl/prices/" class="btn btn-y" data-p="prices" data-t="hcard_prices_cta" onclick="SP('prices');return false;">Cennik</a>
     </div>
 </section>
   </div>
@@ -1003,9 +977,11 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
     <details class="faq-item"><summary data-t="faq_q3">Jak zamówić lawetę lub pomoc drogową?</summary><p data-t="faq_a3">Zadzwoń pod 506-001-057 lub napisz na WhatsApp / Telegram. Podaj adres, markę i model auta oraz powód zgłoszenia — wyślemy najbliższą lawetę.</p></details>
     <details class="faq-item"><summary data-t="faq_q4">Czy laweta wjedzie na parking podziemny?</summary><p data-t="faq_a4">Tak. Mamy niskoprofilowy sprzęt do parkingów podziemnych centrów handlowych, osiedli i biurowców w całej Warszawie.</p></details>
     <details class="faq-item"><summary data-t="faq_q5">W jakim obszarze działacie?</summary><p data-t="faq_a5">Warszawa i wszystkie dzielnice, miasta podmiejskie oraz cała Polska w promieniu do 500 km. Transport również po Europie.</p></details>
-    <details class="faq-item"><summary data-t="faq_q6">Czy odpalicie auto, gdy akumulator jest całkowicie rozładowany?</summary><p data-t="faq_a6">Tak, odpalimy nawet przy całkowicie rozładowanym akumulatorze — mamy mocne boostery. Uruchomimy auto nawet na parkingu podziemnym. Cena — od 100 zł. Odpalenia na kable albo busterem 24h. Zadzwoń: 506-001-057.</p></details>
+    <details class="faq-item"><summary data-t="faq_q6">Czy odpalicie auto, gdy akumulator jest całkowicie rozładowany?</summary><p data-t="faq_a6">Tak, odpalimy nawet przy całkowicie rozładowanym akumulatorze — mamy mocne boostery. Uruchomimy auto nawet na parkingu podziemnym. Cena — od 150 zł. Odpalenia na kable albo busterem 24h. Zadzwoń: 506-001-057.</p></details>
     <details class="faq-item"><summary data-t="faq_q7">Jak wezwać lawetę w Warszawie?</summary><p data-t="faq_a7">Zadzwoń pod 506-001-057 albo napisz na WhatsApp, Telegram lub Viber. Podaj adres, gdzie jesteś — wyślemy najbliższą lawetę, zwykle w 20–30 minut.</p></details>
     <details class="faq-item"><summary data-t="faq_q8">Jakie usługi pomocy drogowej oferujecie w Warszawie?</summary><p data-t="faq_a8">Holowanie / laweta, odpalanie na kable i z boostera, wymiana koła, otwieranie aut, laweta z parkingu podziemnego, skup i złomowanie. Całodobowo — 506-001-057.</p></details>
+    <details class="faq-item"><summary data-t="faq_q9">Czy jest dopłata, gdy koła auta są zablokowane?</summary><p data-t="faq_a9">Tak, +100 zł. Gdy koła są zablokowane (hamulec ręczny, skrzynia biegów, brak kluczyka), używamy wózków pod koła — to dodatkowa praca. Dokładną cenę podamy telefonicznie przed wyjazdem.</p></details>
+    <details class="faq-item"><summary data-t="faq_q10">Ile kosztuje holowanie z parkingu podziemnego?</summary><p data-t="faq_a10">Do ceny doliczamy 200 zł. Przed wyjazdem podaj wysokość wjazdu do parkingu — dobierzemy odpowiedni pojazd.</p></details>
   </div>
 </div></section>
 </div>
@@ -1086,6 +1062,49 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
           <p class="tow-calc-footnote" data-t="tow_calc_note">Cena orientacyjna. Parking −2 i niżej — tylko po telefonie.</p>
           <p class="tow-calc-maps-hint" id="tow-maps-hint" hidden data-t="tow_calc_no_key"></p>
           <span id="tow-dist-km" hidden aria-hidden="true">—</span>
+        </div>
+        <div class="prices-static" id="prices-static">
+          <h2 data-t="prices_table_tow_h">Laweta / holowanie na terenie Polski</h2>
+          <div class="prices-table-wrap">
+            <table class="prices-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-t="prices_th_dist">Dystans</th>
+                  <th scope="col" data-t="prices_th_price">Cena</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td data-t="prices_r_15">do 15 km</td><td>250 zł</td></tr>
+                <tr><td>15–20 km</td><td>300 zł</td></tr>
+                <tr><td>20–25 km</td><td>350 zł</td></tr>
+                <tr><td>25–30 km</td><td>400 zł</td></tr>
+                <tr><td>30–35 km</td><td>450 zł</td></tr>
+                <tr><td>35–40 km</td><td>500 zł</td></tr>
+                <tr><td>40–45 km</td><td>550 zł</td></tr>
+                <tr><td>45–50 km</td><td>600 zł</td></tr>
+                <tr><td>50–60 km</td><td>650 zł</td></tr>
+                <tr><td>60–100 km</td><td data-t="prices_r_60_100">10 zł za 1 km</td></tr>
+                <tr><td data-t="prices_r_100p">od 100 km</td><td data-t="prices_r_100p_v">9 zł za 1 km</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h2 data-t="prices_table_other_h">Inne usługi</h2>
+          <div class="prices-table-wrap">
+            <table class="prices-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-t="prices_th_svc">Usługa</th>
+                  <th scope="col" data-t="prices_th_price">Cena</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td data-t="prices_svc_jump">Odpalanie akumulatora</td><td data-t="prices_svc_jump_v">od 150 zł</td></tr>
+                <tr><td data-t="prices_svc_lock">Awaryjne otwieranie samochodu</td><td data-t="prices_svc_lock_v">od 300 zł</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="prices-table-note" data-t="prices_table_note">Wszystkie ceny są podane netto (bez VAT). Dokładną cenę podamy telefonicznie przed wyjazdem.</p>
+          <p class="prices-table-note" data-t="prices_table_surcharge">Dopłaty: zablokowane koła (hamulec ręczny, skrzynia biegów, brak kluczyka) — +100 zł; parking podziemny — +200 zł.</p>
         </div>
 </div></section>
 </div>
@@ -1368,7 +1387,7 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
         <p data-t="svc2_p1">Rozładowany akumulator? Auto nie chce zapalić rano pod blokiem, po nocy na parkingu albo w środku miasta? <strong class="xb">INNSER</strong> to <strong class="xb">pogotowie akumulatorowe</strong> i <strong class="xb">awaryjne odpalanie akumulatora</strong> w Warszawie: przyjeżdżamy z profesjonalnymi kablami rozruchowymi i uruchamiamy pojazd na miejscu. Numer: <strong class="xb">506-001-057</strong> — PL / EN / RU / UA.</p>
         <p data-t="svc2_p2"><strong class="xb">Odpalanie na kable</strong> to szybkie podłączenie sprawnego źródła prądu do rozładowanego akumulatora specjalnymi przewodami. Cała procedura zwykle zajmuje kilka minut — bez holowania do warsztatu, bez zbędnego czekania. Cenę mówimy z góry, bez ukrytych dopłat.</p>
         <h2 data-t="svc2_h_order">Jak zamówić odpalanie na kable w Warszawie?</h2>
-        <p data-t="svc2_p_order">Żeby <strong class="xb">zamówić usługę odpalania na kable</strong>, zadzwoń pod <strong class="xb">506-001-057</strong> albo napisz przez <a href="https://wa.me/48506001057" target="_blank" rel="noopener noreferrer"><strong class="xb">WhatsApp</strong></a>, <a href="https://t.me/+48506001057" target="_blank" rel="noopener noreferrer"><strong class="xb">Telegram</strong></a> lub <a href="viber://chat?number=%2B48506001057"><strong class="xb">Viber</strong></a>. Podaj adres — przyjedziemy <strong class="xb">całodobowo</strong>, także gdy <strong class="xb">siadł akumulator</strong>. <strong class="xb">Tanie odpalanie na kable</strong> w Warszawie — od <strong class="xb">100 zł</strong>, cena z góry.</p>
+        <p data-t="svc2_p_order">Żeby <strong class="xb">zamówić usługę odpalania na kable</strong>, zadzwoń pod <strong class="xb">506-001-057</strong> albo napisz przez <a href="https://wa.me/48506001057" target="_blank" rel="noopener noreferrer"><strong class="xb">WhatsApp</strong></a>, <a href="https://t.me/+48506001057" target="_blank" rel="noopener noreferrer"><strong class="xb">Telegram</strong></a> lub <a href="viber://chat?number=%2B48506001057"><strong class="xb">Viber</strong></a>. Podaj adres — przyjedziemy <strong class="xb">całodobowo</strong>, także gdy <strong class="xb">siadł akumulator</strong>. <strong class="xb">Tanie odpalanie na kable</strong> w Warszawie — od <strong class="xb">150 zł</strong>, cena z góry.</p>
         <figure class="svc-detail-photo"><img src="/assets/gallery/svc2-odpalanie-ilustracja-noc-parking-innser.jpg" alt="Odpalanie na kable nocą / parking — ilustracja INNSER" width="1024" height="622" loading="lazy" decoding="async"><figcaption data-t="svc2_ph1">Odpalanie na kable — także nocą i na parkingu, Warszawa</figcaption></figure>
         <h2 data-t="svc2_h3">Dlaczego akumulator się rozładowuje?</h2>
         <p data-t="svc2_p3">Najczęściej: zostawione światła lub multimedia, krótka jazda w mieście, długi postój, mróz zimą, stary lub uszkodzony akumulator. Czasem wystarczy jeden „martwy” start po weekendzie. Zadzwońcie — ocenimy sytuację i dobierzemy sposób: kable albo booster.</p>
@@ -1383,7 +1402,7 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
         <h2 data-t="svc2_h7">Dzielnice Warszawy — gdzie przyjeżdżamy</h2>
         <p data-t="svc2_p7">Obsługujemy całą Warszawę: m.in. <strong class="xb">Mokotów</strong>, <strong class="xb">Ursynów</strong>, <strong class="xb">Wola</strong>, <strong class="xb">Ochota</strong>, <strong class="xb">Śródmieście</strong>, <strong class="xb">Żoliborz</strong>, <strong class="xb">Bielany</strong>, <strong class="xb">Bemowo</strong>, <strong class="xb">Praga-Południe</strong>, <strong class="xb">Praga-Północ</strong>, <strong class="xb">Targówek</strong>, <strong class="xb">Białołęka</strong>, <strong class="xb">Wawer</strong>, <strong class="xb">Wilanów</strong>, <strong class="xb">Ursus</strong>, <strong class="xb">Włochy</strong> i pozostałe dzielnice. Dojazd w mieście zwykle <strong class="xb">20–30 minut</strong> (zależnie od ruchu). Działamy też w okolicy i w szerszym zasięgu — szczegóły przy telefonie.</p>
         <h2 data-t="svc2_h8">Cena i co dalej, jeśli auto dalej nie jedzie</h2>
-        <p data-t="svc2_p8"><strong class="xb">Odpalanie na kable</strong> w Warszawie — orientacyjnie <strong class="xb">od 100 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;"><strong class="xb">odpalaniem z Boostera</strong></a> albo <a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;"><strong class="xb">lawetą</strong></a> na serwis.</p>
+        <p data-t="svc2_p8"><strong class="xb">Odpalanie na kable</strong> w Warszawie — orientacyjnie <strong class="xb">od 150 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;"><strong class="xb">odpalaniem z Boostera</strong></a> albo <a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;"><strong class="xb">lawetą</strong></a> na serwis.</p>
         <p data-t="svc2_p9">Potrzebujecie <strong class="xb">awaryjnego odpalania akumulatora</strong> albo <strong class="xb">pogotowia akumulatorowego</strong>? Zadzwońcie <strong class="xb">506-001-057</strong> — adres, typ pojazdu i sytuacja. <strong class="xb">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.</p>
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
@@ -1398,7 +1417,7 @@ label.tow-calc-check span{line-height:1.25;min-width:0;white-space:nowrap;overfl
         <div class="faq-item"><div class="faq-q" data-t="svc2_faq1q">Czy odpalanie na kable uszkodzi elektronikę?</div><div class="faq-a" data-t="svc2_faq1a">Nie — pracujemy profesjonalnymi kablami i według kolejności biegunów. Technicy mają doświadczenie.</div></div>
         <div class="faq-item"><div class="faq-q" data-t="svc2_faq2q">Czy przyjedziecie na parking podziemny?</div><div class="faq-a" data-t="svc2_faq2a">Tak — dojeżdżamy do garaży podziemnych i parkingów centrów handlowych w Warszawie.</div></div>
         <div class="faq-item"><div class="faq-q" data-t="svc2_faq3q">Czy odpalacie busy, SUV i motocykle?</div><div class="faq-a" data-t="svc2_faq3a">Tak — osobówki, busy, SUV, motocykle i skutery, jeśli jest bezpieczny dostęp do akumulatora.</div></div>
-        <div class="faq-item"><div class="faq-q" data-t="svc2_faq4q">Jak zamówić usługę odpalania na kable?</div><div class="faq-a" data-t="svc2_faq4a">Zadzwoń pod <strong class="xb">506-001-057</strong> albo napisz przez WhatsApp, Telegram lub Viber. Podaj adres — pracujemy <strong class="xb">całodobowo</strong>, cena od <strong class="xb">100 zł</strong> z góry.</div></div>
+        <div class="faq-item"><div class="faq-q" data-t="svc2_faq4q">Jak zamówić usługę odpalania na kable?</div><div class="faq-a" data-t="svc2_faq4a">Zadzwoń pod <strong class="xb">506-001-057</strong> albo napisz przez WhatsApp, Telegram lub Viber. Podaj adres — pracujemy <strong class="xb">całodobowo</strong>, cena od <strong class="xb">150 zł</strong> z góry.</div></div>
       </div>
     </div>
   </div>
@@ -1819,13 +1838,13 @@ pl:{
   home_tw_desc:"Tanio: laweta i holowanie Warszawa 24/7. Szybki dojazd, uczciwa wycena. 506-001-057.",
   hero_call:"Zadzwoń: 506-001-057",hero_order:"Zamów holowanie",hero_svc:"Nasze usługi",
   sticky_call_lbl:"Zadzwoń teraz",sticky_call_aria:"Zadzwoń po pomoc drogową — 506-001-057",call_aria:"Zadzwoń",
-  hcard_t:"Policz cenę sam",hcard_d:"Skąd–dokąd lub km — orientacyjna cena od razu.",hcard_more:"Policz cenę sam →",
+  hcard_t:"Cennik",hcard_d:"Laweta od 250 zł · Odpalanie od 150 zł · Otwieranie auta od 300 zł",hcard_more:"Cennik",hcard_teaser:"Laweta od 250 zł · Odpalanie od 150 zł · Otwieranie auta od 300 zł",hcard_prices_cta:"Cennik",
   hs_avail:"Dostępność",hs_range:"Zasięg",hs_time:"Dojazd",hs_lang:"Języki",
   svc_tag:"Nasze usługi",svc_title:"POMOC DROGOWA NA KAŻDĄ SYTUACJĘ",
   svc_desc:"Oferujemy kompleksowe usługi pomocy drogowej w Warszawie i okolicach — w tym tanie holowanie i taną lawetę przy uczciwej wycenie. Działamy szybko i profesjonalnie, całą dobę.",
   svc_all:"Zobacz wszystkie usługi →",
   svc1_t:"Pomoc Drogowa w Warszawie 24h",svc1_d:"Pomoc Drogowa w Warszawie 24h — cena od 250 zł",svc1_seo_title:"Pomoc Drogowa w Warszawie 24h | Od 250 zł | INNSER",svc1_seo_desc:"Pomoc drogowa Warszawa 24h — holowanie, partnerskie serwisy. Cena od 250 zł. Tel. 506-001-057.",svc1_keywords:"pomoc drogowa Warszawa, pomoc drogowa w Warszawie 24h, holowanie Warszawa, holowania aut, holownik 24h, holowanie od 250 zł, INNSER",
-  svc2_t:"Odpalanie na kable",svc2_d:"Awaryjne odpalanie akumulatora i pogotowie akumulatorowe 24h. Odpalanie na kable — od 100 zł.",
+  svc2_t:"Odpalanie na kable",svc2_d:"Awaryjne odpalanie akumulatora i pogotowie akumulatorowe 24h. Odpalanie na kable — od 150 zł.",
   svc3_t:"Odpalanie z Boostera",svc3_d:"Awaryjne odpalanie akumulatora z Boostera i pogotowie akumulatorowe 24h. Od 150 zł.",
   svc4_t:"Wymiana koła",svc4_d:"Wymiana koła na drodze 24h — od 250 zł. Trasy, obwodnica, partnerska wulkanizacja.",
   svc5_t:"Awaryjne otwieranie auta",svc5_d:"Awaryjne otwieranie auta 24h. Sprawdzamy dokumenty. Warszawa i przedmieścia.",
@@ -1882,9 +1901,11 @@ pl:{
   faq_q3:"Jak zamówić lawetę lub pomoc drogową?",faq_a3:"Zadzwoń pod 506-001-057, podaj adres, gdzie jesteś, i zamów usługę. Albo napisz na WhatsApp, Telegram lub Viber — wyślemy najbliższą lawetę.",
   faq_q4:"Czy laweta wjedzie na parking podziemny?",faq_a4:"Tak. Mamy niskoprofilowy sprzęt do parkingów podziemnych centrów handlowych, osiedli i biurowców w całej Warszawie.",
   faq_q5:"W jakim obszarze działacie?",faq_a5:"Warszawa i wszystkie dzielnice, miasta podmiejskie oraz cała Polska w promieniu do 500 km. Transport również po Europie.",
-  faq_q6:"Czy odpalicie auto, gdy akumulator jest całkowicie rozładowany?",faq_a6:"Tak, odpalimy nawet przy całkowicie rozładowanym akumulatorze — mamy mocne boostery. Uruchomimy auto nawet na parkingu podziemnym. Cena — od 100 zł. Odpalenia na kable albo busterem 24h. Zadzwoń: 506-001-057.",
+  faq_q6:"Czy odpalicie auto, gdy akumulator jest całkowicie rozładowany?",faq_a6:"Tak, odpalimy nawet przy całkowicie rozładowanym akumulatorze — mamy mocne boostery. Uruchomimy auto nawet na parkingu podziemnym. Cena — od 150 zł. Odpalenia na kable albo busterem 24h. Zadzwoń: 506-001-057.",
   faq_q7:"Jak wezwać lawetę w Warszawie?",faq_a7:"Zadzwoń pod 506-001-057 albo napisz na WhatsApp, Telegram lub Viber. Podaj adres, gdzie jesteś — wyślemy najbliższą lawetę, zwykle w 20–30 minut.",
   faq_q8:"Jakie usługi pomocy drogowej oferujecie w Warszawie?",faq_a8:"Holowanie / laweta, odpalanie na kable i z boostera, wymiana koła, otwieranie aut, laweta z parkingu podziemnego, skup i złomowanie. Całodobowo — 506-001-057.",
+  faq_q9:"Czy jest dopłata, gdy koła auta są zablokowane?",faq_a9:"Tak, +100 zł. Gdy koła są zablokowane (hamulec ręczny, skrzynia biegów, brak kluczyka), używamy wózków pod koła — to dodatkowa praca. Dokładną cenę podamy telefonicznie przed wyjazdem.",
+  faq_q10:"Ile kosztuje holowanie z parkingu podziemnego?",faq_a10:"Do ceny doliczamy 200 zł. Przed wyjazdem podaj wysokość wjazdu do parkingu — dobierzemy odpowiedni pojazd.",
   howto_name:"Jak zamówić lawetę w Warszawie",
   howto_desc:"Zamów holowanie INNSER w 3 krokach — telefon lub komunikator, adres, wyjazd.",
   howto_s1:"Zadzwoń lub napisz",howto_s1t:"Numer 506-001-057 — telefon, WhatsApp, Telegram lub Viber.",
@@ -1901,7 +1922,7 @@ pl:{
   abt_vis_sub:"Pomoc Drogowa Warszawa 24h",abt_badge:"Zaufaj profesjonalistom",
   gal_tag:"Galeria",gal_title:"ZDJĘCIA Z NASZYCH AKCJI",gal_desc:"Profesjonalna pomoc drogowa w Warszawie.",gal_seo_title:"Galeria zdjęć — laweta Warszawa, holowanie 24/7 | INNSER",gal_seo_desc:"Zdjęcia z akcji INNSER: laweta Warszawa, holowanie aut, laweta 24/7, transport SUV i luksusowych aut, pomoc po wypadku, skup aut. Tel. 506-001-057.",gal_keywords:"laweta warszawa, holowanie warszawa, laweta warszawa, pomoc drogowa warszawa, autolaweta warszawa, holowanie powypadkowe, skup aut warszawa, zdjęcia lawety",gal_more:"Więcej zdjęć wkrótce...",
   map_tag:"Lokalizacja",map_title:"NASZA LOKALIZACJA",map_desc:"Baza INNSER w Warszawie. Zasięg do 500 km.",
-  prices_tag:"Cennik",prices_title:"CENY I KALKULATOR HOLOWANIA",prices_abroad:"Transport samochodu lawetą za granicę — wycena tylko telefoniczna!",prices_desc:"Wpisz skąd–dokąd lub dystans w km — zobaczysz orientacyjną cenę. Dokładna wycena: 506-001-057.",prices_calc_link:"Kalkulator wyceny holowania →",
+  prices_tag:"Cennik",prices_title:"CENY I KALKULATOR HOLOWANIA",prices_abroad:"Transport samochodu lawetą za granicę — wycena tylko telefoniczna!",prices_desc:"Wpisz skąd–dokąd lub dystans w km — zobaczysz orientacyjną cenę. Dokładna wycena: 506-001-057.",prices_calc_link:"Kalkulator wyceny holowania →",prices_table_tow_h:"Laweta / holowanie na terenie Polski",prices_table_other_h:"Inne usługi",prices_th_dist:"Dystans",prices_th_price:"Cena",prices_th_svc:"Usługa",prices_r_15:"do 15 km",prices_r_60_100:"10 zł za 1 km",prices_r_100p:"od 100 km",prices_r_100p_v:"9 zł za 1 km",prices_svc_jump:"Odpalanie akumulatora",prices_svc_jump_v:"od 150 zł",prices_svc_lock:"Awaryjne otwieranie samochodu",prices_svc_lock_v:"od 300 zł",prices_table_note:"Wszystkie ceny są podane netto (bez VAT). Dokładną cenę podamy telefonicznie przed wyjazdem.",prices_table_surcharge:"Dopłaty: zablokowane koła (hamulec ręczny, skrzynia biegów, brak kluczyka) — +100 zł; parking podziemny — +200 zł.",
   blog_tag:"Blog",blog_title:"PORADY I AKTUALNOŚCI",blog_desc:"Porady o <strong>awarii aut</strong>, <strong>lawecie</strong>, <strong>holowaniu</strong> i <strong>pomocy drogowej Warszawa</strong>.",
   b1_t:"Co robić gdy <strong>auto nie odpala zimą</strong>?",b1_d:"Poradnik: <strong>odpalanie</strong>, akumulator, <strong>pomoc drogowa</strong> w mroźne dni.",
   b2_t:"Jak bezpiecznie czekać na <strong>pomoc drogową</strong>?",b2_d:"Bezpieczeństwo na drodze przy awarii — pas, trójkąt, <strong>holowanie</strong>.",
@@ -2022,9 +2043,9 @@ pl:{
   svc2_faq3q:"Czy odpalacie busy, SUV i motocykle?",
   svc2_faq3a:"Tak — osobówki, busy, SUV, motocykle i skutery, jeśli jest bezpieczny dostęp do akumulatora.",
   svc2_faq4q:"Jak zamówić usługę odpalania na kable?",
-  svc2_faq4a:"Zadzwoń pod <strong class=\"xb\">506-001-057</strong> albo napisz przez WhatsApp, Telegram lub Viber. Podaj adres — pracujemy <strong class=\"xb\">całodobowo</strong>, cena od <strong class=\"xb\">100 zł</strong> z góry.",
+  svc2_faq4a:"Zadzwoń pod <strong class=\"xb\">506-001-057</strong> albo napisz przez WhatsApp, Telegram lub Viber. Podaj adres — pracujemy <strong class=\"xb\">całodobowo</strong>, cena od <strong class=\"xb\">150 zł</strong> z góry.",
   svc2_h_order:"Jak zamówić odpalanie na kable w Warszawie?",
-  svc2_p_order:"Żeby <strong class=\"xb\">zamówić usługę odpalania na kable</strong>, zadzwoń pod <strong class=\"xb\">506-001-057</strong> albo napisz przez <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> lub <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Podaj adres — przyjedziemy <strong class=\"xb\">całodobowo</strong>, także gdy <strong class=\"xb\">siadł akumulator</strong>. <strong class=\"xb\">Tanie odpalanie na kable</strong> w Warszawie — od <strong class=\"xb\">100 zł</strong>, cena z góry.",
+  svc2_p_order:"Żeby <strong class=\"xb\">zamówić usługę odpalania na kable</strong>, zadzwoń pod <strong class=\"xb\">506-001-057</strong> albo napisz przez <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> lub <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Podaj adres — przyjedziemy <strong class=\"xb\">całodobowo</strong>, także gdy <strong class=\"xb\">siadł akumulator</strong>. <strong class=\"xb\">Tanie odpalanie na kable</strong> w Warszawie — od <strong class=\"xb\">150 zł</strong>, cena z góry.",
   svc2_ph3:"Odpalanie na kable — szybki start akumulatora na miejscu",
   svc2_ph2:"Odpalanie na kable — profesjonalne kable rozruchowe INNSER",
   svc2_ph1:"Odpalanie na kable — także nocą i na parkingu, Warszawa",
@@ -2033,7 +2054,7 @@ pl:{
   svc2_link_boost:"Odpalanie z Boostera →",
   svc2_more:"Inne usługi INNSER",
   svc2_p9:"Potrzebujecie <strong class=\"xb\">zamówić odpalanie na kable</strong>? Zadzwońcie <strong class=\"xb\">506-001-057</strong> — albo WhatsApp / Telegram / Viber. Działamy <strong class=\"xb\">całodobowo</strong>. <strong class=\"xb\">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.",
-  svc2_p8:"<strong class=\"xb\">Odpalanie na kable</strong> w Warszawie — orientacyjnie <strong class=\"xb\">od 100 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href=\"/pl/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">odpalaniem z Boostera</strong></a> albo <a href=\"/pl/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">lawetą</strong></a> na serwis.",
+  svc2_p8:"<strong class=\"xb\">Odpalanie na kable</strong> w Warszawie — orientacyjnie <strong class=\"xb\">od 150 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href=\"/pl/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">odpalaniem z Boostera</strong></a> albo <a href=\"/pl/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">lawetą</strong></a> na serwis.",
   svc2_h8:"Cena i co dalej, jeśli auto dalej nie jedzie",
   svc2_p7:"Obsługujemy całą Warszawę: m.in. <strong class=\"xb\">Mokotów</strong>, <strong class=\"xb\">Ursynów</strong>, <strong class=\"xb\">Wola</strong>, <strong class=\"xb\">Ochota</strong>, <strong class=\"xb\">Śródmieście</strong>, <strong class=\"xb\">Żoliborz</strong>, <strong class=\"xb\">Bielany</strong>, <strong class=\"xb\">Bemowo</strong>, <strong class=\"xb\">Praga-Południe</strong>, <strong class=\"xb\">Praga-Północ</strong>, <strong class=\"xb\">Targówek</strong>, <strong class=\"xb\">Białołęka</strong>, <strong class=\"xb\">Wawer</strong>, <strong class=\"xb\">Wilanów</strong>, <strong class=\"xb\">Ursus</strong>, <strong class=\"xb\">Włochy</strong> i pozostałe dzielnice. Dojazd w mieście zwykle <strong class=\"xb\">20–30 minut</strong> (zależnie od ruchu). Działamy też w okolicy — szczegóły przy telefonie.",
   svc2_h7:"Dzielnice Warszawy — gdzie przyjeżdżamy",
@@ -2042,7 +2063,7 @@ pl:{
   svc2_p5:"Odpalamy nie tylko samochody osobowe. Pomagamy też przy <strong class=\"xb\">busach</strong>, <strong class=\"xb\">SUV</strong>, <strong class=\"xb\">motocyklach</strong> i <strong class=\"xb\">skuterach</strong> — o ile pozwala na to dostęp do akumulatora i bezpieczeństwo. Przy silnie rozładowanej baterii albo nietypowym pojeździe powiemy od razu, czy wystarczą kable, czy lepszy będzie booster.",
   svc2_h5:"Osobówki, busy, SUV, motocykle i skutery",
   svc2_keywords:"odpalanie na kable Warszawa, jak zamówić odpalanie na kable, tanie odpalanie na kable, siadł akumulator Warszawa, awaryjne odpalanie akumulatora, pogotowie akumulatorowe Warszawa, odpalenie auta 24h, INNSER",
-  svc2_seo_desc:"Jak zamówić odpalanie na kable w Warszawie 24/7 — siadł akumulator, tanie odpalanie od 100 zł. Tel. 506-001-057.",
+  svc2_seo_desc:"Jak zamówić odpalanie na kable w Warszawie 24/7 — siadł akumulator, tanie odpalanie od 150 zł. Tel. 506-001-057.",
   svc2_seo_title:"Odpalanie na kable Warszawa 24h | Zamów usługę | INNSER",
   svc3_h2:"Awaryjne odpalanie akumulatora z Boostera — Warszawa 24h",
   svc3_p1:"Rozładowany akumulator? Auto nie odpala, a kable mogą nie wystarczyć? <strong class=\"xb\">INNSER</strong> to <strong class=\"xb\">pogotowie akumulatorowe</strong> i <strong class=\"xb\">awaryjne odpalanie akumulatora</strong> z Boostera w Warszawie: przyjeżdżamy z profesjonalnym jump starterem i uruchamiamy pojazd na miejscu — bez drugiego auta. Numer: <strong class=\"xb\">506-001-057</strong> — PL / EN / RU / UA.",
@@ -2172,7 +2193,7 @@ pl:{
   bp_b1_h4:"3. Kiedy zadzwonić po pomoc?",
   bp_b1_p4:"Nie masz kabli, boostera ani drugiego kierowcy, albo auto stoi w <strong>garażu podziemnym</strong>? Zadzwoń do INNSER. Dojeżdżamy na terenie Warszawy zwykle w 20-30 minut i <strong>odpalamy auto</strong> nawet przy całkowicie rozładowanym akumulatorze — mamy mocne boostery.",
   bp_b1_h5:"Ile kosztuje odpalenie auta?",
-  bp_b1_p5:"<strong>Odpalenie (prikur) w Warszawie — od 100 zł</strong>. Jeśli akumulator jest do wymiany, a auto trzeba przewieźć do warsztatu, <strong>laweta to koszt od 250 zł</strong> (do 15 km w granicach miasta). Cenę podajemy z góry przez telefon, bez ukrytych opłat. Dzwoń całodobowo: <strong>506-001-057</strong>.",
+  bp_b1_p5:"<strong>Odpalenie (prikur) w Warszawie — od 150 zł</strong>. Jeśli akumulator jest do wymiany, a auto trzeba przewieźć do warsztatu, <strong>laweta to koszt od 250 zł</strong> (do 15 km w granicach miasta). Cenę podajemy z góry przez telefon, bez ukrytych opłat. Dzwoń całodobowo: <strong>506-001-057</strong>.",
   bp_b2_back:"← Wróć do bloga",
   bp_b2_p1:"Awaria lub stłuczka na drodze to zawsze stres. Zanim zajmiesz się autem, zadbaj o bezpieczeństwo swoje, pasażerów i innych kierowców — to najważniejsze. Kilka prostych kroków realnie zmniejsza ryzyko groźnego zdarzenia.",
   bp_b2_h2:"Zjedź na pobocze i włącz światła awaryjne",
@@ -2212,7 +2233,7 @@ pl:{
   bp_b5_h4:"Krótkie trasy i zima",
   bp_b5_p4:"Częsta jazda na krótkich dystansach nie pozwala akumulatorowi się doładować. Przed zimą naładuj go zewnętrzną ładowarką — mróz potrafi błyskawicznie dobić osłabioną baterię.",
   bp_b5_h5:"Akumulator padł? Pomożemy",
-  bp_b5_p5:"Jeśli mimo wszystko auto nie odpala, zadzwoń do INNSER — <strong>odpalimy auto (prikur) od 100 zł</strong>, nawet przy całkowicie rozładowanym akumulatorze. Gdyby bateria kwalifikowała się do wymiany, a auto musiało trafić do serwisu, <strong>laweta od 250 zł</strong> (do 15 km). Kontakt 24/7: <strong>506-001-057</strong>.",
+  bp_b5_p5:"Jeśli mimo wszystko auto nie odpala, zadzwoń do INNSER — <strong>odpalimy auto (prikur) od 150 zł</strong>, nawet przy całkowicie rozładowanym akumulatorze. Gdyby bateria kwalifikowała się do wymiany, a auto musiało trafić do serwisu, <strong>laweta od 250 zł</strong> (do 15 km). Kontakt 24/7: <strong>506-001-057</strong>.",
   bp_b6_back:"← Wróć do bloga",
   bp_b6_p1:"Awaria na autostradzie — A2, S2, S7, S8 czy S17 — to szczególnie niebezpieczna sytuacja. Przy prędkościach 120-140 km/h liczy się każda sekunda i właściwa reakcja. Oto, co robić krok po kroku.",
   bp_b6_h2:"Natychmiast zjedź na pas awaryjny",
@@ -2222,7 +2243,7 @@ pl:{
   bp_b6_h4:"Gdzie bezpiecznie czekać?",
   bp_b6_p4:"Wyjdź z auta drzwiami od strony bariery i przejdź z pasażerami za barierę energochłonną. Nigdy nie stój przy aucie od strony jezdni ani między pojazdem a barierą.",
   bp_b6_h5:"Ile kosztuje pomoc na autostradzie?",
-  bp_b6_p5:"Wezwij INNSER — działamy na trasach wokół Warszawy 24/7 i dojeżdżamy najszybciej jak to możliwe. <strong>Holowanie od 250 zł</strong> (do 15 km; dłuższe trasy wyceniamy indywidualnie), a <strong>odpalenie auta od 100 zł</strong>. Cena z góry, bez ukrytych opłat: <strong>506-001-057</strong>.",
+  bp_b6_p5:"Wezwij INNSER — działamy na trasach wokół Warszawy 24/7 i dojeżdżamy najszybciej jak to możliwe. <strong>Holowanie od 250 zł</strong> (do 15 km; dłuższe trasy wyceniamy indywidualnie), a <strong>odpalenie auta od 150 zł</strong>. Cena z góry, bez ukrytych opłat: <strong>506-001-057</strong>.",
   bp_b7_back:"← Wróć do bloga",
   bp_b7_stag:"Blog • 20 marca 2026",
   bp_b7_badge:"🔑 Otwieranie samochodów",
@@ -2379,12 +2400,12 @@ en:{
   home_tw_desc:"Affordable tow truck & towing Warsaw 24/7. Fast arrival, fair quote. 506-001-057.",
   hero_call:"Call: 506-001-057",hero_order:"Order a tow",hero_svc:"Our services",
   sticky_call_lbl:"Call now",sticky_call_aria:"Call",call_aria:"Call",
-  hcard_t:"Price it yourself",hcard_d:"From–to or km — see an estimated price right away.",hcard_more:"Price it yourself →",
+  hcard_t:"All prices",hcard_d:"Towing from 250 zł · Jump start from 150 zł · Car unlocking from 300 zł",hcard_more:"All prices",hcard_teaser:"Towing from 250 zł · Jump start from 150 zł · Car unlocking from 300 zł",hcard_prices_cta:"All prices",
   hs_avail:"Availability",hs_range:"Range",hs_time:"Arrival",hs_lang:"Languages",
   svc_tag:"Our services",svc_title:"ROADSIDE HELP FOR EVERY SITUATION",
   svc_desc:"Roadside assistance Warsaw 24/7 — affordable tow truck, towing and fair rates. Call for a free quote.",svc_all:"See all services →",
   svc1_t:"Tow truck Warsaw 24/7",svc1_d:"Tow truck Warsaw 24/7 — from 250 zł",svc1_seo_title:"Tow Truck Warsaw 24/7 | From 250 zł | INNSER",svc1_seo_desc:"Tow truck Warsaw 24/7 — fast arrival, recovery, partner workshops. From 250 zł. Call 506-001-057.",svc1_keywords:"tow truck Warsaw, roadside assistance Warsaw, car recovery Warsaw, tow truck 24h Warsaw, towing from 250 zł, INNSER",
-  svc2_t:"Jump start with cables",svc2_d:"Emergency battery jump start 24h. Cables on site — from 100 zł.",
+  svc2_t:"Jump start with cables",svc2_d:"Emergency battery jump start 24h. Cables on site — from 150 zł.",
   svc3_t:"Jump start with booster",svc3_d:"Emergency booster jump start 24h. Dead battery help — from 150 zł.",
   svc4_t:"Wheel change",svc4_d:"Roadside wheel change 24h — from 250 zł. Highways, ring road, partner tyre shop.",
   svc5_t:"Emergency car opening",svc5_d:"Emergency car lockout 24h. We check documents. Warsaw and suburbs.",
@@ -2441,9 +2462,11 @@ en:{
   faq_q3:"How do I order a tow truck or roadside assistance?",faq_a3:"Call 506-001-057, tell us the address where you are, and order the service. Or message us on WhatsApp, Telegram or Viber — we send the nearest truck.",
   faq_q4:"Can the flatbed enter an underground car park?",faq_a4:"Yes. We have low-profile equipment for underground parkings of malls, residential and office buildings across Warsaw.",
   faq_q5:"What area do you cover?",faq_a5:"Warsaw and all districts, suburban towns and all of Poland within 500 km. Transport across Europe too.",
-  faq_q6:"Can you jump start my car if the battery is completely dead?",faq_a6:"Yes, we'll jump start even a completely dead battery — we have a powerful booster. We'll start your car even in an underground car park. Price — from 100 PLN. Jump start with cables or booster, 24/7. Call: 506-001-057.",
+  faq_q6:"Can you jump start my car if the battery is completely dead?",faq_a6:"Yes, we'll jump start even a completely dead battery — we have a powerful booster. We'll start your car even in an underground car park. Price — from 150 PLN. Jump start with cables or booster, 24/7. Call: 506-001-057.",
   faq_q7:"How do I call a tow truck in Warsaw?",faq_a7:"Call 506-001-057 or message WhatsApp, Telegram or Viber. Give the address where you are — we send the nearest truck, usually in 20–30 minutes.",
   faq_q8:"What tow truck services do you offer in Warsaw?",faq_a8:"Towing / flatbed, jump start (cables or booster), tyre change, car lockout, underground parking recovery, cash for cars and scrapping. 24/7 — 506-001-057.",
+  faq_q9:"Is there a surcharge if the car’s wheels are locked?",faq_a9:"Yes, +100 zł. If the wheels are locked (handbrake, gearbox, no key), we use wheel dollies — this is extra work. We will confirm the exact price by phone before dispatch.",
+  faq_q10:"How much does towing from an underground car park cost?",faq_a10:"200 zł is added to the standard rate. Please tell us the car park entrance height before we set off so we send the right vehicle.",
   howto_name:"How to order a tow truck in Warsaw",
   howto_desc:"Order INNSER towing in 3 steps — phone or messenger, address, dispatch.",
   howto_s1:"Call or message",howto_s1t:"506-001-057 — phone, WhatsApp, Telegram or Viber.",
@@ -2458,7 +2481,7 @@ en:{
   abt_vis_sub:"Roadside Assistance Warsaw 24h",abt_badge:"Trust the professionals",
   gal_tag:"Gallery",gal_title:"PHOTOS FROM OUR WORK",gal_desc:"Professional roadside assistance in Warsaw.",gal_seo_title:"Photo gallery — tow truck Warsaw, flatbed towing 24/7 | INNSER",gal_seo_desc:"Real INNSER jobs: flatbed towing Warsaw, roadside assistance 24/7, luxury car transport, accident recovery, cash for cars. Call 506-001-057.",gal_keywords:"tow truck warsaw, flatbed towing warsaw, roadside assistance warsaw, car towing warsaw, accident recovery warsaw, cash for cars warsaw, tow truck photos",gal_more:"More photos coming soon...",
   map_tag:"Location",map_title:"OUR LOCATION",map_desc:"INNSER base in Warsaw. Coverage up to 500 km.",
-  prices_tag:"Pricing",prices_title:"PRICES & TOW CALCULATOR",prices_abroad:"Car transport by flatbed abroad — quote by phone only!",prices_desc:"Enter from–to or distance in km for an estimated price. Exact quote: 506-001-057.",prices_calc_link:"Tow price calculator →",
+  prices_tag:"Pricing",prices_title:"PRICES & TOW CALCULATOR",prices_abroad:"Car transport by flatbed abroad — quote by phone only!",prices_desc:"Enter from–to or distance in km for an estimated price. Exact quote: 506-001-057.",prices_calc_link:"Tow price calculator →",prices_table_tow_h:"Tow truck / flatbed across Poland",prices_table_other_h:"Other services",prices_th_dist:"Distance",prices_th_price:"Price",prices_th_svc:"Service",prices_r_15:"up to 15 km",prices_r_60_100:"10 zł per km",prices_r_100p:"from 100 km",prices_r_100p_v:"9 zł per km",prices_svc_jump:"Jump start",prices_svc_jump_v:"from 150 zł",prices_svc_lock:"Emergency car unlocking",prices_svc_lock_v:"from 300 zł",prices_table_note:"All prices are net (excluding VAT). We will confirm the exact price by phone before dispatch.",prices_table_surcharge:"Surcharges: locked wheels (handbrake, gearbox, no key) — +100 zł; underground car park — +200 zł.",
   blog_tag:"Blog",blog_title:"TIPS AND NEWS",blog_desc:"Tips on <strong>breakdowns</strong>, <strong>flatbed towing</strong>, <strong>towing</strong> and <strong>roadside assistance Warsaw</strong>.",
   b1_t:"When your <strong>car won't start in winter</strong>",b1_d:"<strong>Jump start</strong>, battery & <strong>roadside help</strong> in cold weather.",
   b2_t:"Waiting safely for <strong>roadside assistance</strong>",b2_d:"Hard shoulder, triangle, <strong>towing</strong> — safety rules.",
@@ -2579,9 +2602,9 @@ en:{
   svc2_faq3q:"Do you jump-start vans, SUVs and motorcycles?",
   svc2_faq3a:"Yes — cars, vans, SUVs/jeeps, motorcycles and scooters when battery access is safe.",
   svc2_faq4q:"How do I order a jump-start service?",
-  svc2_faq4a:"Call <strong class=\"xb\">506-001-057</strong> or message WhatsApp, Telegram or Viber. Give your address — we work <strong class=\"xb\">24/7</strong>, from <strong class=\"xb\">100 zł</strong> upfront.",
+  svc2_faq4a:"Call <strong class=\"xb\">506-001-057</strong> or message WhatsApp, Telegram or Viber. Give your address — we work <strong class=\"xb\">24/7</strong>, from <strong class=\"xb\">150 zł</strong> upfront.",
   svc2_h_order:"How to order a jump start in Warsaw?",
-  svc2_p_order:"To <strong class=\"xb\">order a jump-start service</strong>, call <strong class=\"xb\">506-001-057</strong> or write on <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> or <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Tell us the address — we come <strong class=\"xb\">around the clock</strong> when the <strong class=\"xb\">battery is dead</strong>. <strong class=\"xb\">Affordable jump start</strong> in Warsaw — from <strong class=\"xb\">100 zł</strong>, price upfront.",
+  svc2_p_order:"To <strong class=\"xb\">order a jump-start service</strong>, call <strong class=\"xb\">506-001-057</strong> or write on <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> or <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Tell us the address — we come <strong class=\"xb\">around the clock</strong> when the <strong class=\"xb\">battery is dead</strong>. <strong class=\"xb\">Affordable jump start</strong> in Warsaw — from <strong class=\"xb\">150 zł</strong>, price upfront.",
   svc2_ph3:"Jump start with cables — quick battery start on the spot",
   svc2_ph2:"Jump start — professional jumper cables, INNSER",
   svc2_ph1:"Jump start with cables — also at night and in car parks, Warsaw",
@@ -2590,7 +2613,7 @@ en:{
   svc2_link_boost:"Jump start with booster →",
   svc2_more:"Other INNSER services",
   svc2_p9:"Need to <strong class=\"xb\">order a jump start</strong>? Call <strong class=\"xb\">506-001-057</strong> — or WhatsApp / Telegram / Viber. We work <strong class=\"xb\">24/7</strong>. <strong class=\"xb\">INNSER</strong>: fast arrival, careful work, clear price.",
-  svc2_p8:"<strong class=\"xb\">Jump start with cables</strong> in Warsaw — usually <strong class=\"xb\">from 100 zł</strong>, quoted before we start. If the battery dies again or you need a workshop, we can help with a <a href=\"/en/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">booster start</strong></a> or a <a href=\"/en/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">flatbed</strong></a>.",
+  svc2_p8:"<strong class=\"xb\">Jump start with cables</strong> in Warsaw — usually <strong class=\"xb\">from 150 zł</strong>, quoted before we start. If the battery dies again or you need a workshop, we can help with a <a href=\"/en/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">booster start</strong></a> or a <a href=\"/en/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">flatbed</strong></a>.",
   svc2_h8:"Price — and what if it still will not run",
   svc2_p7:"We cover all of Warsaw: including <strong class=\"xb\">Mokotów</strong>, <strong class=\"xb\">Ursynów</strong>, <strong class=\"xb\">Wola</strong>, <strong class=\"xb\">Ochota</strong>, <strong class=\"xb\">Śródmieście</strong>, <strong class=\"xb\">Żoliborz</strong>, <strong class=\"xb\">Bielany</strong>, <strong class=\"xb\">Bemowo</strong>, <strong class=\"xb\">Praga-South</strong>, <strong class=\"xb\">Praga-North</strong>, <strong class=\"xb\">Targówek</strong>, <strong class=\"xb\">Białołęka</strong>, <strong class=\"xb\">Wawer</strong>, <strong class=\"xb\">Wilanów</strong>, <strong class=\"xb\">Ursus</strong>, <strong class=\"xb\">Włochy</strong> and the rest. City arrival is usually <strong class=\"xb\">20–30 minutes</strong> (traffic dependent). Nearby areas too — ask by phone.",
   svc2_h7:"Warsaw districts we cover",
@@ -2599,7 +2622,7 @@ en:{
   svc2_p5:"We jump-start more than passenger cars. We also help with <strong class=\"xb\">vans / buses</strong>, <strong class=\"xb\">SUVs / jeeps</strong>, <strong class=\"xb\">motorcycles</strong> and <strong class=\"xb\">scooters</strong> when battery access is safe. If the battery is deeply flat or the vehicle is unusual, we say straight away whether cables will do or a booster is wiser.",
   svc2_h5:"Cars, vans, SUVs, motorcycles and scooters",
   svc2_keywords:"order jump start Warsaw, cheap jump start Warsaw, dead battery Warsaw, jump start with cables 24/7, how to order jump start, INNSER",
-  svc2_seo_desc:"How to order a jump start in Warsaw 24/7 — dead battery, from 100 zł. Call 506-001-057, WhatsApp, Telegram, Viber.",
+  svc2_seo_desc:"How to order a jump start in Warsaw 24/7 — dead battery, from 150 zł. Call 506-001-057, WhatsApp, Telegram, Viber.",
   svc2_seo_title:"Jump Start Warsaw 24h | Order the service | INNSER",
   svc3_h2:"Emergency booster jump start — Warsaw 24h",
   svc3_p1:"Flat battery? Car will not start and cables may not be enough? <strong class=\"xb\">INNSER</strong> is your <strong class=\"xb\">roadside battery help</strong> in Warsaw: we arrive with a professional jump starter and start the vehicle on the spot — no second car needed. Call <strong class=\"xb\">506-001-057</strong> — EN / PL / RU / UA.",
@@ -2729,7 +2752,7 @@ en:{
   bp_b1_h4:"3. When to call for help?",
   bp_b1_p4:"No cables, no booster, no second driver — or the car is stuck in an <strong>underground garage</strong>? Call INNSER. In Warsaw we usually arrive in 20-30 minutes and <strong>jump start</strong> your car even with a completely dead battery — we carry powerful boosters.",
   bp_b1_h5:"How much does a jump start cost?",
-  bp_b1_p5:"<strong>A jump start in Warsaw — from 100 PLN</strong>. If the battery needs replacing and the car must go to a workshop, a <strong>flatbed costs from 250 PLN</strong> (up to 15 km within the city). We give the price upfront by phone, with no hidden fees. Call 24/7: <strong>506-001-057</strong>.",
+  bp_b1_p5:"<strong>A jump start in Warsaw — from 150 PLN</strong>. If the battery needs replacing and the car must go to a workshop, a <strong>flatbed costs from 250 PLN</strong> (up to 15 km within the city). We give the price upfront by phone, with no hidden fees. Call 24/7: <strong>506-001-057</strong>.",
   bp_b2_back:"← Back to blog",
   bp_b2_p1:"A breakdown or minor crash on the road is always stressful. Before you deal with the car, take care of the safety of yourself, your passengers and other drivers — that comes first. A few simple steps genuinely reduce the risk of a serious incident.",
   bp_b2_h2:"Pull over and turn on hazard lights",
@@ -2769,7 +2792,7 @@ en:{
   bp_b5_h4:"Short trips and winter",
   bp_b5_p4:"Frequent short drives don't let the battery recharge. Before winter, top it up with an external charger — frost can finish off a weak battery in no time.",
   bp_b5_h5:"Battery dead? We'll help",
-  bp_b5_p5:"If the car still won't start, call INNSER — we'll <strong>jump start your car from 100 PLN</strong>, even with a completely dead battery. If the battery needs replacing and the car has to go to a workshop, a <strong>flatbed from 250 PLN</strong> (up to 15 km). Available 24/7: <strong>506-001-057</strong>.",
+  bp_b5_p5:"If the car still won't start, call INNSER — we'll <strong>jump start your car from 150 PLN</strong>, even with a completely dead battery. If the battery needs replacing and the car has to go to a workshop, a <strong>flatbed from 250 PLN</strong> (up to 15 km). Available 24/7: <strong>506-001-057</strong>.",
   bp_b6_back:"← Back to blog",
   bp_b6_p1:"A breakdown on the motorway — A2, S2, S7, S8 or S17 — is an especially dangerous situation. At 120-140 km/h every second and the right reaction matter. Here's what to do step by step.",
   bp_b6_h2:"Move onto the emergency lane immediately",
@@ -2779,7 +2802,7 @@ en:{
   bp_b6_h4:"Where to wait safely?",
   bp_b6_p4:"Leave the car through the barrier-side door and move with your passengers behind the crash barrier. Never stand next to the car on the road side or between the vehicle and the barrier.",
   bp_b6_h5:"How much is help on the motorway?",
-  bp_b6_p5:"Call INNSER — we cover the routes around Warsaw 24/7 and arrive as fast as possible. <strong>Towing from 250 PLN</strong> (up to 15 km; longer routes quoted individually) and a <strong>jump start from 100 PLN</strong>. Price upfront, no hidden fees: <strong>506-001-057</strong>.",
+  bp_b6_p5:"Call INNSER — we cover the routes around Warsaw 24/7 and arrive as fast as possible. <strong>Towing from 250 PLN</strong> (up to 15 km; longer routes quoted individually) and a <strong>jump start from 150 PLN</strong>. Price upfront, no hidden fees: <strong>506-001-057</strong>.",
   bp_b7_back:"← Back to blog",
   bp_b7_stag:"Blog • 20 March 2026",
   bp_b7_badge:"🔑 Car lockout",
@@ -2936,11 +2959,11 @@ ru:{
   home_tw_desc:"Как заказать эвакуатор в Варшаве — звонок или WhatsApp / Telegram / Viber. 506-001-057.",
   hero_call:"Звоните 506-001-057",hero_order:"Заказать эвакуатор",hero_svc:"Наши услуги",
   sticky_call_lbl:"Звоните сейчас",sticky_call_aria:"Позвонить",call_aria:"Позвонить",
-  hcard_t:"Посчитай цену сам",hcard_d:"Откуда–куда или км — ориентировочная цена сразу.",hcard_more:"Посчитай цену сам →",
+  hcard_t:"Все цены",hcard_d:"Эвакуатор от 250 zł · Прикурить от 150 zł · Аварийное открытие от 300 zł",hcard_more:"Все цены",hcard_teaser:"Эвакуатор от 250 zł · Прикурить от 150 zł · Аварийное открытие от 300 zł",hcard_prices_cta:"Все цены",
   hs_avail:"Доступность",hs_range:"Радиус",hs_time:"Приезд",hs_lang:"Языки",
   svc_tag:"Наши услуги",svc_title:"ПОМОЩЬ В ЛЮБОЙ СИТУАЦИИ",svc_desc:"<strong>Услуги эвакуатора в Варшаве</strong> и окрестностях: эвакуация, лавета, прикур, замена колеса, открытие авто. Честная оценка по звонку. Быстро и профессионально, <strong>24/7</strong>.",svc_all:"Все услуги →",
   svc1_t:"Эвакуатор в Варшаве 24/7",svc1_d:"Эвакуатор Варшава 24/7 — цена от 250 зл",svc1_seo_title:"Эвакуатор в Варшаве — заказать услугу 24/7 — Разговариваем на Русском | INNSER",svc1_seo_desc:"Эвакуатор в Варшаве — заказать услугу 24/7. Разговариваем на Русском. От 250 зл. Тел. 506-001-057.",svc1_keywords:"эвакуатор в Варшаве, как заказать эвакуатор в варшаве, как вызвать эвакуатор, услуги эвакуатора в варшаве, заказать эвакуатор в варшаве, эвакуатор Варшава 24/7, Ewakuator Warszawa, помощь на дороге Варшава, от 250 зл, INNSER",
-  svc2_t:"Прикурить машину (кабелями)",svc2_d:"Прикурить машину кабелями 24/7. Разряженный аккумулятор — от 100 зл.",svc2_seo_title:"Как заказать услугу прикурить машину в Варшаве 24/7 | INNSER",svc2_seo_desc:"Как заказать услугу прикурить машину в Варшаве: сел аккумулятор — приедем круглосуточно. Дешево прикурить машину от 100 зл. 506-001-057.",svc2_keywords:"заказать услугу прикурить машину, как заказать услугу прикурить машину, как заказать услугу прикурить машину в варшаве, дешево прикурить машину, сел аккумулятор варшава, прикурить машину в варшаве, прикурить кабелями 24/7, INNSER",
+  svc2_t:"Прикурить машину (кабелями)",svc2_d:"Прикурить машину кабелями 24/7. Разряженный аккумулятор — от 150 зл.",svc2_seo_title:"Как заказать услугу прикурить машину в Варшаве 24/7 | INNSER",svc2_seo_desc:"Как заказать услугу прикурить машину в Варшаве: сел аккумулятор — приедем круглосуточно. Дешево прикурить машину от 150 зл. 506-001-057.",svc2_keywords:"заказать услугу прикурить машину, как заказать услугу прикурить машину, как заказать услугу прикурить машину в варшаве, дешево прикурить машину, сел аккумулятор варшава, прикурить машину в варшаве, прикурить кабелями 24/7, INNSER",
   svc3_t:"Прикурить бустером",svc3_d:"Прикурить машину бустером 24/7. Разряженный аккумулятор — от 150 зл.",
   svc4_t:"Замена колеса",svc4_d:"Замена колеса на дороге 24/7 — от 250 зл. Трассы, окружная, партнёрский шиномонтаж.",
   svc5_t:"Аварийное открытие авто",svc5_d:"Аварийное открытие авто 24/7. Проверяем документы. Варшава и пригороды.",
@@ -2977,9 +3000,11 @@ ru:{
   faq_q3:"Как заказать эвакуатор в Варшаве?",faq_a3:"Наберите 506-001-057, скажите адрес, где находитесь, и закажите услугу эвакуатора. Либо напишите нам в WhatsApp, Telegram или Viber — ответим и отправим ближайший эвакуатор.",
   faq_q4:"Заедет ли эвакуатор на подземный паркинг?",faq_a4:"Да. У нас низкопрофильное оборудование для подземных паркингов торговых центров, жилых комплексов и офисов по всей Варшаве.",
   faq_q5:"В каком районе вы работаете?",faq_a5:"Варшава и все районы, пригороды и вся Польша в радиусе до 500 км. Транспортировка также по Европе.",
-  faq_q6:"Можете прикурить машину, если аккумулятор полностью разряжен?",faq_a6:"Да, прикурим даже при полностью разряженном аккумуляторе — у нас мощный бустер. Заведём авто даже в подземном паркинге. Цена — от 100 зл. Прикуривание кабелями или бустером 24/7. Звоните: 506-001-057.",
+  faq_q6:"Можете прикурить машину, если аккумулятор полностью разряжен?",faq_a6:"Да, прикурим даже при полностью разряженном аккумуляторе — у нас мощный бустер. Заведём авто даже в подземном паркинге. Цена — от 150 зл. Прикуривание кабелями или бустером 24/7. Звоните: 506-001-057.",
   faq_q7:"Как вызвать эвакуатор в Варшаве?",faq_a7:"Позвоните на 506-001-057 или напишите в WhatsApp, Telegram или Viber. Назовите адрес, где вы — вызовем ближайший эвакуатор, обычно за 20–30 минут.",
   faq_q8:"Какие услуги эвакуатора в Варшаве вы оказываете?",faq_a8:"Услуги эвакуатора в Варшаве: эвакуация / лавета, прикур кабелями и бустером, замена колеса, аварийное открытие, выезд с подземного паркинга, скупка и утилизация авто. Круглосуточно — 506-001-057.",
+  faq_q9:"Есть ли доплата, если колёса машины заблокированы?",faq_a9:"Да, +100 zł. Если у машины заблокированы колёса (ручник, коробка передач, нет ключа), мы используем подкатные тележки — это дополнительная работа. Точную цену назовём по телефону до выезда.",
+  faq_q10:"Сколько стоит эвакуация из подземного паркинга?",faq_a10:"К тарифу добавляется 200 zł. Перед выездом уточните высоту въезда в паркинг — мы подберём подходящую машину.",
   howto_name:"Как заказать эвакуатор в Варшаве",
   howto_desc:"Заказать или вызвать эвакуатор INNSER в Варшаве — 3 шага: звонок или мессенджер, адрес, выезд.",
   howto_s1:"Позвоните или напишите",howto_s1t:"Номер 506-001-057 — телефон, WhatsApp, Telegram или Viber.",
@@ -2994,7 +3019,7 @@ ru:{
   abt_vis_sub:"Эвакуатор Круглосуточный Варшава",abt_badge:"Доверьтесь профессионалам",
   gal_tag:"Галерея",gal_title:"ФОТО НАШИХ РАБОТ",gal_desc:"Круглосуточный эвакуатор Варшава.",gal_seo_title:"Галерея фото — эвакуатор Варшава 24/7 | INNSER",gal_seo_desc:"Фото реальных выездов INNSER: эвакуатор Варшава, эвакуация авто 24/7, перевозка премиум авто, эвакуация после ДТП, скуп авто. Тел. 506-001-057.",gal_keywords:"эвакуатор варшава, евакуатор варшава, evakuator warszawa, эвакуация автомобиля варшава, помощь на дороге варшава, эвакуация после дтп, скуп авто варшава, фото эвакуатора",gal_more:"Больше фото скоро...",
   map_tag:"Местоположение",map_title:"НАШ АДРЕС",map_desc:"База в Варшаве. Радиус 500 км.",
-  prices_tag:"Цены",prices_title:"ЦЕНЫ И КАЛЬКУЛЯТОР ЭВАКУАЦИИ",prices_abroad:"Перевозка автомобиля эвакуатором за границу — расчёт только по телефону!",prices_desc:"Укажите откуда–куда или км — увидите ориентировочную цену. Точный расчёт: 506-001-057.",prices_calc_link:"Калькулятор стоимости эвакуации →",
+  prices_tag:"Цены",prices_title:"ЦЕНЫ И КАЛЬКУЛЯТОР ЭВАКУАЦИИ",prices_abroad:"Перевозка автомобиля эвакуатором за границу — расчёт только по телефону!",prices_desc:"Укажите откуда–куда или км — увидите ориентировочную цену. Точный расчёт: 506-001-057.",prices_calc_link:"Калькулятор стоимости эвакуации →",prices_table_tow_h:"Эвакуатор / лавета по Польше",prices_table_other_h:"Другие услуги",prices_th_dist:"Дистанция",prices_th_price:"Цена",prices_th_svc:"Услуга",prices_r_15:"до 15 км",prices_r_60_100:"10 zł за 1 км",prices_r_100p:"от 100 км",prices_r_100p_v:"9 zł за 1 км",prices_svc_jump:"Прикурить аккумулятор",prices_svc_jump_v:"от 150 zł",prices_svc_lock:"Аварийное открытие автомобиля",prices_svc_lock_v:"от 300 zł",prices_table_note:"Все цены указаны netto (без VAT). Точную стоимость назовём по телефону до выезда.",prices_table_surcharge:"Доплаты: заблокированные колёса (ручник, коробка, нет ключа) — +100 zł; подземный паркинг — +200 zł.",
   blog_tag:"Блог",blog_title:"СОВЕТЫ И НОВОСТИ",blog_desc:"Советы по поломкам и эвакуации.",
   b1_t:"Что делать если авто не заводится зимой?",b1_d:"Инструкция в мороз.",
   b2_t:"Как безопасно ждать помощь?",b2_d:"Правила безопасности.",
@@ -3129,7 +3154,7 @@ ru:{
   bp_b1_h4:"3. Когда звонить за помощью?",
   bp_b1_p4:"Нет кабелей, бустера и второго водителя, или машина стоит в <strong>подземном паркинге</strong>? Звоните в INNSER. По Варшаве приезжаем обычно за 20-30 минут и <strong>прикуриваем авто</strong> даже при полностью разряженном аккумуляторе — у нас мощные бустеры.",
   bp_b1_h5:"Сколько стоит прикурить машину?",
-  bp_b1_p5:"<strong>Прикуривание (прикур) по Варшаве — от 100 зл</strong>. Если аккумулятор под замену, а авто нужно отвезти в сервис, <strong>эвакуатор обойдётся от 250 зл</strong> (до 15 км в черте города). Цену называем заранее по телефону, без скрытых доплат. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. Звоните круглосуточно: <strong>506-001-057</strong>.",
+  bp_b1_p5:"<strong>Прикуривание (прикур) по Варшаве — от 150 зл</strong>. Если аккумулятор под замену, а авто нужно отвезти в сервис, <strong>эвакуатор обойдётся от 250 зл</strong> (до 15 км в черте города). Цену называем заранее по телефону, без скрытых доплат. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. Звоните круглосуточно: <strong>506-001-057</strong>.",
   bp_b2_back:"← Назад к блогу",
   bp_b2_p1:"Поломка или мелкое ДТП на дороге — всегда стресс. Прежде чем заниматься машиной, позаботьтесь о безопасности: своей, пассажиров и других водителей — это главное. Несколько простых шагов реально снижают риск опасной ситуации.",
   bp_b2_h2:"Съезжайте на обочину и включите аварийку",
@@ -3169,7 +3194,7 @@ ru:{
   bp_b5_h4:"Короткие поездки и зима",
   bp_b5_p4:"Частые поездки на короткие расстояния не дают аккумулятору дозарядиться. Перед зимой зарядите его внешним устройством — мороз мгновенно добьёт ослабленную батарею.",
   bp_b5_h5:"Аккумулятор сел? Поможем",
-  bp_b5_p5:"Если авто всё же не заводится, звоните в INNSER — <strong>прикурим авто от 100 зл</strong>, даже при полностью разряженном аккумуляторе. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. Если батарея под замену, а машину нужно доставить в сервис — <strong>эвакуатор от 250 зл</strong> (до 15 км). Связь 24/7: <strong>506-001-057</strong>.",
+  bp_b5_p5:"Если авто всё же не заводится, звоните в INNSER — <strong>прикурим авто от 150 зл</strong>, даже при полностью разряженном аккумуляторе. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. Если батарея под замену, а машину нужно доставить в сервис — <strong>эвакуатор от 250 зл</strong> (до 15 км). Связь 24/7: <strong>506-001-057</strong>.",
   bp_b6_back:"← Назад к блогу",
   bp_b6_p1:"Поломка на автостраде — A2, S2, S7, S8 или S17 — особенно опасная ситуация. На скорости 120-140 км/ч важна каждая секунда и правильная реакция. Вот что делать по шагам.",
   bp_b6_h2:"Сразу уходите на аварийную полосу",
@@ -3179,7 +3204,7 @@ ru:{
   bp_b6_h4:"Где безопасно ждать?",
   bp_b6_p4:"Выходите из машины через дверь со стороны барьера и уведите пассажиров за отбойник. Никогда не стойте у авто со стороны проезжей части или между машиной и барьером.",
   bp_b6_h5:"Сколько стоит помощь на автостраде?",
-  bp_b6_p5:"Вызывайте INNSER — работаем на трассах вокруг Варшавы 24/7 и приезжаем максимально быстро. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. <strong>Эвакуация от 250 зл</strong> (до 15 км; более длинные маршруты считаем индивидуально), а <strong>прикур авто от 100 зл</strong>. Цена заранее, без скрытых доплат: <strong>506-001-057</strong>.",
+  bp_b6_p5:"Вызывайте INNSER — работаем на трассах вокруг Варшавы 24/7 и приезжаем максимально быстро. Нужен <a href=\"/ru/\"><strong>эвакуатор Варшава</strong></a> или <a href=\"/ru/svc1/\"><strong>заказать эвакуатор</strong></a>. <strong>Эвакуация от 250 зл</strong> (до 15 км; более длинные маршруты считаем индивидуально), а <strong>прикур авто от 150 зл</strong>. Цена заранее, без скрытых доплат: <strong>506-001-057</strong>.",
   bp_b7_back:"← Назад к блогу",
   bp_b7_stag:"Блог • 20 марта 2026",
   bp_b7_badge:"🔑 Открытие автомобилей",
@@ -3336,9 +3361,9 @@ ru:{
   svc2_faq3q:"Прикуриваете бусы, джипы и мотоциклы?",
   svc2_faq3a:"Да — легковые, бусы, SUV/джипы, мотоциклы и скутеры, если доступ к аккумулятору безопасный.",
   svc2_faq4q:"Как заказать услугу прикурить машину?",
-  svc2_faq4a:"Позвоните на <strong class=\"xb\">506-001-057</strong> или напишите в WhatsApp, Telegram или Viber. Назовите адрес — работаем <strong class=\"xb\">круглосуточно</strong>, <strong class=\"xb\">дешево прикурить машину</strong> от <strong class=\"xb\">100 зл</strong>, цена до выезда.",
+  svc2_faq4a:"Позвоните на <strong class=\"xb\">506-001-057</strong> или напишите в WhatsApp, Telegram или Viber. Назовите адрес — работаем <strong class=\"xb\">круглосуточно</strong>, <strong class=\"xb\">дешево прикурить машину</strong> от <strong class=\"xb\">150 зл</strong>, цена до выезда.",
   svc2_h_order:"Как заказать услугу прикурить машину в Варшаве?",
-  svc2_p_order:"Чтобы <strong class=\"xb\">заказать услугу прикурить машину</strong> (автомобиль), наберите <strong class=\"xb\">506-001-057</strong> или напишите в <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> или <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Скажите адрес — приедем, если <strong class=\"xb\">сел аккумулятор</strong>. Работаем <strong class=\"xb\">круглосуточно</strong>. <strong class=\"xb\">Дешево прикурить машину</strong> в Варшаве — от <strong class=\"xb\">100 зл</strong>, сумму называем заранее.",
+  svc2_p_order:"Чтобы <strong class=\"xb\">заказать услугу прикурить машину</strong> (автомобиль), наберите <strong class=\"xb\">506-001-057</strong> или напишите в <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> или <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Скажите адрес — приедем, если <strong class=\"xb\">сел аккумулятор</strong>. Работаем <strong class=\"xb\">круглосуточно</strong>. <strong class=\"xb\">Дешево прикурить машину</strong> в Варшаве — от <strong class=\"xb\">150 зл</strong>, сумму называем заранее.",
   svc2_ph3:"Прикурить кабелями — быстрый запуск аккумулятора на месте",
   svc2_ph2:"Прикурить кабелями — профессиональные пусковые провода INNSER",
   svc2_ph1:"Прикурить кабелями — ночью и на парковке, Варшава",
@@ -3347,7 +3372,7 @@ ru:{
   svc2_link_boost:"Прикурить бустером →",
   svc2_more:"Другие услуги INNSER",
   svc2_p9:"Нужно <strong class=\"xb\">заказать услугу прикурить машину</strong>? Звоните <strong class=\"xb\">506-001-057</strong> — или WhatsApp / Telegram / Viber. Работаем <strong class=\"xb\">круглосуточно</strong>. <strong class=\"xb\">INNSER</strong>: быстрый выезд, аккуратная работа, понятная цена.",
-  svc2_p8:"<strong class=\"xb\">Прикурить кабелями</strong> по Варшаве — ориентир <strong class=\"xb\">от 100 зл</strong>, фиксируем до старта. Если аккумулятор сразу садится или нужен сервис — поможем <a href=\"/ru/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">бустером</strong></a> или <a href=\"/ru/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">лаветой</strong></a>.",
+  svc2_p8:"<strong class=\"xb\">Прикурить кабелями</strong> по Варшаве — ориентир <strong class=\"xb\">от 150 зл</strong>, фиксируем до старта. Если аккумулятор сразу садится или нужен сервис — поможем <a href=\"/ru/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">бустером</strong></a> или <a href=\"/ru/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">лаветой</strong></a>.",
   svc2_h8:"Цена и что делать, если снова не заводится",
   svc2_p7:"Покрываем всю Варшаву: в том числе <strong class=\"xb\">Мокотув</strong>, <strong class=\"xb\">Урсынув</strong>, <strong class=\"xb\">Воля</strong>, <strong class=\"xb\">Охота</strong>, <strong class=\"xb\">Центр</strong>, <strong class=\"xb\">Жолибож</strong>, <strong class=\"xb\">Беляны</strong>, <strong class=\"xb\">Бемово</strong>, <strong class=\"xb\">Прага-Полудне</strong>, <strong class=\"xb\">Прага-Пулноц</strong>, <strong class=\"xb\">Таргувек</strong>, <strong class=\"xb\">Бялоленка</strong>, <strong class=\"xb\">Вавер</strong>, <strong class=\"xb\">Вилянув</strong>, <strong class=\"xb\">Урсус</strong>, <strong class=\"xb\">Влохи</strong> и остальные районы. По городу обычно <strong class=\"xb\">20–30 минут</strong> (зависит от пробок). Ближние окрестности — уточним по телефону.",
   svc2_h7:"Районы Варшавы — куда выезжаем",
@@ -3489,11 +3514,11 @@ ua:{
   home_tw_desc:"Евакуатор і лавета Варшава: прикур, евакуація. Фіксована ціна. 506-001-057.",
   hero_call:"Дзвоніть 506-001-057",hero_order:"Замовити евакуатор",hero_svc:"Наші послуги",
   sticky_call_lbl:"Дзвоніть зараз",sticky_call_aria:"Зателефонувати",call_aria:"Зателефонувати",
-  hcard_t:"Порахуй ціну сам",hcard_d:"Звідки–куди або км — орієнтовна ціна одразу.",hcard_more:"Порахуй ціну сам →",
+  hcard_t:"Усі ціни",hcard_d:"Евакуатор від 250 zł · Прикурити від 150 zł · Аварійне відкриття від 300 zł",hcard_more:"Усі ціни",hcard_teaser:"Евакуатор від 250 zł · Прикурити від 150 zł · Аварійне відкриття від 300 zł",hcard_prices_cta:"Усі ціни",
   hs_avail:"Доступність",hs_range:"Радіус",hs_time:"Приїзд",hs_lang:"Мови",
   svc_tag:"Наші послуги",svc_title:"ДОПОМОГА В БУДЬ-ЯКІЙ СИТУАЦІЇ",svc_desc:"Повний комплекс послуг 24/7 — доступний евакуатор і евакуація, чесна оцінка дзвінком.",svc_all:"Усі послуги →",
   svc1_t:"Евакуатор у Варшаві 24/7",svc1_d:"Евакуатор Варшава 24/7 — ціна від 250 зл",svc1_seo_title:"Евакуатор у Варшаві — замовити послугу 24/7 — Розмовляємо Українською | INNSER",svc1_seo_desc:"Евакуатор у Варшаві — замовити послугу 24/7. Розмовляємо Українською. Від 250 зл. Тел. 506-001-057.",svc1_keywords:"евакуатор у Варшаві, евакуатор Варшава 24/7, Ewakuator Warszawa, допомога на дорозі Варшава, транспорт машин, від 250 зл, INNSER",
-  svc2_t:"Прикурити кабелями",svc2_d:"Прикурити авто кабелями 24/7. Розряджений акумулятор — від 100 зл.",
+  svc2_t:"Прикурити кабелями",svc2_d:"Прикурити авто кабелями 24/7. Розряджений акумулятор — від 150 зл.",
   svc3_t:"Прикурити бустером",svc3_d:"Прикурити авто бустером 24/7. Розряджений акумулятор — від 150 зл.",
   svc4_t:"Заміна колеса",svc4_d:"Заміна колеса на дорозі 24/7 — від 250 зл. Траси, кільцева, партнерський шиномонтаж.",
   svc5_t:"Аварійне відкриття авто",svc5_d:"Аварійне відкриття авто 24/7. Перевіряємо документи. Варшава і передмістя.",
@@ -3530,9 +3555,11 @@ ua:{
   faq_q3:"Як замовити евакуатор у Варшаві?",faq_a3:"Наберіть 506-001-057, скажіть адресу, де ви знаходитесь, і замовте послугу. Або напишіть у WhatsApp, Telegram чи Viber — відповімо і надішлемо найближчий евакуатор.",
   faq_q4:"Чи заїде евакуатор на підземний паркінг?",faq_a4:"Так. У нас низькопрофільне обладнання для підземних паркінгів торгових центрів, житлових комплексів та офісів по всій Варшаві.",
   faq_q5:"У якому районі ви працюєте?",faq_a5:"Варшава та всі райони, передмістя і вся Польща в радіусі до 500 км. Транспортування також Європою.",
-  faq_q6:"Чи зможете прикурити авто, якщо акумулятор повністю розряджений?",faq_a6:"Так, прикуримо навіть за повністю розрядженого акумулятора — у нас потужний бустер. Заведемо авто навіть у підземному паркінгу. Ціна — від 100 зл. 24/7 Телефонуйте: 506-001-057.",
+  faq_q6:"Чи зможете прикурити авто, якщо акумулятор повністю розряджений?",faq_a6:"Так, прикуримо навіть за повністю розрядженого акумулятора — у нас потужний бустер. Заведемо авто навіть у підземному паркінгу. Ціна — від 150 зл. 24/7 Телефонуйте: 506-001-057.",
   faq_q7:"Як викликати евакуатор у Варшаві?",faq_a7:"Зателефонуйте на 506-001-057 або напишіть у WhatsApp, Telegram чи Viber. Назвіть адресу — надішлемо найближчий евакуатор, зазвичай за 20–30 хвилин.",
   faq_q8:"Які послуги евакуатора у Варшаві ви надаєте?",faq_a8:"Послуги евакуатора у Варшаві: евакуація / лавета, прикур кабелями та бустером, заміна колеса, аварійне відкриття, виїзд з підземного паркінгу, викуп і утилізація авто. Цілодобово — 506-001-057.",
+  faq_q9:"Чи є доплата, якщо колеса авто заблоковані?",faq_a9:"Так, +100 zł. Якщо колеса заблоковані (ручник, коробка передач, немає ключа), ми використовуємо підкатні візки — це додаткова робота. Точну ціну назвемо телефоном до виїзду.",
+  faq_q10:"Скільки коштує евакуація з підземного паркінгу?",faq_a10:"До тарифу додається 200 zł. Перед виїздом уточніть висоту в’їзду до паркінгу — ми підберемо відповідну машину.",
   howto_name:"Як замовити евакуатор у Варшаві",
   howto_desc:"Замовити або викликати евакуатор INNSER у Варшаві — 3 кроки: дзвінок чи месенджер, адреса, виїзд.",
   howto_s1:"Зателефонуйте або напишіть",howto_s1t:"Номер 506-001-057 — телефон, WhatsApp, Telegram чи Viber.",
@@ -3547,7 +3574,7 @@ ua:{
   abt_vis_sub:"Евакуатор Варшава Цілодобовий",abt_badge:"Довіртесь професіоналам",
   gal_tag:"Галерея",gal_title:"ФОТО НАШИХ РОБІТ",gal_desc:"Евакуатор та допомога на дорозі у Варшаві.",gal_seo_title:"Галерея фото — евакуатор Варшава 24/7 | INNSER",gal_seo_desc:"Фото реальних виїздів INNSER: евакуатор Варшава, евакуація авто 24/7, перевезення преміум авто, евакуація після ДТП, викуп авто. Тел. 506-001-057.",gal_keywords:"евакуатор варшава, євакуатор варшава, эвакуатор варшава, evakuator warszawa, евакуація авто варшава, допомога на дорозі варшава, евакуація після дтп, викуп авто варшава, фото евакуатора",gal_more:"Більше фото незабаром...",
   map_tag:"Розташування",map_title:"НАША АДРЕСА",map_desc:"База у Варшаві. Радіус 500 км.",
-  prices_tag:"Ціни",prices_title:"ЦІНИ ТА КАЛЬКУЛЯТОР ЕВАКУАЦІЇ",prices_abroad:"Перевезення автомобіля евакуатором за кордон — розрахунок лише телефоном!",prices_desc:"Вкажіть звідки–куди або км — побачите орієнтовну ціну. Точний розрахунок: 506-001-057.",prices_calc_link:"Калькулятор вартості евакуації →",
+  prices_tag:"Ціни",prices_title:"ЦІНИ ТА КАЛЬКУЛЯТОР ЕВАКУАЦІЇ",prices_abroad:"Перевезення автомобіля евакуатором за кордон — розрахунок лише телефоном!",prices_desc:"Вкажіть звідки–куди або км — побачите орієнтовну ціну. Точний розрахунок: 506-001-057.",prices_calc_link:"Калькулятор вартості евакуації →",prices_table_tow_h:"Евакуатор / лавета по Польщі",prices_table_other_h:"Інші послуги",prices_th_dist:"Дистанція",prices_th_price:"Ціна",prices_th_svc:"Послуга",prices_r_15:"до 15 км",prices_r_60_100:"10 zł за 1 км",prices_r_100p:"від 100 км",prices_r_100p_v:"9 zł за 1 км",prices_svc_jump:"Прикурити акумулятор",prices_svc_jump_v:"від 150 zł",prices_svc_lock:"Аварійне відкриття автомобіля",prices_svc_lock_v:"від 300 zł",prices_table_note:"Усі ціни вказані netto (без VAT). Точну вартість назвемо телефоном до виїзду.",prices_table_surcharge:"Доплати: заблоковані колеса (ручник, коробка, немає ключа) — +100 zł; підземний паркінг — +200 zł.",
   blog_tag:"Блог",blog_title:"ПОРАДИ ТА НОВИНИ",blog_desc:"Поради щодо поломок.",
   b1_t:"Що робити якщо авто не заводиться взимку?",b1_d:"Інструкція в мороз.",
   b2_t:"Як безпечно чекати допомогу?",b2_d:"Правила безпеки.",
@@ -3668,9 +3695,9 @@ ua:{
   svc2_faq3q:"Чи прикурюєте буси, джипи та мотоцикли?",
   svc2_faq3a:"Так — легкові, буси, SUV/джипи, мотоцикли та скутери, якщо доступ до акумулятора безпечний.",
   svc2_faq4q:"Як замовити послугу прикурити авто?",
-  svc2_faq4a:"Зателефонуйте на <strong class=\"xb\">506-001-057</strong> або напишіть у WhatsApp, Telegram чи Viber. Назвіть адресу — працюємо <strong class=\"xb\">цілодобово</strong>, від <strong class=\"xb\">100 зл</strong>, ціна до виїзду.",
+  svc2_faq4a:"Зателефонуйте на <strong class=\"xb\">506-001-057</strong> або напишіть у WhatsApp, Telegram чи Viber. Назвіть адресу — працюємо <strong class=\"xb\">цілодобово</strong>, від <strong class=\"xb\">150 зл</strong>, ціна до виїзду.",
   svc2_h_order:"Як замовити послугу прикурити авто у Варшаві?",
-  svc2_p_order:"Щоб <strong class=\"xb\">замовити послугу прикурити авто</strong>, наберіть <strong class=\"xb\">506-001-057</strong> або напишіть у <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> чи <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Скажіть адресу — приїдемо, якщо <strong class=\"xb\">сів акумулятор</strong>. Працюємо <strong class=\"xb\">цілодобово</strong>. Прикурити авто у Варшаві — від <strong class=\"xb\">100 зл</strong>, суму називаємо заздалегідь.",
+  svc2_p_order:"Щоб <strong class=\"xb\">замовити послугу прикурити авто</strong>, наберіть <strong class=\"xb\">506-001-057</strong> або напишіть у <a href=\"https://wa.me/48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">WhatsApp</strong></a>, <a href=\"https://t.me/+48506001057\" target=\"_blank\" rel=\"noopener noreferrer\"><strong class=\"xb\">Telegram</strong></a> чи <a href=\"viber://chat?number=%2B48506001057\"><strong class=\"xb\">Viber</strong></a>. Скажіть адресу — приїдемо, якщо <strong class=\"xb\">сів акумулятор</strong>. Працюємо <strong class=\"xb\">цілодобово</strong>. Прикурити авто у Варшаві — від <strong class=\"xb\">150 зл</strong>, суму називаємо заздалегідь.",
   svc2_ph3:"Прикурити кабелями — швидкий запуск акумулятора на місці",
   svc2_ph2:"Прикурити кабелями — професійні пускові проводи INNSER",
   svc2_ph1:"Прикурити кабелями — вночі та на паркінгу, Варшава",
@@ -3679,7 +3706,7 @@ ua:{
   svc2_link_boost:"Прикурити бустером →",
   svc2_more:"Інші послуги INNSER",
   svc2_p9:"Потрібно <strong class=\"xb\">замовити послугу прикурити авто</strong>? Телефонуйте <strong class=\"xb\">506-001-057</strong> — або WhatsApp / Telegram / Viber. Працюємо <strong class=\"xb\">цілодобово</strong>. <strong class=\"xb\">INNSER</strong>: швидкий виїзд, акуратна робота, зрозуміла ціна.",
-  svc2_p8:"<strong class=\"xb\">Прикурити кабелями</strong> по Варшаві — орієнтир <strong class=\"xb\">від 100 зл</strong>, фіксуємо до старту. Якщо акумулятор одразу сідає або потрібен сервіс — допоможемо <a href=\"/uk/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">бустером</strong></a> або <a href=\"/uk/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">лафетою</strong></a>.",
+  svc2_p8:"<strong class=\"xb\">Прикурити кабелями</strong> по Варшаві — орієнтир <strong class=\"xb\">від 150 зл</strong>, фіксуємо до старту. Якщо акумулятор одразу сідає або потрібен сервіс — допоможемо <a href=\"/uk/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">бустером</strong></a> або <a href=\"/uk/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">лафетою</strong></a>.",
   svc2_h8:"Ціна і що робити, якщо знову не заводиться",
   svc2_p7:"Покриваємо всю Варшаву: зокрема <strong class=\"xb\">Мокотув</strong>, <strong class=\"xb\">Урсинув</strong>, <strong class=\"xb\">Воля</strong>, <strong class=\"xb\">Охота</strong>, <strong class=\"xb\">Центр</strong>, <strong class=\"xb\">Жолібож</strong>, <strong class=\"xb\">Беляни</strong>, <strong class=\"xb\">Бемово</strong>, <strong class=\"xb\">Прага-Південь</strong>, <strong class=\"xb\">Прага-Північ</strong>, <strong class=\"xb\">Таргувек</strong>, <strong class=\"xb\">Бялоленка</strong>, <strong class=\"xb\">Вавер</strong>, <strong class=\"xb\">Вілянув</strong>, <strong class=\"xb\">Урсус</strong>, <strong class=\"xb\">Влохи</strong> та інші райони. Містом зазвичай <strong class=\"xb\">20–30 хвилин</strong> (залежить від заторів). Ближні околиці — уточнимо телефоном.",
   svc2_h7:"Райони Варшави — куди виїжджаємо",
@@ -3688,7 +3715,7 @@ ua:{
   svc2_p5:"Прикурюємо не лише легкові. Допомагаємо також із <strong class=\"xb\">бусами</strong>, <strong class=\"xb\">джипами / SUV</strong>, <strong class=\"xb\">мотоциклами</strong> і <strong class=\"xb\">скутерами</strong> — якщо є безпечний доступ до акумулятора. Якщо батарея «в нуль» або техніка нестандартна, одразу скажемо: вистачить кабелів чи краще бустер.",
   svc2_h5:"Легкові, буси, джипи, мотоцикли та скутери",
   svc2_keywords:"замовити послугу прикурити авто, як замовити прикурити авто у варшаві, сів акумулятор варшава, прикурити авто варшава 24/7, прикурити кабелями, INNSER",
-  svc2_seo_desc:"Як замовити послугу прикурити авто у Варшаві 24/7 — сів акумулятор, від 100 зл. Тел. 506-001-057.",
+  svc2_seo_desc:"Як замовити послугу прикурити авто у Варшаві 24/7 — сів акумулятор, від 150 зл. Тел. 506-001-057.",
   svc2_seo_title:"Як замовити прикурити авто у Варшаві 24/7 | INNSER",
   svc3_h2:"Прикурити авто бустером — Варшава 24г",
   svc3_p1:"Сів акумулятор? Авто не заводиться, а кабелів може не вистачити? <strong class=\"xb\">INNSER</strong> — швидкий <strong class=\"xb\">прикур бустером</strong> у Варшаві: приїжджаємо з професійним пусковим пристроєм і заводимо авто на місці — без другої машини. Телефон: <strong class=\"xb\">506-001-057</strong> — UA / RU / PL / EN.",
@@ -3818,7 +3845,7 @@ ua:{
   bp_b1_h4:"3. Коли телефонувати по допомогу?",
   bp_b1_p4:"Немає кабелів, бустера і другого водія, або машина стоїть у <strong>підземному паркінгу</strong>? Телефонуйте в INNSER. По Варшаві приїжджаємо зазвичай за 20-30 хвилин і <strong>прикурюємо авто</strong> навіть за повністю розрядженого акумулятора — у нас потужні бустери.",
   bp_b1_h5:"Скільки коштує прикурити авто?",
-  bp_b1_p5:"<strong>Прикурювання (прикур) по Варшаві — від 100 зл</strong>. Якщо акумулятор під заміну, а авто треба відвезти в сервіс, <strong>евакуатор коштуватиме від 250 зл</strong> (до 15 км у межах міста). Ціну називаємо заздалегідь по телефону, без прихованих доплат. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. Телефонуйте цілодобово: <strong>506-001-057</strong>.",
+  bp_b1_p5:"<strong>Прикурювання (прикур) по Варшаві — від 150 зл</strong>. Якщо акумулятор під заміну, а авто треба відвезти в сервіс, <strong>евакуатор коштуватиме від 250 зл</strong> (до 15 км у межах міста). Ціну називаємо заздалегідь по телефону, без прихованих доплат. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. Телефонуйте цілодобово: <strong>506-001-057</strong>.",
   bp_b2_back:"← Назад до блогу",
   bp_b2_p1:"Поломка або дрібне ДТП на дорозі — завжди стрес. Перш ніж займатися машиною, подбайте про безпеку: свою, пасажирів та інших водіїв — це найголовніше. Кілька простих кроків реально знижують ризик небезпечної ситуації.",
   bp_b2_h2:"З'їжджайте на узбіччя і вмикайте аварійку",
@@ -3858,7 +3885,7 @@ ua:{
   bp_b5_h4:"Короткі поїздки та зима",
   bp_b5_p4:"Часті поїздки на короткі відстані не дають акумулятору дозарядитися. Перед зимою зарядіть його зовнішнім пристроєм — мороз миттєво доб'є ослаблену батарею.",
   bp_b5_h5:"Акумулятор сів? Допоможемо",
-  bp_b5_p5:"Якщо авто все ж не заводиться, телефонуйте в INNSER — <strong>прикуримо авто від 100 зл</strong>, навіть за повністю розрядженого акумулятора. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. Якщо батарея під заміну, а машину треба доставити в сервіс — <strong>евакуатор від 250 зл</strong> (до 15 км). Зв'язок 24/7: <strong>506-001-057</strong>.",
+  bp_b5_p5:"Якщо авто все ж не заводиться, телефонуйте в INNSER — <strong>прикуримо авто від 150 зл</strong>, навіть за повністю розрядженого акумулятора. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. Якщо батарея під заміну, а машину треба доставити в сервіс — <strong>евакуатор від 250 зл</strong> (до 15 км). Зв'язок 24/7: <strong>506-001-057</strong>.",
   bp_b6_back:"← Назад до блогу",
   bp_b6_p1:"Поломка на автостраді — A2, S2, S7, S8 чи S17 — особливо небезпечна ситуація. На швидкості 120-140 км/год важлива кожна секунда і правильна реакція. Ось що робити покроково.",
   bp_b6_h2:"Одразу з'їжджайте на аварійну смугу",
@@ -3868,7 +3895,7 @@ ua:{
   bp_b6_h4:"Де безпечно чекати?",
   bp_b6_p4:"Виходьте з машини через двері з боку бар'єру і відведіть пасажирів за відбійник. Ніколи не стійте біля авто з боку проїжджої частини або між машиною і бар'єром.",
   bp_b6_h5:"Скільки коштує допомога на автостраді?",
-  bp_b6_p5:"Викликайте INNSER — працюємо на трасах навколо Варшави 24/7 і приїжджаємо максимально швидко. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. <strong>Евакуація від 250 зл</strong> (до 15 км; довші маршрути рахуємо індивідуально), а <strong>прикур авто від 100 зл</strong>. Ціна заздалегідь, без прихованих доплат: <strong>506-001-057</strong>.",
+  bp_b6_p5:"Викликайте INNSER — працюємо на трасах навколо Варшави 24/7 і приїжджаємо максимально швидко. Потрібен <a href=\"/uk/\"><strong>евакуатор Варшава</strong></a> або <a href=\"/uk/svc1/\"><strong>замовити евакуатор</strong></a>. <strong>Евакуація від 250 зл</strong> (до 15 км; довші маршрути рахуємо індивідуально), а <strong>прикур авто від 150 зл</strong>. Ціна заздалегідь, без прихованих доплат: <strong>506-001-057</strong>.",
   bp_b7_back:"← Назад до блогу",
   bp_b7_stag:"Блог • 20 березня 2026",
   bp_b7_badge:"🔑 Відкриття автомобілів",
@@ -6578,7 +6605,7 @@ function calcTowBasePrice(km){
   if(km<=40)return 500;
   if(km<=45)return 550;
   if(km<=50)return 600;
-  if(km<=60)return 600;
+  if(km<=60)return 650;
   if(km<=100)return Math.round(km*10);
   return Math.round(km*9);
 }
@@ -7594,15 +7621,12 @@ document.addEventListener('DOMContentLoaded',function(){
     if(p==='prices'){
       setTimeout(initTowCalc,150);
     }
-    if(p==='home'){
-      setTimeout(initTowCalc,150);
-    }
   };
   initInnserPathRoute();
   if(typeof renderAreas==='function') renderAreas(typeof CL!=='undefined'?CL:'pl');
   if(typeof syncUrlToPage==='function'&&typeof currentPageSlug==='function') syncUrlToPage(currentPageSlug());
   if(typeof bindHomeGalScroll==='function') bindHomeGalScroll();
-  if(typeof currentPageSlug==='function'&&(currentPageSlug()==='prices'||currentPageSlug()==='home')) setTimeout(initTowCalc,150);
+  if(typeof currentPageSlug==='function'&&currentPageSlug()==='prices') setTimeout(initTowCalc,150);
 });
 </script>
 
