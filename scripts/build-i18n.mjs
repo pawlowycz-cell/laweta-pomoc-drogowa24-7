@@ -172,8 +172,11 @@ function faviconHeadBlock() {
   const tab = faviconTabPngHref();
   const full = faviconPngHref();
   const apple = appleTouchIconHref();
-  return `<link rel="icon" type="image/png" href="${tab}" sizes="32x32">
+  const q = faviconCacheQuery();
+  return `<link rel="icon" href="/favicon.ico${q}" sizes="48x48">
+<link rel="icon" type="image/png" href="${tab}" sizes="32x32">
 <link rel="icon" type="image/png" href="${full}" sizes="64x64">
+<link rel="icon" type="image/png" href="/assets/favicon-192.png${q}" sizes="192x192">
 <link rel="apple-touch-icon" href="${apple}" sizes="180x180">`;
 }
 
@@ -214,16 +217,16 @@ const LOCALES = {
     pathSeg: 'ru',
     htmlLang: 'ru',
     cl: 'ru',
-    title: 'Эвакуатор Варшава 24/7 | Лавета | 506-001-057',
+    title: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     description:
-      'Как заказать эвакуатор в Варшаве: звоните 506-001-057 или WhatsApp / Telegram / Viber. Услуги эвакуатора 24/7 — от 250 зл, приезд ~30 мин.',
-    ogTitle: 'Эвакуатор Варшава 24/7 | Лавета | 506-001-057',
+      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
+    ogTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     ogDescription:
-      'Как вызвать эвакуатор в Варшаве: телефон 506-001-057 или мессенджеры. Услуги эвакуатора 24/7, приезд ~30 мин.',
+      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
     ogLocale: 'ru_RU',
-    twitterTitle: 'Эвакуатор Варшава 24/7 | Лавета | 506-001-057',
+    twitterTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     twitterDescription:
-      'Как заказать эвакуатор в Варшаве — звонок или WhatsApp / Telegram / Viber. 506-001-057.',
+      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут. Говорим по-русски. ☎ 506-001-057',
     ogImageAlt: 'INNSER — эвакуатор Варшава 24/7',
   },
   uk: {
@@ -2509,6 +2512,23 @@ async function writeFaviconTabPng(pngBuffer) {
   }
 }
 
+/** 192×192 для Android / PWA-style icon hints (Bing/Chrome). */
+async function writeFavicon192Png(pngBuffer) {
+  const outPath = path.join(OUT, 'assets', 'favicon-192.png');
+  try {
+    const requireInnser = createRequire(INNSER_PKG_JSON);
+    const sharp = requireInnser('sharp');
+    await sharp(pngBuffer)
+      .resize(192, 192, { fit: 'contain', background: FAVICON_RESIZE_BG })
+      .png()
+      .toFile(outPath);
+    console.log('Wrote', path.relative(REPO_ROOT, outPath), '(192×192)');
+  } catch (e) {
+    console.warn('favicon-192.png (sharp) failed:', e.message);
+    fs.writeFileSync(outPath, pngBuffer);
+  }
+}
+
 /** 180×180 з того ж PNG, що й favicon — щоб Safari (який часто бере /apple-touch-icon.png) не показував іншу картинку. */
 async function writeAppleTouchIconPng(pngBuffer) {
   const outPath = path.join(OUT, 'apple-touch-icon.png');
@@ -2614,6 +2634,7 @@ async function main() {
   fs.writeFileSync(path.join(OUT, 'favicon.png'), faviconBuf);
   console.log('Wrote', path.relative(REPO_ROOT, path.join(OUT, 'favicon.png')), '(same bytes as assets favicon)');
   await writeFaviconTabPng(faviconBuf);
+  await writeFavicon192Png(faviconBuf);
   await generateRootFavicons();
   await writeAppleTouchIconPng(faviconBuf);
 

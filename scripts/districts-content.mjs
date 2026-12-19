@@ -664,7 +664,13 @@ const DISTRICT_RICH = {
         "Эвакуация с подземного паркинга Złote Tarasy и других ТЦ",
         "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
-      closing: "INNSER — локальная помощь на дороге в районе Срудместье. Честная цена, сотни выездов и обслуживание на четырёх языках."
+      closing: "INNSER — локальная помощь на дороге в районе Срудместье. Честная цена, сотни выездов и обслуживание на четырёх языках.",
+      extraSections: [
+        {
+          h2: "Эвакуатор в зоне SCT (Śródmieście)",
+          p: "В центре Варшавы действует зона чистого транспорта (Strefa Czystego Transportu / SCT). Эвакуатор INNSER работает и в этой зоне — в Срудместье, на узких улицах центра и с подземных паркингов у ТЦ и ЖК. При вызове укажите точный адрес или геометку, этаж паркинга и высоту въезда: так мы быстрее подберём низкопрофильную лавету и заедем без задержек. Учитывайте узкие проезды, автобусные полосы и ограничения на остановку у витрин — точку погрузки согласуем с диспетчером по телефону до выезда. Говорим по-русски, цену называем заранее: 506-001-057.",
+        },
+      ],
     },
     ua: {
       lead: "Середмістя. Працюємо тут 24/7. Розмовляємо Українською. Часто евакуюємо авто, мотоцикли, скутери та електросамокати на вулицях Marszałkowska, Aleje Jerozolimskie, Nowy Świat і Emilii Plater, а також з підземних паркінгів торгових центрів Złote Tarasy і Vitkac і з зони Dworzec Centralny, Pałac Kultury і Plac Defilad. Прикурити авто при розрядженому акумуляторі, евакуація з підземного паркінгу або ТЦ — 24/7. Також польська, російська та англійська.",
@@ -3433,6 +3439,12 @@ export function renderDistrictRichHtml(lang, slug) {
   html += `<h2 class="ar-title dist-h2">${esc(c.h2transport)}</h2><p>${esc(c.transport)}</p>`;
   html += `<h2 class="ar-title dist-h2">${esc(c.h2help)}</h2><p>${esc(c.helpIntro)}</p>`;
   html += `<ul class="dist-bullets">${c.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`;
+  if (c.extraSections?.length) {
+    for (const es of c.extraSections) {
+      if (!es?.h2 || !es?.p) continue;
+      html += `<h2 class="ar-title dist-h2">${esc(es.h2)}</h2><p>${esc(es.p)}</p>`;
+    }
+  }
   html += `<p class="dist-closing">${esc(c.closing)}</p>`;
   return html;
 }
