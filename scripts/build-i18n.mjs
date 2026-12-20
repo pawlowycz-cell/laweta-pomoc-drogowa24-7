@@ -1118,9 +1118,17 @@ function scopeRichRuntimeJson(html, tail) {
   return html;
 }
 
+/** Locale-specific ALGO SERWIS partner URLs (partners page). */
+const PARTNER_ALGO_URL = {
+  pl: 'https://algoservice.eu/',
+  en: 'https://algoservice.eu/indexen.html',
+  ru: 'https://algoservice.eu/indexru.html',
+  uk: 'https://algoservice.eu/indexua.html',
+};
+
 /** Real href on a[data-p] for crawlers (nav, footer, CTAs). */
 function patchHtmlLinkHrefs(html, localePathSeg) {
-  return html.replace(/<a(\s[^>]*?\bdata-p="([^"]+)"[^>]*)>/gi, (match, attrs, pageId) => {
+  html = html.replace(/<a(\s[^>]*?\bdata-p="([^"]+)"[^>]*)>/gi, (match, attrs, pageId) => {
     const distM = attrs.match(/\bdata-district="([^"]+)"/);
     const roadM = attrs.match(/\bdata-road="([^"]+)"/);
     const href = innserHrefForPage(
@@ -1132,6 +1140,12 @@ function patchHtmlLinkHrefs(html, localePathSeg) {
     const cleaned = attrs.replace(/\bhref="[^"]*"/, '').trim();
     return `<a href="${href}" ${cleaned}>`;
   });
+  const algoUrl = PARTNER_ALGO_URL[localePathSeg] || PARTNER_ALGO_URL.pl;
+  html = html.replace(/<a(\s[^>]*?\bdata-partner-url="algo"[^>]*)>/gi, (match, attrs) => {
+    const cleaned = attrs.replace(/\bhref="[^"]*"/, '').trim();
+    return `<a href="${algoUrl}" ${cleaned}>`;
+  });
+  return html;
 }
 
 /**
