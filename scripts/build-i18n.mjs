@@ -421,9 +421,10 @@ function bakeDataTAlt(html, raw, langCl) {
       const val = extractTranslationField(raw, langCl, key);
       if (val == null) return full;
       const text = escHtmlAttr(decodeJsTranslation(val));
+      // Use (\s)alt= — not \balt= — so we never rewrite data-t-alt="…".
       let next = attrs;
-      if (/\balt="/.test(next)) {
-        next = next.replace(/\balt="[^"]*"/, `alt="${text}"`);
+      if (/(^|\s)alt="/.test(next)) {
+        next = next.replace(/(\s)alt="[^"]*"/, `$1alt="${text}"`);
       } else {
         next += ` alt="${text}"`;
       }
