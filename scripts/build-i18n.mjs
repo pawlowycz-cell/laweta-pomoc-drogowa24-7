@@ -413,6 +413,25 @@ function bakeDataTAria(html, raw, langCl) {
   );
 }
 
+/** Static img alt from data-t-alt (same translation keys as link titles). */
+function bakeDataTAlt(html, raw, langCl) {
+  return html.replace(
+    /<([a-zA-Z0-9-]+)(\s[^>]*\bdata-t-alt="([^"]+)"[^>]*)>/g,
+    (full, tag, attrs, key) => {
+      const val = extractTranslationField(raw, langCl, key);
+      if (val == null) return full;
+      const text = escHtmlAttr(decodeJsTranslation(val));
+      let next = attrs;
+      if (/\balt="/.test(next)) {
+        next = next.replace(/\balt="[^"]*"/, `alt="${text}"`);
+      } else {
+        next += ` alt="${text}"`;
+      }
+      return `<${tag}${next}>`;
+    }
+  );
+}
+
 /** Language switcher is a real link to the same page in the other locale. */
 function patchLangSwitcher(html, pathSeg, tail) {
   const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
@@ -1555,6 +1574,7 @@ function buildLocaleHtml(raw, key) {
   const langCl = L.cl;
   html = bakeDataTTranslations(html, raw, langCl);
   html = bakeDataTAria(html, raw, langCl);
+  html = bakeDataTAlt(html, raw, langCl);
   html = patchLocalBusinessSchema(html, langCl);
   html = patchServiceType(html, langCl);
   html = injectFaqJsonLd(html, raw, langCl);
