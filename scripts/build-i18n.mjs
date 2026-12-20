@@ -187,10 +187,10 @@ const LOCALES = {
     cl: 'pl',
     title: 'Tania laweta Warszawa 24/7 | Dojazd ~30 min | 506-001-057',
     description:
-      'Tania laweta i tanie holowanie Warszawa 24/7. Dojazd ok. 30 min, uczciwa wycena telefonem. Odpalanie, wymiana koła, otwieranie aut. 506-001-057.',
+      'Laweta i holowanie Warszawa 24/7. Dojazd ok. 30 min. Odpalanie, wymiana koła, otwieranie aut. 506-001-057.',
     ogTitle: 'Tania laweta Warszawa 24/7 — INNSER',
     ogDescription:
-      'Tanio: pomoc drogowa Warszawa 24/7 — laweta, holowanie, odpalanie, wymiana koła. Dojazd ~30 min. 506-001-057.',
+      'Pomoc drogowa Warszawa 24/7 — laweta, holowanie, odpalanie, wymiana koła. Dojazd ~30 min. 506-001-057.',
     ogLocale: 'pl_PL',
     twitterTitle: 'Tania laweta Warszawa 24/7 | Tanio | 506-001-057',
     twitterDescription:
@@ -203,10 +203,10 @@ const LOCALES = {
     cl: 'en',
     title: 'Affordable Tow Truck Warsaw 24/7 | ~30 min | 506-001-057',
     description:
-      'Affordable tow truck & towing Warsaw 24/7. ~30 min arrival, fair quote by phone. Jump start, tire change, lockout. Call 506-001-057.',
+      'Tow truck & towing Warsaw 24/7. ~30 min arrival. Jump start, tire change, lockout. Call 506-001-057.',
     ogTitle: 'Affordable Tow Truck Warsaw 24/7 — INNSER',
     ogDescription:
-      'Affordable tow truck & towing Warsaw 24/7: jump start, tire change, lockout. ~30 min ETA. Call 506-001-057.',
+      'Tow truck & towing Warsaw 24/7: jump start, tire change, lockout. ~30 min ETA. Call 506-001-057.',
     ogLocale: 'en_US',
     twitterTitle: 'Affordable Tow Truck Warsaw 24/7 | 506-001-057',
     twitterDescription:
@@ -219,10 +219,10 @@ const LOCALES = {
     cl: 'ru',
     title: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     description:
-      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
+      'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
     ogTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     ogDescription:
-      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
+      'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
     ogLocale: 'ru_RU',
     twitterTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
     twitterDescription:
@@ -235,7 +235,7 @@ const LOCALES = {
     cl: 'ua',
     title: 'Евакуатор і лавета Варшава 24/7 | ~30 хв | 506-001-057',
     description:
-      'Евакуатор і лавета Варшава 24/7: дешевий евакуатор, прикурити авто, евакуація. Фіксована ціна, без прихованих доплат. 506-001-057.',
+      'Евакуатор і лавета Варшава 24/7: прикурити авто, евакуація. Приїзд ~30 хв. 506-001-057.',
     ogTitle: 'Евакуатор і лавета Варшава 24/7 — INNSER',
     ogDescription:
       'Евакуатор і лавета Варшава 24/7: допомога на дорозі, прикур, евакуація. Приїзд ~30 хв. 506-001-057.',
