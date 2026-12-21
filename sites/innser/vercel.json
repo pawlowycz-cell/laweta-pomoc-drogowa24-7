@@ -298,6 +298,406 @@
       "permanent": true
     },
     {
+      "source": "/pl/blog-post-b1",
+      "destination": "/pl/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b1/",
+      "destination": "/pl/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b2",
+      "destination": "/pl/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b2/",
+      "destination": "/pl/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b3",
+      "destination": "/pl/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b3/",
+      "destination": "/pl/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b4",
+      "destination": "/pl/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b4/",
+      "destination": "/pl/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b5",
+      "destination": "/pl/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b5/",
+      "destination": "/pl/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b6",
+      "destination": "/pl/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b6/",
+      "destination": "/pl/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b7",
+      "destination": "/pl/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b7/",
+      "destination": "/pl/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b8",
+      "destination": "/pl/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b8/",
+      "destination": "/pl/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b9",
+      "destination": "/pl/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b9/",
+      "destination": "/pl/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b10",
+      "destination": "/pl/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/blog-post-b10/",
+      "destination": "/pl/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b1",
+      "destination": "/en/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b1/",
+      "destination": "/en/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b2",
+      "destination": "/en/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b2/",
+      "destination": "/en/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b3",
+      "destination": "/en/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b3/",
+      "destination": "/en/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b4",
+      "destination": "/en/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b4/",
+      "destination": "/en/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b5",
+      "destination": "/en/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b5/",
+      "destination": "/en/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b6",
+      "destination": "/en/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b6/",
+      "destination": "/en/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b7",
+      "destination": "/en/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b7/",
+      "destination": "/en/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b8",
+      "destination": "/en/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b8/",
+      "destination": "/en/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b9",
+      "destination": "/en/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b9/",
+      "destination": "/en/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b10",
+      "destination": "/en/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog-post-b10/",
+      "destination": "/en/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b1",
+      "destination": "/ru/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b1/",
+      "destination": "/ru/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b2",
+      "destination": "/ru/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b2/",
+      "destination": "/ru/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b3",
+      "destination": "/ru/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b3/",
+      "destination": "/ru/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b4",
+      "destination": "/ru/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b4/",
+      "destination": "/ru/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b5",
+      "destination": "/ru/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b5/",
+      "destination": "/ru/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b6",
+      "destination": "/ru/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b6/",
+      "destination": "/ru/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b7",
+      "destination": "/ru/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b7/",
+      "destination": "/ru/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b8",
+      "destination": "/ru/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b8/",
+      "destination": "/ru/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b9",
+      "destination": "/ru/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b9/",
+      "destination": "/ru/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b10",
+      "destination": "/ru/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog-post-b10/",
+      "destination": "/ru/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b1",
+      "destination": "/uk/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b1/",
+      "destination": "/uk/blog/b1/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b2",
+      "destination": "/uk/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b2/",
+      "destination": "/uk/blog/b2/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b3",
+      "destination": "/uk/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b3/",
+      "destination": "/uk/blog/b3/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b4",
+      "destination": "/uk/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b4/",
+      "destination": "/uk/blog/b4/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b5",
+      "destination": "/uk/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b5/",
+      "destination": "/uk/blog/b5/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b6",
+      "destination": "/uk/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b6/",
+      "destination": "/uk/blog/b6/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b7",
+      "destination": "/uk/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b7/",
+      "destination": "/uk/blog/b7/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b8",
+      "destination": "/uk/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b8/",
+      "destination": "/uk/blog/b8/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b9",
+      "destination": "/uk/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b9/",
+      "destination": "/uk/blog/b9/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b10",
+      "destination": "/uk/blog/b10/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/blog-post-b10/",
+      "destination": "/uk/blog/b10/",
+      "permanent": true
+    },
+    {
       "source": "/pl/blog/b1",
       "destination": "/pl/svc2/",
       "permanent": true

@@ -485,6 +485,56 @@ function injectGeoScripts(html, pathSeg, tail) {
 const LOCAL_BUSINESS_NAME = 'INNSER Pomoc Drogowa';
 const LOCAL_BUSINESS_HAS_MAP =
   'https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw';
+const LOCAL_BUSINESS_LOGO = 'https://www.warszawa-laweta.com/assets/innser-logo.png';
+const LOCAL_BUSINESS_SAME_AS = [
+  LOCAL_BUSINESS_HAS_MAP,
+  'https://www.instagram.com/laweta_evakuator_warszawa',
+  'https://www.tiktok.com/@warszawa.pomoc.dr',
+  'https://www.youtube.com/@Pomoc_Drogowa_Warszawa_INNSER',
+];
+const LOCAL_BUSINESS_AREA_SERVED = [
+  { '@type': 'City', name: 'Warszawa' },
+  { '@type': 'City', name: 'Piaseczno' },
+  { '@type': 'City', name: 'Pruszków' },
+  { '@type': 'City', name: 'Legionowo' },
+  { '@type': 'City', name: 'Otwock' },
+  { '@type': 'City', name: 'Marki' },
+  { '@type': 'City', name: 'Ząbki' },
+  { '@type': 'City', name: 'Łomianki' },
+  {
+    '@type': 'GeoCircle',
+    geoMidpoint: {
+      '@type': 'GeoCoordinates',
+      latitude: '52.2353215',
+      longitude: '21.1240566',
+    },
+    geoRadius: '50000',
+  },
+];
+
+function isRootLocalBusiness(obj) {
+  const typ = obj && obj['@type'];
+  return typ === 'LocalBusiness' || (Array.isArray(typ) && typ.includes('LocalBusiness'));
+}
+
+function applySharedLocalBusinessFields(obj) {
+  obj['@type'] = ['AutomotiveBusiness', 'LocalBusiness'];
+  obj.availableLanguage = ['pl', 'ru', 'uk', 'en'];
+  obj.sameAs = LOCAL_BUSINESS_SAME_AS.slice();
+  obj.logo = LOCAL_BUSINESS_LOGO;
+  obj.image = LOCAL_BUSINESS_LOGO;
+  obj.areaServed = JSON.parse(JSON.stringify(LOCAL_BUSINESS_AREA_SERVED));
+  obj.name = LOCAL_BUSINESS_NAME;
+  obj.hasMap = LOCAL_BUSINESS_HAS_MAP;
+  // Also on ContactPoint (schema.org's preferred place for languages).
+  obj.contactPoint = {
+    '@type': 'ContactPoint',
+    telephone: '+48506001057',
+    contactType: 'customer service',
+    areaServed: 'PL',
+    availableLanguage: ['pl', 'ru', 'uk', 'en'],
+  };
+}
 
 const LOCAL_BUSINESS_SCHEMA = {
   ru: {
@@ -602,10 +652,7 @@ function normalizeLocalBusinessNodes(node) {
     for (const item of node) normalizeLocalBusinessNodes(item);
     return;
   }
-  const typ = node['@type'];
-  const isLb =
-    typ === 'LocalBusiness' || (Array.isArray(typ) && typ.includes('LocalBusiness'));
-  if (isLb) {
+  if (isRootLocalBusiness(node)) {
     node.name = LOCAL_BUSINESS_NAME;
     node.hasMap = LOCAL_BUSINESS_HAS_MAP;
   }
@@ -630,10 +677,9 @@ function patchLocalBusinessSchema(html, langCl) {
     if (jsonStart >= 0 && jsonEnd > jsonStart) {
       try {
         const obj = JSON.parse(block.slice(jsonStart, jsonEnd + 1));
-        // Root LocalBusiness: also localize alternateName/description + offer catalog.
-        if (obj['@type'] === 'LocalBusiness') {
-          obj.name = LOCAL_BUSINESS_NAME;
-          obj.hasMap = LOCAL_BUSINESS_HAS_MAP;
+        // Root LocalBusiness / AutomotiveBusiness: shared fields + locale alt/description/offers.
+        if (isRootLocalBusiness(obj) && obj['@context']) {
+          applySharedLocalBusinessFields(obj);
           if (patch) {
             obj.alternateName = patch.alternateName;
             obj.description = patch.description;
@@ -1149,6 +1195,9 @@ const PARTNER_ALGO_URL = {
 /** Real href on a[data-p] for crawlers (nav, footer, CTAs). */
 function patchHtmlLinkHrefs(html, localePathSeg) {
   html = html.replace(/<a(\s[^>]*?\bdata-p="([^"]+)"[^>]*)>/gi, (match, attrs, pageId) => {
+    // Skip JS template placeholders inside app scripts (e.g. data-p="blog-post-${b.post}").
+    // Rewriting those produced dead hrefs like /ru/blog-post-${b.post}/ → /ru/blog-post-b4/.
+    if (/[`${}]/.test(pageId)) return match;
     const distM = attrs.match(/\bdata-district="([^"]+)"/);
     const roadM = attrs.match(/\bdata-road="([^"]+)"/);
     const href = innserHrefForPage(
@@ -1985,12 +2034,49 @@ function appendRetiredBlogRedirects(redirects) {
   }
 }
 
+/** Old SPA paths /{lang}/blog-post-bN/ → canonical /{lang}/blog/bN/ (all langs). */
+function legacyBlogPostSlugs(html) {
+  const set = new Set(discoverBlogPostSlugs(html));
+  const re = /id="p-blog-post-(b\d+)"/g;
+  let m;
+  while ((m = re.exec(html)) !== null) set.add(m[1]);
+  for (const slug of Object.keys(RETIRED_BLOG_REDIRECTS)) set.add(slug);
+  return [...set].sort((a, b) => parseInt(a.slice(1), 10) - parseInt(b.slice(1), 10));
+}
+
+function appendLegacyBlogPostPathRedirects(redirects, html) {
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const slug of legacyBlogPostSlugs(html)) {
+      redirects.push({
+        source: `/${seg}/blog-post-${slug}`,
+        destination: `/${seg}/blog/${slug}/`,
+        permanent: true,
+      });
+      redirects.push({
+        source: `/${seg}/blog-post-${slug}/`,
+        destination: `/${seg}/blog/${slug}/`,
+        permanent: true,
+      });
+    }
+  }
+}
+
 function appendRetiredBlogNetlify(lines) {
   lines.push('# retired blog posts → closest service (301)');
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
     for (const [slug, dest] of Object.entries(RETIRED_BLOG_REDIRECTS)) {
       lines.push(`/${seg}/blog/${slug}  /${seg}/${dest}/  301`);
       lines.push(`/${seg}/blog/${slug}/  /${seg}/${dest}/  301`);
+    }
+  }
+}
+
+function appendLegacyBlogPostPathNetlify(lines, html) {
+  lines.push('# legacy /blog-post-bN/ → /blog/bN/ (301)');
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const slug of legacyBlogPostSlugs(html)) {
+      lines.push(`/${seg}/blog-post-${slug}  /${seg}/blog/${slug}/  301`);
+      lines.push(`/${seg}/blog-post-${slug}/  /${seg}/blog/${slug}/  301`);
     }
   }
 }
@@ -2132,6 +2218,9 @@ function writeSitemapAndRobots(html) {
     '| roads',
     rdSlugs.length
   );
+  if (tails.some((t) => String(t || '').includes('blog-post'))) {
+    throw new Error('sitemap must not include blog-post-* paths; use blog/bN/');
+  }
 
   function locFor(seg, tail) {
     if (tail == null) return `${SITE}/${seg}/`;
@@ -2281,6 +2370,7 @@ function writeNetlifyRedirects(html) {
     lines.push(`/${seg}/map  ${SITE}/${seg}/about/  301`);
     lines.push(`/${seg}/map/  ${SITE}/${seg}/about/  301`);
   }
+  appendLegacyBlogPostPathNetlify(lines, html);
   appendRetiredBlogNetlify(lines);
   appendTrailingSlashNetlify(lines, html);
   lines.push('# SPA: отдельный HTML на каждый URL (каноникал + title для Google)');
@@ -2365,8 +2455,9 @@ function writeVercelProjectJson(html) {
       { source: `/${seg}/map/`, destination: `/${seg}/about/`, permanent: true }
     );
   }
-  // Retired URLs first so /svc10 and old blog posts never hit SPA/orphan HTML.
+  // Retired / legacy URLs first so /svc10 and old blog paths never hit SPA/orphan HTML.
   appendRetiredSvcRedirects(redirects);
+  appendLegacyBlogPostPathRedirects(redirects, html);
   appendRetiredBlogRedirects(redirects);
   appendTrailingSlashRedirects(redirects, html);
   const rewrites = [];
