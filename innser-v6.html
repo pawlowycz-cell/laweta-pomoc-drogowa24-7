@@ -4269,7 +4269,7 @@ function districtCopy(lang){
     svc:'Nasze usługi w Warszawie',near:function(n){return n+' — obsługujemy również sąsiednie dzielnice i miasta:';},
     link:function(n,kind){return sub(kind)?'Laweta '+n:'Laweta Warszawa '+n;},
     seoT:function(n,kind){return sub(kind)?'Laweta '+n+' — pomoc drogowa | INNSER':'Laweta Warszawa '+n+' — pomoc drogowa | INNSER';},
-    seoD:function(n,kind){return sub(kind)?'Laweta i pomoc drogowa '+n+' 24h. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.':'Laweta i pomoc drogowa '+n+', Warszawa 24h. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.';},
+    seoD:function(n,kind){return sub(kind)?'Laweta i pomoc drogowa '+n+' 24h. Dojazd ~30 min. INNSER: 506-001-057.':'Laweta i pomoc drogowa '+n+', Warszawa 24h. Dojazd ~30 min. INNSER: 506-001-057.';},
     idxT:'Laweta Warszawa — dzielnice i miasta podmiejskie',idxD:'Pomoc drogowa INNSER w dzielnicach Warszawy i miastach podmiejskich (Ząbki, Marki, Otwock, Pruszków, Piaseczno…). Wybierz swój rejon — dojazd 24h.',
     idxSeoT:'Laweta Warszawa — dzielnice i okolice | INNSER',idxSeoD:'Pomoc drogowa i laweta w dzielnicach Warszawy i miastach podmiejskich — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24h, 506-001-057.',
     idxDist:'Dzielnice Warszawy',idxSub:'Miasta podmiejskie',idxRoads:'Trasy i autostrady'
@@ -4281,7 +4281,7 @@ function districtCopy(lang){
     svc:'Our services in Warsaw',near:function(n){return 'We also serve nearby districts and towns next to '+n+':';},
     link:function(n,kind){return sub(kind)?'Tow truck '+n:'Tow truck Warsaw '+n;},
     seoT:function(n,kind){return sub(kind)?'Tow truck '+n+' — roadside help | INNSER':'Tow truck Warsaw '+n+' — roadside help | INNSER';},
-    seoD:function(n,kind){return sub(kind)?'Tow truck & roadside assistance '+n+' 24/7. Towing from 250 PLN, ~30 min ETA. INNSER: 506-001-057.':'Tow truck & roadside assistance '+n+', Warsaw 24/7. Towing from 250 PLN, ~30 min ETA. INNSER: 506-001-057.';},
+    seoD:function(n,kind){return sub(kind)?'Tow truck & roadside assistance '+n+' 24/7. ~30 min ETA. INNSER: 506-001-057.':'Tow truck & roadside assistance '+n+', Warsaw 24/7. ~30 min ETA. INNSER: 506-001-057.';},
     idxT:'Tow truck Warsaw — districts & suburbs',idxD:'INNSER roadside assistance in Warsaw districts and suburbs (Ząbki, Marki, Otwock, Pruszków, Piaseczno…). Pick your area — 24/7 arrival.',
     idxSeoT:'Tow truck Warsaw — districts & suburbs | INNSER',idxSeoD:'Roadside assistance in Warsaw districts and suburbs — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24/7, 506-001-057.',
     idxDist:'Warsaw districts',idxSub:'Suburban towns',idxRoads:'Highways & roads'
@@ -4293,7 +4293,7 @@ function districtCopy(lang){
     svc:'Наши услуги в Варшаве',near:function(n){return n+' — также обслуживаем соседние районы и пригороды:';},
     link:function(n){return n;},
     seoT:function(n,kind){return n==='Срудместье'?'Эвакуатор Срудместье (центр Варшавы) | INNSER':(sub(kind)?n+': эвакуатор под Варшавой | INNSER':n+': помощь на дороге | район Варшавы | INNSER');},
-    seoD:function(n){return n==='Срудместье'?'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.':'Эвакуатор в районе '+n+' — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.';},
+    seoD:function(n){return n==='Срудместье'?'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. INNSER: 506-001-057.':'Эвакуатор в районе '+n+' — приезд ~30 мин, 24/7. Говорим по-русски. INNSER: 506-001-057.';},
     idxT:'Районы Варшавы и пригороды',idxD:'INNSER в районах Варшавы и пригородах (Зомбки, Марки, Отвоцк, Прушкув, Пясечно…). Выберите свой — приезд 24/7.',
     idxSeoT:'Районы Варшавы и пригороды | INNSER',idxSeoD:'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Приезд ~30 мин, 24/7. INNSER: 506-001-057.',
     citywide:function(seg){return 'Нужен городской <a href="/'+(seg||'ru')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">эвакуатор в Варшаве</strong></a>? Здесь только помощь в районе. Платформа: <a href="/'+(seg||'ru')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лавета Варшава</strong></a>.';},
@@ -4306,7 +4306,7 @@ function districtCopy(lang){
     svc:'Наші послуги у Варшаві',near:function(n){return n+' — також обслуговуємо сусідні райони та передмістя:';},
     link:function(n){return n;},
     seoT:function(n,kind){return sub(kind)?n+': евакуатор біля Варшави | INNSER':n+': допомога на дорозі | район Варшави | INNSER';},
-    seoD:function(n){return 'Евакуатор у районі '+n+' — приїзд ~30 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.';},
+    seoD:function(n){return 'Евакуатор у районі '+n+' — приїзд ~30 хв, 24/7. Говоримо українською. INNSER: 506-001-057.';},
     idxT:'Райони Варшави та передмістя',idxD:'INNSER у районах Варшави та передмістях (Зомбки, Маркі, Отвоцьк, Прушкув, Пясечно…). Оберіть свій — приїзд 24/7.',
     idxSeoT:'Райони Варшави та передмістя | INNSER',idxSeoD:'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Приїзд ~30 хв, 24/7. INNSER: 506-001-057.',
     citywide:function(seg){return 'Потрібен міський <a href="/'+(seg||'uk')+'/" data-p="home" onclick="SP(\'home\');return false;"><strong class="xb">евакуатор Варшава</strong></a>? Тут лише допомога в районі. Платформа: <a href="/'+(seg||'uk')+'/svc6/" data-p="svc6" onclick="SP(\'svc6\');return false;"><strong class="xb">лафета Варшава</strong></a>.';},
@@ -4445,36 +4445,36 @@ function roadCopy(lang){
     svc:'Nasze usługi w Warszawie',near:function(n){return 'Obsługujemy również sąsiednie trasy obok trasy '+n+':';},
     link:function(n){return 'Laweta '+n;},
     seoT:function(n){return 'Laweta '+n+' — pomoc drogowa | INNSER';},
-    seoD:function(n){return 'Laweta i holowanie na '+n+' przy Warszawie 24h. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.';},
+    seoD:function(n){return 'Laweta i holowanie na '+n+' przy Warszawie 24h. Dojazd ~30 min. INNSER: 506-001-057.';},
     idxT:'Laweta Warszawa — trasy i autostrady',idxD:'Pomoc drogowa INNSER na A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 i obwodnicy Warszawy. Wybierz trasę — dojazd 24h.',
-    idxSeoT:'Laweta Warszawa — trasy A2 S2 S7 S8 | INNSER',idxSeoD:'Pomoc drogowa i laweta na autostradach i drogach wokół Warszawy — A2, S2, S7, S8, S17, DK50. INNSER 24h, 506-001-057.'
+    idxSeoT:'Laweta Warszawa — trasy A2 S2 S7 S8 | INNSER',idxSeoD:'Pomoc drogowa i laweta na autostradach i drogach wokół Warszawy — A2, S2, S7, S8, S17, DK50. Dojazd ~30 min. INNSER 24h: 506-001-057.'
   };
   var en={
     h1:function(n){return 'Tow truck '+n+' — roadside assistance 24/7 | Warsaw';},
     svc:'Our services in Warsaw',near:function(n){return 'We also serve nearby roads next to '+n+':';},
     link:function(n){return 'Tow truck '+n;},
     seoT:function(n){return 'Tow truck '+n+' — roadside help | INNSER';},
-    seoD:function(n){return 'Towing on '+n+' near Warsaw 24/7. From 250 PLN, ~30 min ETA. INNSER: 506-001-057.';},
+    seoD:function(n){return 'Towing on '+n+' near Warsaw 24/7. ~30 min ETA. INNSER: 506-001-057.';},
     idxT:'Tow truck Warsaw — highways & roads',idxD:'INNSER roadside assistance on A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 and the Warsaw ring. Pick a road — 24/7 arrival.',
-    idxSeoT:'Tow truck Warsaw — A2 S2 S7 S8 roads | INNSER',idxSeoD:'Roadside assistance on motorways and roads around Warsaw — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.'
+    idxSeoT:'Tow truck Warsaw — A2 S2 S7 S8 roads | INNSER',idxSeoD:'Roadside assistance on motorways and roads around Warsaw — A2, S2, S7, S8, S17, DK50. ~30 min ETA. INNSER 24/7: 506-001-057.'
   };
   var ru={
     h1:function(n){return n;},
     svc:'Наши услуги в Варшаве',near:function(n){return 'Также обслуживаем соседние трассы рядом с трассой '+n+':';},
     link:function(n){return n;},
     seoT:function(n){return n+' — трасса у Варшавы | INNSER';},
-    seoD:function(n){return n+': помощь на трассе 24/7, приезд ~30 мин. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER: 506-001-057.';},
+    seoD:function(n){return n+': помощь на трассе 24/7, приезд ~30 мин. INNSER: 506-001-057.';},
     idxT:'Трассы у Варшавы',idxD:'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 и окружной Варшавы. Выберите трассу — приезд 24/7.',
-    idxSeoT:'Трассы у Варшавы | INNSER',idxSeoD:'Трассы вокруг Варшавы — A2, S2, S7, S8, S17, DK50. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER 24/7.'
+    idxSeoT:'Трассы у Варшавы | INNSER',idxSeoD:'Эвакуатор и лавета на трассах вокруг Варшавы — A2, S2, S7, S8, S17, DK50. Приезд ~30 мин. INNSER 24/7: 506-001-057.'
   };
   var ua={
     h1:function(n){return n;},
     svc:'Наші послуги у Варшаві',near:function(n){return 'Також обслуговуємо сусідні траси біля траси '+n+':';},
     link:function(n){return n;},
     seoT:function(n){return n+' — траса біля Варшави | INNSER';},
-    seoD:function(n){return n+': допомога на трасі 24/7, приїзд ~30 хв. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER: 506-001-057.';},
+    seoD:function(n){return n+': допомога на трасі 24/7, приїзд ~30 хв. INNSER: 506-001-057.';},
     idxT:'Траси біля Варшави',idxD:'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 та об’їзній Варшавы. Оберіть трасу — приїзд 24/7.',
-    idxSeoT:'Траси біля Варшави | INNSER',idxSeoD:'Траси навколо Варшави — A2, S2, S7, S8, S17, DK50. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER 24/7.'
+    idxSeoT:'Траси біля Варшави | INNSER',idxSeoD:'Евакуатор і лафета на трасах навколо Варшави — A2, S2, S7, S8, S17, DK50. Приїзд ~30 хв. INNSER 24/7: 506-001-057.'
   };
   return ({pl:pl,en:en,ru:ru,ua:ua})[lang]||pl;
 }
