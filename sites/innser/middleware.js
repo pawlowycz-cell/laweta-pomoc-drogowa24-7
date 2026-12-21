@@ -1,7 +1,8 @@
 /**
  * Bare `/` language gate (SEO-safe):
- * - Crawlers → 301 /pl/ (x-default)
- * - Humans → 302 by cookie `innser_lang`, else Accept-Language, else /pl/
+ * - Always temporary redirect (302) — never 301 from `/`
+ * - No cookie + no Accept-Language (bots / empty AL) → /pl/
+ * - Humans → cookie `innser_lang`, else Accept-Language, else /pl/
  *
  * Locale URLs (/pl/, /ru/, /uk/, /en/…) are NOT matched — URL language wins.
  * uk-* / ua-* Accept-Language must map to /uk/ (checked before ru).
@@ -11,9 +12,6 @@
 export const config = {
   matcher: '/',
 };
-
-const BOT_RE =
-  /Googlebot|Google-InspectionTool|GoogleOther|AdsBot-Google|Mediapartners-Google|Storebot-Google|bingbot|Slurp|DuckDuckBot|Baiduspider|YandexBot|Applebot|SemrushBot|AhrefsBot|MJ12bot|DotBot|PetalBot|Bytespider|facebookexternalhit|Twitterbot|LinkedInBot|GPTBot|ChatGPT-User|anthropic-ai|ClaudeBot|CCBot/i;
 
 function localeFromCookie(cookieHeader) {
   if (!cookieHeader) return null;
@@ -39,19 +37,10 @@ function localeFromAcceptLanguage(header) {
 }
 
 export default function middleware(request) {
-  const ua = request.headers.get('user-agent') || '';
-  const isBot = BOT_RE.test(ua);
-
-  let dest = '/pl/';
-  let status = 301;
-
-  if (!isBot) {
-    status = 302;
-    const fromCookie = localeFromCookie(request.headers.get('cookie') || '');
-    const fromAl = localeFromAcceptLanguage(request.headers.get('accept-language') || '');
-    const loc = fromCookie || fromAl || 'pl';
-    dest = `/${loc}/`;
-  }
-
-  return Response.redirect(new URL(dest, request.url), status);
+  const fromCookie = localeFromCookie(request.headers.get('cookie') || '');
+  const fromAl = localeFromAcceptLanguage(request.headers.get('accept-language') || '');
+  // No cookie + no Accept-Language (Googlebot etc.) → /pl/
+  const loc = fromCookie || fromAl || 'pl';
+  const dest = `/${loc}/`;
+  return Response.redirect(new URL(dest, request.url), 302);
 }

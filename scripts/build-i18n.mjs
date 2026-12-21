@@ -304,7 +304,8 @@ renderAreas(PAGE_FIXED_LANG);`;
 }
 
 function hreflangBlock(canonicalUrl, xDefaultUrl) {
-  const xDefault = xDefaultUrl || `${SITE}/pl/`;
+  // Home pages: x-default → site root `/`. Deep routes pass Polish URL explicitly.
+  const xDefault = xDefaultUrl || `${SITE}/`;
   const lines = [
     `<link rel="canonical" id="innser-canonical" href="${canonicalUrl}">`,
     `<link rel="alternate" id="innser-href-pl" hreflang="pl" href="${SITE}/pl/">`,
@@ -349,6 +350,7 @@ function stripHtmlForSeo(s) {
   return String(s)
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
+    .replace(/\s+([?!,.;:…])/g, '$1')
     .trim();
 }
 
@@ -528,6 +530,7 @@ const LOCAL_BUSINESS_KNOWS_ABOUT = [
 
 function applySharedLocalBusinessFields(obj) {
   obj['@type'] = ['AutomotiveBusiness', 'LocalBusiness'];
+  obj['@id'] = `${SITE}/#business`;
   obj.additionalType = 'http://www.productontology.org/id/Towing';
   obj.knowsAbout = LOCAL_BUSINESS_KNOWS_ABOUT.slice();
   obj.availableLanguage = ['pl', 'ru', 'uk', 'en'];
@@ -548,6 +551,10 @@ function applySharedLocalBusinessFields(obj) {
 }
 
 const LOCAL_BUSINESS_SCHEMA = {
+  en: {
+    description:
+      'Tow truck and roadside assistance in Warsaw, 24/7. Car and motorcycle towing, jump start, car opening. We speak Polish, Ukrainian, Russian and English.',
+  },
   ru: {
     alternateName: [
       'Эвакуатор Варшава',
@@ -692,8 +699,8 @@ function patchLocalBusinessSchema(html, langCl) {
         if (isRootLocalBusiness(obj) && obj['@context']) {
           applySharedLocalBusinessFields(obj);
           if (patch) {
-            obj.alternateName = patch.alternateName;
-            obj.description = patch.description;
+            if (patch.alternateName) obj.alternateName = patch.alternateName;
+            if (patch.description) obj.description = patch.description;
           }
           applyOfferCatalogLang(obj, langCl);
         } else {
@@ -1973,10 +1980,9 @@ function writeRootRedirect() {
 ${faviconHeadBlock()}
 <title>INNSER — Pomoc Drogowa Warszawa 24h</title>
 <meta name="description" content="INNSER — pomoc drogowa Warszawa 24h. Zadzwoń: 506-001-057">
-${hreflangBlock(`${SITE}/pl/`, `${SITE}/pl/`)}
-<meta property="og:url" content="${SITE}/pl/">
+${hreflangBlock(`${SITE}/`, `${SITE}/`)}
+<meta property="og:url" content="${SITE}/">
 <meta property="og:image" content="${ogImg}">
-<link rel="alternate" hreflang="x-default" href="${SITE}/pl/">
 <script>
 (function(){
   var list=(typeof navigator.languages!=='undefined'&&navigator.languages&&navigator.languages.length)?Array.prototype.slice.call(navigator.languages):[navigator.language||navigator.userLanguage||'pl'];
@@ -2243,8 +2249,10 @@ function writeSitemapAndRobots(html) {
       (h) =>
         `    <xhtml:link rel="alternate" hreflang="${h}" href="${locFor(h, tail)}"/>`
     );
+    // Home cluster: x-default → `/`. Deep pages keep Polish as x-default.
+    const xDefault = tail == null ? `${SITE}/` : locFor('pl', tail);
     lines.push(
-      `    <xhtml:link rel="alternate" hreflang="x-default" href="${locFor('pl', tail)}"/>`
+      `    <xhtml:link rel="alternate" hreflang="x-default" href="${xDefault}"/>`
     );
     return lines.join('\n');
   }
@@ -2356,8 +2364,8 @@ function writeNetlifyRedirects(html) {
   // Brand apex → www (permanent)
   lines.push(`https://${PRIMARY_APEX_HOST}/*  ${SITE}/:splat  301!`);
   lines.push(`https://${PRIMARY_APEX_HOST}/  ${SITE}/  301!`);
-  // Netlify has no Edge Middleware — 301 / → /pl/ (x-default). On Vercel, middleware.js negotiates / only (uk before ru); locale URLs are never rewritten by Accept-Language.
-  lines.push(`/  /pl/  301`);
+  // Netlify has no Edge Middleware — temporary / → /pl/. On Vercel, middleware.js negotiates / only (uk before ru; no cookie/AL → /pl/); locale URLs are never rewritten by Accept-Language.
+  lines.push(`/  /pl/  302`);
   // Кореневий /favicon.ico у dist (copyRootFaviconIco); для Netlify — рядки 200! вище.
   // Legacy /ua → canonical /uk/ (hreflang uk). Absolute URL + trailing slash = один 301 (без /ua/→/uk→/uk/).
   // Порядок: сначала /ua/* и /ua/, потом /ua — иначе Netlify может сопоставить /ua/ с правилом /ua и отдать Location: /uk (второй хоп).

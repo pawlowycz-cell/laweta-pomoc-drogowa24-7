@@ -9,6 +9,7 @@ function stripHtmlForSeo(s) {
   return String(s)
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
+    .replace(/\s+([?!,.;:…])/g, '$1')
     .trim();
 }
 
