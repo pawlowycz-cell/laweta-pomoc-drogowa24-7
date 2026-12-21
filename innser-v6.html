@@ -754,28 +754,45 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
 
 .page-back-btn{
   display:none;
-  position:static;
-  margin:14px auto 0;
-  max-width:var(--max);
+  position:fixed;
+  top:calc(var(--site-header-h) + 10px);
+  left:max(12px, env(safe-area-inset-left, 0px));
+  z-index:900;
+  margin:0;
   width:fit-content;
-  margin-left:20px;
-  background:rgba(10,10,10,.9);
-  border:1px solid rgba(255,209,0,.3);
+  max-width:min(70vw, 280px);
+  background:rgba(10,10,10,.92);
+  border:1px solid rgba(255,209,0,.45);
   color:var(--y);
   font-family:var(--ff-b);
   font-size:.85rem;
   font-weight:600;
+  line-height:1.2;
   padding:8px 14px;
   border-radius:50px;
   cursor:pointer;
+  -webkit-backdrop-filter:blur(8px);
   backdrop-filter:blur(8px);
   gap:6px;
   align-items:center;
-  transition:.2s;
+  transition:background .2s, border-color .2s, opacity .2s;
+  box-shadow:0 4px 18px rgba(0,0,0,.35);
+  -webkit-tap-highlight-color:transparent;
+  text-decoration:none;
 }
-.page-back-btn:hover{background:rgba(255,209,0,.1);border-color:var(--y);}
+.page-back-btn:hover,.page-back-btn:focus-visible{background:rgba(255,209,0,.12);border-color:var(--y);outline:none;}
 .show-back .page-back-btn{display:inline-flex;}
-.nm.open ~ * .page-back-btn, body.menu-open .page-back-btn{display:none!important;}
+body.menu-open .page-back-btn{display:none!important;}
+#svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 18px);}
+@media(max-width:768px){
+  .page-back-btn{
+    top:calc(var(--site-header-h) + 8px);
+    left:max(10px, env(safe-area-inset-left, 0px));
+    font-size:.78rem;
+    padding:7px 11px;
+    max-width:min(62vw, 220px);
+  }
+}
 
 </style>
 
@@ -841,7 +858,7 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
   </div>
 </div></nav>
 </header>
-<button type="button" class="page-back-btn">← <span data-t="nav_home">Strona główna</span></button>
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 
 <main id="main-content">
 <div class="page on" id="p-home">
@@ -1879,7 +1896,7 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
 <script>
 const T = {
 pl:{
-  nav_home:"Strona główna",nav_svc:"Usługi",nav_prices:"Ceny",nav_about:"Co robimy",nav_gal:"Zdjęcia",nav_map:"Mapa",nav_districts:"Dzielnice",nav_blog:"Blog",nav_partners:"Współpraca",nav_cnt:"Kontakt",
+  nav_home:"Strona główna",back_home:"← Strona główna",nav_svc:"Usługi",nav_prices:"Ceny",nav_about:"Co robimy",nav_gal:"Zdjęcia",nav_map:"Mapa",nav_districts:"Dzielnice",nav_blog:"Blog",nav_partners:"Współpraca",nav_cnt:"Kontakt",
   hero_badge:"Dostępni 24h — Zadzwoń Teraz!",hero_t1:"LAWETA WARSZAWA",hero_t2:"POMOC DROGOWA 24h",
   hero_sub:"<strong class=\"xb\">Profesjonalna Pomoc Drogowa</strong>, <strong class=\"xb\">Holowanie</strong> i Awaryjne usługi na terenie Warszawy i w promieniu 500 km. <strong class=\"xb\">Tania Pomoc Drogowa</strong> i <a href=\"/pl/svc6/\" data-p=\"svc6\" onclick=\"SP('svc6');return false;\"><strong class=\"xb\">tania Laweta Warszawa</strong></a> przy konkurencyjnych cenach — wycena przez telefon. Szybko, bezpiecznie, <strong class=\"xb\">24h</strong>.",
   home_keywords:"pomoc drogowa warszawa, tania laweta warszawa, holowanie warszawa, laweta warszawa, laweta warszawa 24h, autolaweta warszawa, tow truck warszawa, INNSER",
@@ -2446,7 +2463,7 @@ pl:{
   tow_calc_bus_long_line:"Długi Bus maxi",
   tow_calc_wheels_line:"Zablokowane koła",svc9_ph1:"Laweta z parkingu podziemnego w bloku — Warszawa, INNSER 506-001-057",svc9_ph2:"Wyciąganie auta z rowu zimą — wciągarka, INNSER Warszawa"},
 en:{
-  nav_home:"Home",nav_svc:"Services",nav_prices:"Prices",nav_about:"About us",nav_gal:"Photos",nav_map:"Map",nav_districts:"Districts",nav_blog:"Blog",nav_partners:"Partnership",nav_cnt:"Contact",
+  nav_home:"Home",back_home:"← Home",nav_svc:"Services",nav_prices:"Prices",nav_about:"About us",nav_gal:"Photos",nav_map:"Map",nav_districts:"Districts",nav_blog:"Blog",nav_partners:"Partnership",nav_cnt:"Contact",
   hero_badge:"Available 24/7 — Call Now!",hero_t1:"TOW TRUCK WARSAW",hero_t2:"ROADSIDE HELP 24/7",
   hero_sub:"<strong class=\"xb\">Professional roadside assistance</strong>, <strong class=\"xb\">towing</strong> and emergency help across Warsaw and within 500 km. <strong class=\"xb\">Cheap roadside assistance</strong> and <strong class=\"xb\">affordable tow truck</strong> at fair rates — quote by phone. Fast, safe, <strong class=\"xb\">24/7</strong>.",
   home_keywords:"tow truck warsaw, towing warsaw 24/7, affordable tow truck warsaw, roadside assistance warsaw, car recovery warsaw, tow truck, evakuator warszawa, ewakuator warszawa, INNSER",
@@ -3010,7 +3027,7 @@ en:{
   tow_calc_bus_long_line:"Long maxi bus",
   tow_calc_wheels_line:"Locked wheels",svc9_ph1:"Flatbed from residential underground parking — Warsaw, INNSER 506-001-057",svc9_ph2:"Winching a car from a snowy ditch — INNSER Warsaw"},
 ru:{
-  nav_home:"Главная",nav_svc:"Услуги",nav_prices:"Цены",nav_about:"О нас",nav_gal:"Фото",nav_map:"Карта",nav_districts:"Районы",nav_blog:"Блог",nav_partners:"Сотрудничество",nav_cnt:"Контакт",
+  nav_home:"Главная",back_home:"← Главная",nav_svc:"Услуги",nav_prices:"Цены",nav_about:"О нас",nav_gal:"Фото",nav_map:"Карта",nav_districts:"Районы",nav_blog:"Блог",nav_partners:"Сотрудничество",nav_cnt:"Контакт",
   hero_badge:"Доступны 24/7 — Звоните Сейчас!",hero_t1:"Эвакуатор Варшава 24/7",hero_t2:"",
 
   home_ru_price_h:"Как формируется цена эвакуатора",
@@ -3576,7 +3593,7 @@ ru:{
   svc8_faq4a:"Нет. Если OC ещё действует — с Zaświadczenie o demontażu pojazdu можно вернуть <strong class=\"xb\">остаток страховки на счёт</strong>.",
   svc9_t:"Лавета с подземного паркинга и из кювета",svc9_d:"Вытащим авто с подземного паркинга или из кювета.",svc9_seo_title:"Лавета с подземного паркинга Варшава | INNSER",svc9_seo_desc:"Вытаскивание авто с подземного паркинга в жилом доме и ТЦ, а также из кювета. Низкопрофильная лавета Варшава. 506-001-057.",svc9_keywords:"лавета подземный паркинг варшава, вытащить авто с паркинга, паркинг ТЦ эвакуатор, машина в кювете варшава, вытаскивание из кювета, низкопрофильная лавета, INNSER 506-001-057",svc9_p1:"Машина не выезжает с <strong class=\"xb\">подземного паркинга</strong> — в жилом доме, на ЖК или в <strong class=\"xb\">торговом центре</strong>? Или съехала в <strong class=\"xb\">кювет</strong>? <strong class=\"xb\">INNSER</strong> приезжает с лаветой и техникой для тесных въездов. Варшава <strong class=\"xb\">24/7</strong>. Звоните: <strong class=\"xb\">506-001-057</strong>.",svc9_h2:"Достаём с <strong class=\"xb\">подземных паркингов</strong> — дома и торговые центры",svc9_p2:"Паркинги в <strong class=\"xb\">жилых домах</strong> и <strong class=\"xb\">ТЦ</strong> — низкий потолок (часто около 2 м), крутые повороты, узкие пандусы. Обычная высокая лавета часто <strong class=\"xb\">просто не заезжает</strong>. Мы работаем низкопрофильной техникой — аккуратно, без повреждений стен и кузова.",svc9_p3:"Забираем авто с уровней −1, −2 и ниже: ЖК, многоэтажки, офисы, отели и галереи. Опишите адрес, уровень и въезд — подберём способ и назовём время. После подъёма сразу грузим на лавету и везём на СТО, домой или на другую стоянку.",svc9_h3:"Машина съехала в <strong class=\"xb\">кювет</strong> — приедем достать",svc9_p4:"Гололёд, снег, грязь, бордюр или съезд с дороги — авто висит над кюветом или стоит в нём. Приезжаем с <strong class=\"xb\">лебёдкой, стропами и лаветой</strong>. Вытаскиваем спокойно, без рывков, которые ломают подвеску.",svc9_p5:"После подъёма можем сразу отвезти машину в безопасное место или <strong class=\"xb\">в сервис</strong>. Цена — до начала работ.",svc9_h4:"Как проходит выезд",svc9_p6:"Звоните <strong class=\"xb\">506-001-057</strong> (или WhatsApp / Telegram): подземный паркинг или кювет, адрес, уровень гаража, марка. Назовём время и цену — без скрытых доплат.",svc9_p7:"Работаем <strong class=\"xb\">круглосуточно</strong>, ночью и в выходные. По Варшаве обычно ~<strong class=\"xb\">30 минут</strong>.",svc9_h5:"Где работаем",svc9_p8:"<strong class=\"xb\">Вся Варшава</strong>: <strong class=\"xb\">Мокотув</strong>, <strong class=\"xb\">Урсынов</strong>, <strong class=\"xb\">Воля</strong>, <strong class=\"xb\">Охота</strong>, <strong class=\"xb\">Срудместье</strong>, <strong class=\"xb\">Жолибож</strong>, <strong class=\"xb\">Беляны</strong>, <strong class=\"xb\">Бемово</strong>, <strong class=\"xb\">Прага-Полудне</strong>, <strong class=\"xb\">Прага-Пулноц</strong>, <strong class=\"xb\">Таргувек</strong>, <strong class=\"xb\">Бялоленка</strong>, <strong class=\"xb\">Вавер</strong>, <strong class=\"xb\">Вилянув</strong>, <strong class=\"xb\">Урсус</strong>, <strong class=\"xb\">Влохи</strong>, <strong class=\"xb\">Рембертув</strong>, <strong class=\"xb\">Весола</strong>. Приезд по городу обычно <strong class=\"xb\">20–30 минут</strong>. Нужна обычная лавета по городу? Смотрите <a href=\"/ru/svc6/\" data-p=\"svc6\" onclick=\"SP('svc6');return false;\"><strong class=\"xb\">Лавета Варшава 24/7</strong></a>.",svc9_p9:"Ежедневная работа на <strong class=\"xb\">подземных паркингах</strong> и сложном рельефе, низкая техника, опытные водители, <strong class=\"xb\">цена заранее</strong>, диспетчер <strong class=\"xb\">24/7</strong>.",svc9_h6:"Почему INNSER",svc9_p10:"Один звонок: <strong class=\"xb\">506-001-057</strong>. Скажите — паркинг в доме/ТЦ или машина в кювете — вышлем бригаду.",svc9_h7:"Вызвать лавету",svc9_p11:"<strong class=\"xb\">506-001-057</strong> — лавета с подземного паркинга и вытаскивание из кювета в Варшаве.",svc9_faq1q:"Достанете авто с <strong class=\"xb\">подземного паркинга в доме или ТЦ</strong>?",svc9_faq1a:"Да — низкопрофильная техника для паркингов ЖК и торговых центров по всей Варшаве, в том числе при ограничении ~2 м.",svc9_faq2q:"Машина съехала в <strong class=\"xb\">кювет</strong> — приедете?",svc9_faq2a:"Да — лебёдка, стропы, тележки и лавета после оценки доступа.",svc9_faq3q:"<strong class=\"xb\">Цена известна заранее</strong>?",svc9_faq3a:"Да — озвучиваем до старта, без скрытых доплат.",svc9_ph1:"Лавета с подземного паркинга жилого дома — Варшава, INNSER 506-001-057",svc9_ph2:"Вытаскивание авто из кювета зимой — лебёдка, INNSER Варшава"},
 ua:{
-  nav_home:"Головна",nav_svc:"Послуги",nav_prices:"Ціни",nav_about:"Про нас",nav_gal:"Фото",nav_map:"Карта",nav_districts:"Райони",nav_blog:"Блог",nav_partners:"Співпраця",nav_cnt:"Контакт",
+  nav_home:"Головна",back_home:"← Головна",nav_svc:"Послуги",nav_prices:"Ціни",nav_about:"Про нас",nav_gal:"Фото",nav_map:"Карта",nav_districts:"Райони",nav_blog:"Блог",nav_partners:"Співпраця",nav_cnt:"Контакт",
   hero_badge:"Доступні 24/7 — Дзвоніть Зараз!",hero_t1:"ЕВАКУАТОР ВАРШАВА",hero_t2:"ДОПОМОГА 24/7",
   hero_sub:"<strong class=\"xb\">Професійна допомога на дорозі</strong>, <strong class=\"xb\">евакуатор</strong> і <a href=\"/uk/svc6/\" data-p=\"svc6\" onclick=\"SP('svc6');return false;\"><strong class=\"xb\">лафета Варшава</strong></a> у Варшаві та в радіусі 500 км. <strong class=\"xb\">Замовити евакуатор у Варшаві</strong>: наберіть <strong class=\"xb\">506-001-057</strong>, скажіть адресу — або напишіть у WhatsApp, Telegram чи Viber. Швидко, безпечно, <strong class=\"xb\">24/7</strong>.",
   home_keywords:"евакуатор варшава, дешевий евакуатор варшава, евакуатор варшава 24/7, замовити евакуатор варшава, лавета варшава, лафета варшава, допомога на дорозі варшава, евакуатор варшава ціна, евакуатор варшава 24 7, евакуатор в варшаве, евакуатор цена, евакуация автомобиля варшава, автолавета, услуги евакуатора, как вызвать эвакуатор в польше, evakuator warszawa, ewakuator warszawa, tow truck warszawa, INNSER",
@@ -4602,8 +4619,63 @@ var __innserHistCount=0;
 function innserSvcBackTarget(){
   return __innserSvcFrom==='services'?'services':'home';
 }
+function innserLangPathSeg(){
+  return CL==='ua'?'uk':CL;
+}
+function innserCameFromSameSiteHome(){
+  try{
+    var ref=document.referrer;
+    if(!ref) return false;
+    var u=new URL(ref);
+    var host=String(u.hostname||'').toLowerCase();
+    var okHost=host===location.hostname||host==='www.warszawa-laweta.com'||host==='warszawa-laweta.com';
+    if(!okHost) return false;
+    var path=(u.pathname||'/').replace(/\/index\.html$/i,'').replace(/\/+$/,'')||'/';
+    return /^\/(pl|en|ru|uk)$/.test(path);
+  }catch(e){ return false; }
+}
+function innserScrollToSvcCard(svcId){
+  if(!svcId) return;
+  var el=document.getElementById(svcId);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function innserGoHomeToSvc(svcId){
+  var seg=innserLangPathSeg();
+  var hash=(svcId&&/^svc\d+$/.test(svcId))?('#'+svcId):'';
+  var homePath='/'+seg+'/';
+  // Same-tab SPA: user opened the service from the home cards.
+  if(__innserHistCount>0 && __innserSvcFrom==='home' && document.getElementById('p-home')){
+    history.back();
+    return;
+  }
+  // Full page entry from this site's home — restore prior scroll via history.
+  if(innserCameFromSameSiteHome() && window.history.length>1){
+    history.back();
+    return;
+  }
+  if(document.getElementById('p-home')){
+    SP('home',{replaceHistory:true,skipScroll:true});
+    try{ history.replaceState({innserRoute:1,page:'home'},'',homePath+hash); }catch(e){}
+    setTimeout(function(){ innserScrollToSvcCard(svcId); },60);
+    return;
+  }
+  location.href=homePath+hash;
+}
 function innserGoBack(fallback){
+  if(fallback && /^svc\d+$/.test(fallback)){
+    innserGoHomeToSvc(fallback);
+    return;
+  }
   SP(fallback||'home',{replaceHistory:true});
+}
+function innserApplyHomeHashScroll(){
+  try{
+    var h=String(location.hash||'').replace(/^#/,'');
+    if(!/^svc\d+$/.test(h)) return;
+    var home=document.getElementById('p-home');
+    if(!home||!home.classList.contains('on')) return;
+    setTimeout(function(){ innserScrollToSvcCard(h); },80);
+  }catch(e){}
 }
 function parsePathToPage(){
   try{
@@ -5166,7 +5238,15 @@ function SP(p,opts){
   var bb=document.getElementById('burger-btn'); if(bb) bb.classList.remove('open');
   document.body.classList.remove('menu-open');
   document.body.style.overflow='';
-  window.scrollTo({top:0,behavior:'smooth'});
+  // Keep browser scroll restoration on history.back(); otherwise jump to top (or #svcN).
+  if(fromPopstate){
+    var hashSvc=String(location.hash||'').replace(/^#/,'');
+    if(p==='home'&&/^svc\d+$/.test(hashSvc)){
+      setTimeout(function(){ innserScrollToSvcCard(hashSvc); },40);
+    }
+  } else if(!opts.skipScroll){
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
   setTimeout(initReveals,100);
   applyRouteSeo(p);
   if(!skipHistory&&!fromPopstate){
@@ -5224,7 +5304,8 @@ function buildSvcCard(s,from){
     : '<div class="svcc-img svcc-img-icon">'+s.icon+'</div>';
   var phone = '<a href="tel:+48506001057" class="svcc-phone" onclick="event.stopPropagation()">📞 <span data-t="cta_btn">'+T[CL]['cta_btn']+'</span></a>';
   var href = innserPageHref(s.id);
-  return '<article class="svcc rv svc-clickable" data-page="'+s.id+'" data-svc-from="'+from+'">'+imgHTML+'<div class="svcc-body"><h3><a href="'+href+'" data-t="'+s.k+'">'+T[CL][s.k]+'</a></h3><p class="svcc-d" data-t="'+s.dk+'">'+T[CL][s.dk]+'</p>'+phone+'</div></article>';
+  var idAttr=(from==='home')?(' id="'+s.id+'"'):'';
+  return '<article class="svcc rv svc-clickable"'+idAttr+' data-page="'+s.id+'" data-svc-from="'+from+'">'+imgHTML+'<div class="svcc-body"><h3><a href="'+href+'" data-t="'+s.k+'">'+T[CL][s.k]+'</a></h3><p class="svcc-d" data-t="'+s.dk+'">'+T[CL][s.dk]+'</p>'+phone+'</div></article>';
 }
 
 function buildBlogCard(b){
@@ -5291,6 +5372,7 @@ SL(startLang);
   if(_blogGrid) _blogGrid.innerHTML=BLOGS.map(buildBlogCard).join('');
     initReveals();
 renderAreas(startLang);
+innserApplyHomeHashScroll();
 document.addEventListener('click', function(e){
   var card = e.target.closest('.svc-clickable');
   if(card){
@@ -6078,42 +6160,40 @@ function renderGalleryPage(){
 function updateBackBtn(page){
   var backBtn = document.querySelector('.page-back-btn');
   if(!backBtn) return;
+  function setLab(key, withArrow){
+    var lab = backBtn.querySelector('span[data-t]');
+    if(!lab) return;
+    lab.setAttribute('data-t', key);
+    var raw = (T[CL] && T[CL][key]) || '';
+    if(key==='back_home') lab.textContent = raw || '← Home';
+    else {
+      raw = raw || key;
+      lab.textContent = withArrow===false ? raw : ('← '+String(raw).replace(/^←\s*/,''));
+    }
+    backBtn.setAttribute('aria-label', lab.textContent);
+  }
   if(page && page !== 'home'){
     document.body.classList.add('show-back');
     backBtn.style.display = 'flex';
-    var lab = backBtn.querySelector('span[data-t]');
+    backBtn.removeAttribute('data-home-href');
     if(page.startsWith('blog-post')){
       backBtn.onclick = function(){ innserGoBack('blog'); };
-      if(lab){
-        lab.setAttribute('data-t','nav_blog');
-        if(T[CL] && T[CL].nav_blog) lab.textContent = T[CL].nav_blog;
-      }
+      setLab('nav_blog');
     } else if(page.startsWith('svc')){
-      var backTarget = innserSvcBackTarget();
-      backBtn.onclick = function(){ innserGoBack(backTarget); };
-      if(lab){
-        var backKey = backTarget === 'services' ? 'nav_svc' : 'nav_home';
-        lab.setAttribute('data-t', backKey);
-        if(T[CL] && T[CL][backKey]) lab.textContent = T[CL][backKey];
-      }
+      var svcId = page;
+      var seg = innserLangPathSeg();
+      backBtn.onclick = function(){ innserGoHomeToSvc(svcId); };
+      setLab('back_home');
+      backBtn.setAttribute('data-home-href', '/'+seg+'/#'+svcId);
     } else if(page==='district'){
       backBtn.onclick = function(){ innserGoBack('districts'); };
-      if(lab){
-        lab.setAttribute('data-t','nav_districts');
-        if(T[CL] && T[CL].nav_districts) lab.textContent = T[CL].nav_districts;
-      }
+      setLab('nav_districts');
     } else if(page==='districts'){
       backBtn.onclick = function(){ innserGoBack('home'); };
-      if(lab){
-        lab.setAttribute('data-t','nav_home');
-        if(T[CL] && T[CL].nav_home) lab.textContent = T[CL].nav_home;
-      }
+      setLab('back_home');
     } else {
       backBtn.onclick = function(){ innserGoBack('home'); };
-      if(lab){
-        lab.setAttribute('data-t','nav_home');
-        if(T[CL] && T[CL].nav_home) lab.textContent = T[CL].nav_home;
-      }
+      setLab('back_home');
     }
   } else {
     document.body.classList.remove('show-back');

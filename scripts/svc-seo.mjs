@@ -58,8 +58,9 @@ export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
       ? `<div class="svcc-img"><img src="${esc(s.img)}" alt="${esc(title)} Warszawa INNSER" width="360" height="220" loading="lazy"></div>`
       : `<div class="svcc-img svcc-img-icon">${s.icon}</div>`;
     const phone = `<a href="tel:+48506001057" class="svcc-phone" onclick="event.stopPropagation()">📞 <span data-t="cta_btn">${esc(cta)}</span></a>`;
+    const idAttr = from === 'home' ? ` id="${s.id}"` : '';
     return (
-      `<article class="svcc rv svc-clickable" data-page="${s.id}" data-svc-from="${esc(from)}">` +
+      `<article class="svcc rv svc-clickable"${idAttr} data-page="${s.id}" data-svc-from="${esc(from)}">` +
       imgHTML +
       `<div class="svcc-body"><h3><a href="${href}" data-t="${s.id}_t">${esc(title)}</a></h3>` +
       `<p data-t="${s.id}_d">${esc(desc)}</p>${phone}</div></article>`

@@ -287,7 +287,8 @@ SL(startLang);
   var _blogGrid=document.getElementById('blog-grid');
   if(_blogGrid) _blogGrid.innerHTML=BLOGS.map(buildBlogCard).join('');
     initReveals();
-renderAreas(startLang);`;
+renderAreas(startLang);
+innserApplyHomeHashScroll();`;
 
 function fixedLangSnippet(cl) {
   return `  // Locale fixed for this URL (/${cl === 'ua' ? 'uk' : cl}/)
@@ -300,7 +301,8 @@ SL(PAGE_FIXED_LANG);
   var _blogGrid=document.getElementById('blog-grid');
   if(_blogGrid) _blogGrid.innerHTML=BLOGS.map(buildBlogCard).join('');
     initReveals();
-renderAreas(PAGE_FIXED_LANG);`;
+renderAreas(PAGE_FIXED_LANG);
+innserApplyHomeHashScroll();`;
 }
 
 function hreflangBlock(canonicalUrl, xDefaultUrl) {
