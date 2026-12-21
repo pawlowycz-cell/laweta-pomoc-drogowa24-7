@@ -185,14 +185,14 @@ const LOCALES = {
     pathSeg: 'pl',
     htmlLang: 'pl',
     cl: 'pl',
-    title: 'Tania laweta Warszawa 24/7 | Dojazd ~30 min | 506-001-057',
+    title: 'Pomoc drogowa i laweta Warszawa | INNSER',
     description:
       'Laweta i holowanie Warszawa 24/7. Dojazd ok. 30 min. Odpalanie, wymiana koła, otwieranie aut. 506-001-057.',
-    ogTitle: 'Tania laweta Warszawa 24/7 — INNSER',
+    ogTitle: 'Pomoc drogowa i laweta Warszawa | INNSER',
     ogDescription:
       'Pomoc drogowa Warszawa 24/7 — laweta, holowanie, odpalanie, wymiana koła. Dojazd ~30 min. 506-001-057.',
     ogLocale: 'pl_PL',
-    twitterTitle: 'Tania laweta Warszawa 24/7 | Tanio | 506-001-057',
+    twitterTitle: 'Pomoc drogowa i laweta Warszawa | INNSER',
     twitterDescription:
       'Tanio: laweta i holowanie Warszawa 24/7. Szybki dojazd, uczciwa wycena. 506-001-057.',
     ogImageAlt: 'INNSER — logo pomocy drogowej Warszawa 24/7',
@@ -201,14 +201,14 @@ const LOCALES = {
     pathSeg: 'en',
     htmlLang: 'en',
     cl: 'en',
-    title: 'Affordable Tow Truck Warsaw 24/7 | ~30 min | 506-001-057',
+    title: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
     description:
       'Tow truck & towing Warsaw 24/7. ~30 min arrival. Jump start, tire change, lockout. Call 506-001-057.',
-    ogTitle: 'Affordable Tow Truck Warsaw 24/7 — INNSER',
+    ogTitle: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
     ogDescription:
       'Tow truck & towing Warsaw 24/7: jump start, tire change, lockout. ~30 min ETA. Call 506-001-057.',
     ogLocale: 'en_US',
-    twitterTitle: 'Affordable Tow Truck Warsaw 24/7 | 506-001-057',
+    twitterTitle: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
     twitterDescription:
       'Affordable tow truck & towing Warsaw 24/7. Fast arrival, fair quote. 506-001-057.',
     ogImageAlt: 'INNSER — roadside assistance Warsaw logo',
@@ -217,32 +217,32 @@ const LOCALES = {
     pathSeg: 'ru',
     htmlLang: 'ru',
     cl: 'ru',
-    title: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
+    title: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
     description:
       'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
-    ogTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
+    ogTitle: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
     ogDescription:
       'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
     ogLocale: 'ru_RU',
-    twitterTitle: 'Эвакуатор Варшава 24/7 — от 250 zł | Лавета INNSER',
+    twitterTitle: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
     twitterDescription:
-      'Эвакуатор в Варшаве 24/7 — от 250 zł. Приезд от 30 минут. Говорим по-русски. ☎ 506-001-057',
+      'Эвакуатор в Варшаве 24/7. Приезд от 30 минут. Говорим по-русски. ☎ 506-001-057',
     ogImageAlt: 'INNSER — эвакуатор Варшава 24/7',
   },
   uk: {
     pathSeg: 'uk',
     htmlLang: 'uk',
     cl: 'ua',
-    title: 'Евакуатор і лавета Варшава 24/7 | ~30 хв | 506-001-057',
+    title: 'Евакуатор Варшава — лавета, українською | INNSER',
     description:
       'Евакуатор і лавета Варшава 24/7: прикурити авто, евакуація. Приїзд ~30 хв. 506-001-057.',
-    ogTitle: 'Евакуатор і лавета Варшава 24/7 — INNSER',
+    ogTitle: 'Евакуатор Варшава — лавета, українською | INNSER',
     ogDescription:
       'Евакуатор і лавета Варшава 24/7: допомога на дорозі, прикур, евакуація. Приїзд ~30 хв. 506-001-057.',
     ogLocale: 'uk_UA',
-    twitterTitle: 'Евакуатор і лавета Варшава 24/7 | 506-001-057',
+    twitterTitle: 'Евакуатор Варшава — лавета, українською | INNSER',
     twitterDescription:
-      'Евакуатор і лавета Варшава: прикур, евакуація. Фіксована ціна. 506-001-057.',
+      'Евакуатор і лавета Варшава: прикур, евакуація. 506-001-057.',
     ogImageAlt: 'INNSER — евакуатор і лавета Варшава 24/7',
   },
 };
@@ -517,8 +517,19 @@ function isRootLocalBusiness(obj) {
   return typ === 'LocalBusiness' || (Array.isArray(typ) && typ.includes('LocalBusiness'));
 }
 
+const LOCAL_BUSINESS_KNOWS_ABOUT = [
+  'pomoc drogowa',
+  'laweta',
+  'holowanie pojazdów',
+  'odpalanie z boostera',
+  'awaryjne otwieranie samochodów',
+  'transport motocykli',
+];
+
 function applySharedLocalBusinessFields(obj) {
   obj['@type'] = ['AutomotiveBusiness', 'LocalBusiness'];
+  obj.additionalType = 'http://www.productontology.org/id/Towing';
+  obj.knowsAbout = LOCAL_BUSINESS_KNOWS_ABOUT.slice();
   obj.availableLanguage = ['pl', 'ru', 'uk', 'en'];
   obj.sameAs = LOCAL_BUSINESS_SAME_AS.slice();
   obj.logo = LOCAL_BUSINESS_LOGO;
