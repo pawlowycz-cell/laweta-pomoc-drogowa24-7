@@ -120,7 +120,7 @@ const ROAD_META = {
 const ROAD_RICH = {
   "a2": {
     "pl": {
-      "lead": "Pomoc drogowa na A2 — laweta Warszawa i holowanie na trasie A2 (Warszawa–Łódź) 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Pruszków, Janki, Grodzisk Mazowiecki. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Łódź (kierunek Poznań / Berlin).",
+      "lead": "Pomoc drogowa na A2 — laweta Warszawa i holowanie na trasie A2 (Warszawa–Łódź) 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Pruszków, Janki, Grodzisk Mazowiecki. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Łódź (kierunek Poznań / Berlin).",
       "whyTitle": "Dlaczego INNSER na trasie A2?",
       "blocks": [
         {
@@ -144,7 +144,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza A2 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na A2 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -238,7 +238,7 @@ const ROAD_RICH = {
   },
   "s2": {
     "pl": {
-      "lead": "Pomoc drogowa na S2 — laweta Warszawa i holowanie na trasie S2 (Południowa Obwodnica) 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Puławska, Wilanów, Marynarska, Konotopa, Opacz. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: południowa obwodnica stolicy (łącznik A2 / S8 / S7).",
+      "lead": "Pomoc drogowa na S2 — laweta Warszawa i holowanie na trasie S2 (Południowa Obwodnica) 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Puławska, Wilanów, Marynarska, Konotopa, Opacz. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: południowa obwodnica stolicy (łącznik A2 / S8 / S7).",
       "whyTitle": "Dlaczego INNSER na trasie S2?",
       "blocks": [
         {
@@ -262,7 +262,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza S2 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na S2 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -356,7 +356,7 @@ const ROAD_RICH = {
   },
   "s7": {
     "pl": {
-      "lead": "Pomoc drogowa na S7 — laweta Warszawa i holowanie na trasie S7 (Warszawa–Gdańsk) 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Czosnów, Modlin, Lesznowola, Grójec (kier. Kraków). Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Gdańsk / Warszawa–Kraków.",
+      "lead": "Pomoc drogowa na S7 — laweta Warszawa i holowanie na trasie S7 (Warszawa–Gdańsk) 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Czosnów, Modlin, Lesznowola, Grójec (kier. Kraków). Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Gdańsk / Warszawa–Kraków.",
       "whyTitle": "Dlaczego INNSER na trasie S7?",
       "blocks": [
         {
@@ -380,7 +380,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza S7 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na S7 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -474,7 +474,7 @@ const ROAD_RICH = {
   },
   "s8": {
     "pl": {
-      "lead": "Pomoc drogowa na S8 — laweta Warszawa i holowanie na trasie S8 (Warszawa–Wrocław) 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Prymasa Tysiąclecia, Modlińska, Marki, Radzymin. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Wrocław / Warszawa–Białystok.",
+      "lead": "Pomoc drogowa na S8 — laweta Warszawa i holowanie na trasie S8 (Warszawa–Wrocław) 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Prymasa Tysiąclecia, Modlińska, Marki, Radzymin. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Wrocław / Warszawa–Białystok.",
       "whyTitle": "Dlaczego INNSER na trasie S8?",
       "blocks": [
         {
@@ -498,7 +498,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza S8 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na S8 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -592,7 +592,7 @@ const ROAD_RICH = {
   },
   "s17": {
     "pl": {
-      "lead": "Pomoc drogowa na S17 — laweta Warszawa i holowanie na trasie S17 (Warszawa–Lublin) 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Zakręt, Wawer, Otwock, Garwolin (kier. Lublin). Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Lublin.",
+      "lead": "Pomoc drogowa na S17 — laweta Warszawa i holowanie na trasie S17 (Warszawa–Lublin) 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Zakręt, Wawer, Otwock, Garwolin (kier. Lublin). Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Lublin.",
       "whyTitle": "Dlaczego INNSER na trasie S17?",
       "blocks": [
         {
@@ -616,7 +616,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza S17 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na S17 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -710,7 +710,7 @@ const ROAD_RICH = {
   },
   "s79": {
     "pl": {
-      "lead": "Pomoc drogowa na S79 — laweta Warszawa i holowanie na trasie S79 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Marynarska, Salomea, Okęcie, węzeł z S2. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: łącznik lotnisko Chopina – S2 / centrum.",
+      "lead": "Pomoc drogowa na S79 — laweta Warszawa i holowanie na trasie S79 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Marynarska, Salomea, Okęcie, węzeł z S2. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: łącznik lotnisko Chopina – S2 / centrum.",
       "whyTitle": "Dlaczego INNSER na trasie S79?",
       "blocks": [
         {
@@ -734,7 +734,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza S79 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na S79 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -828,7 +828,7 @@ const ROAD_RICH = {
   },
   "dk7": {
     "pl": {
-      "lead": "Pomoc drogowa na DK7 — laweta Warszawa i holowanie na trasie DK7 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Puławska / Krakowska, Lesznowola, Grójec; północ — Czosnów. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Kraków / Warszawa–Gdańsk (odcinki DK).",
+      "lead": "Pomoc drogowa na DK7 — laweta Warszawa i holowanie na trasie DK7 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Puławska / Krakowska, Lesznowola, Grójec; północ — Czosnów. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Kraków / Warszawa–Gdańsk (odcinki DK).",
       "whyTitle": "Dlaczego INNSER na trasie DK7?",
       "blocks": [
         {
@@ -852,7 +852,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza DK7 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na DK7 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -946,7 +946,7 @@ const ROAD_RICH = {
   },
   "dk8": {
     "pl": {
-      "lead": "Pomoc drogowa na DK8 — laweta Warszawa i holowanie na trasie DK8 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach odcinki przy Warszawie, Marki, Radzymin, kierunek Łomża. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Wrocław / Warszawa–Białystok (DK).",
+      "lead": "Pomoc drogowa na DK8 — laweta Warszawa i holowanie na trasie DK8 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach odcinki przy Warszawie, Marki, Radzymin, kierunek Łomża. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Wrocław / Warszawa–Białystok (DK).",
       "whyTitle": "Dlaczego INNSER na trasie DK8?",
       "blocks": [
         {
@@ -970,7 +970,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza DK8 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na DK8 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -1064,7 +1064,7 @@ const ROAD_RICH = {
   },
   "dk17": {
     "pl": {
-      "lead": "Pomoc drogowa na DK17 — laweta Warszawa i holowanie na trasie DK17 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Wawer, Józefów, Otwock, Garwolin. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Lublin (DK17).",
+      "lead": "Pomoc drogowa na DK17 — laweta Warszawa i holowanie na trasie DK17 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Wawer, Józefów, Otwock, Garwolin. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: Warszawa–Lublin (DK17).",
       "whyTitle": "Dlaczego INNSER na trasie DK17?",
       "blocks": [
         {
@@ -1088,7 +1088,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza DK17 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na DK17 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -1182,7 +1182,7 @@ const ROAD_RICH = {
   },
   "dk50": {
     "pl": {
-      "lead": "Pomoc drogowa na DK50 — laweta Warszawa i holowanie na trasie DK50 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Grójec, Mszczonów, Sochaczew, Wyszogród, Wyszków, Mińsk Maz.. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: duża obwodnica wokół Warszawy (DK50).",
+      "lead": "Pomoc drogowa na DK50 — laweta Warszawa i holowanie na trasie DK50 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Grójec, Mszczonów, Sochaczew, Wyszogród, Wyszków, Mińsk Maz.. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: duża obwodnica wokół Warszawy (DK50).",
       "whyTitle": "Dlaczego INNSER na trasie DK50?",
       "blocks": [
         {
@@ -1206,7 +1206,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza DK50 — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na DK50 przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
@@ -1300,7 +1300,7 @@ const ROAD_RICH = {
   },
   "obwodnica": {
     "pl": {
-      "lead": "Pomoc drogowa na Obwodnica — laweta Warszawa i holowanie na trasie Obwodnica Warszawy 24/7 z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Puławska, Modlińska, Marki, węzły S2/S8/A2. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: pełna obwodnica / pierścień ekspresowy wokół Warszawy.",
+      "lead": "Pomoc drogowa na Obwodnica — laweta Warszawa i holowanie na trasie Obwodnica Warszawy 24h z INNSER. Często holujemy auta, busy, motocykle i skutery przy węzłach Konotopa, Puławska, Modlińska, Marki, węzły S2/S8/A2. Awaria, kolizja, rozładowany akumulator — przyjedziemy lawetą na pas awaryjny lub pobocze. Korytarz: pełna obwodnica / pierścień ekspresowy wokół Warszawy.",
       "whyTitle": "Dlaczego INNSER na trasie Obwodnica?",
       "blocks": [
         {
@@ -1324,7 +1324,7 @@ const ROAD_RICH = {
         "Holowanie z pasa awaryjnego / pobocza Obwodnica — auta, busy, motocykle, skutery",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster)",
         "Wymiana koła, otwieranie auta, dojazd do najbliższego węzła",
-        "Tel. 506-001-057 — PL / EN / RU / UA, 24/7"
+        "Tel. 506-001-057 — PL / EN / RU / UA, 24h"
       ],
       "closing": "INNSER — laweta i pomoc drogowa na Obwodnica przy Warszawie. Szybki dojazd, uczciwa wycena, obsługa w czterech językach."
     },
