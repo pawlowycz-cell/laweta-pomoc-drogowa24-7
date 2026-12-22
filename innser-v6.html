@@ -785,7 +785,12 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
 .page:not(.on) > .page-back-btn{display:none!important;visibility:hidden!important;pointer-events:none!important;}
 .page-back-btn:hover,.page-back-btn:focus-visible{background:rgba(255,209,0,.12);border-color:var(--y);outline:none;}
 body.menu-open .page-back-btn{display:none!important;}
-#svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 18px);}
+#svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 18px);scroll-margin-bottom:40vh;}
+#svc-grid-home .svcc.svc-card-flash{
+  border-color:var(--y)!important;
+  box-shadow:0 0 0 2px rgba(255,209,0,.55),0 12px 40px rgba(255,209,0,.2)!important;
+  transition:box-shadow .35s,border-color .35s;
+}
 @media(max-width:768px){
   .page-back-btn{
     top:calc(var(--site-header-h) + 8px);
@@ -4644,45 +4649,50 @@ function innserCameFromSameSiteHome(){
     return /^\/(pl|en|ru|uk)$/.test(path);
   }catch(e){ return false; }
 }
+function innserRememberReturnSvc(svcId){
+  if(!svcId||!/^svc\d+$/.test(svcId)) return;
+  try{ sessionStorage.setItem('innser_return_svc', svcId); }catch(e){}
+}
+function innserConsumeReturnSvc(){
+  try{
+    var id=sessionStorage.getItem('innser_return_svc')||'';
+    if(id) sessionStorage.removeItem('innser_return_svc');
+    return /^svc\d+$/.test(id)?id:'';
+  }catch(e){ return ''; }
+}
 function innserScrollToSvcCard(svcId){
   if(!svcId) return;
   var el=document.getElementById(svcId);
-  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(!el) return;
+  // Center the exact card (desktop 3-col grid would otherwise show the left neighbour first).
+  el.scrollIntoView({behavior:'smooth',block:'center',inline:'nearest'});
+  el.classList.add('svc-card-flash');
+  setTimeout(function(){ el.classList.remove('svc-card-flash'); },2000);
+}
+function innserStripHomeSvcHash(){
+  try{
+    if(!/^#svc\d+$/.test(location.hash||'')) return;
+    var seg=innserLangPathSeg();
+    history.replaceState(history.state||{innserRoute:1,page:'home'},'','/'+seg+'/');
+  }catch(e){}
 }
 function innserGoHomeToSvc(svcId){
   var seg=innserLangPathSeg();
-  var hash=(svcId&&/^svc\d+$/.test(svcId))?('#'+svcId):'';
   var homePath='/'+seg+'/';
-  // Same-tab SPA: user opened the service from the home cards.
-  if(__innserHistCount>0 && __innserSvcFrom==='home' && document.getElementById('p-home')){
-    // Switch shell to home immediately so .page.on hides the svc back button
-    // before history.back() / swipe-back settles (Safari bfcache-friendly).
-    SP('home',{skipHistory:true,skipScroll:true});
-    updateBackBtn('home');
-    history.back();
-    return;
-  }
-  // Full page entry from this site's home — restore prior scroll via history.
-  if(innserCameFromSameSiteHome() && window.history.length>1){
-    updateBackBtn('home');
-    history.back();
-    return;
-  }
-  // Deep /lang/svcN/ HTML is a separate document — always hard-navigate with hash.
-  try{
-    var parts=location.pathname.split('/').filter(Boolean);
-    if(parts.length>=2 && /^svc\d+$/.test(parts[1])){
-      location.href=homePath+hash;
-      return;
-    }
-  }catch(e){}
+  if(svcId&&/^svc\d+$/.test(svcId)) innserRememberReturnSvc(svcId);
+  // Always land on clean home + one-shot scroll (avoid history.back restoring a
+  // mid-grid offset that looks like «замена колеса», and avoid #hash re-jump on refresh).
+  updateBackBtn('home');
   if(document.getElementById('p-home')){
     SP('home',{replaceHistory:true,skipScroll:true});
-    try{ history.replaceState({innserRoute:1,page:'home'},'',homePath+hash); }catch(e){}
-    setTimeout(function(){ innserScrollToSvcCard(svcId); },60);
+    try{ history.replaceState({innserRoute:1,page:'home'},'',homePath); }catch(e){}
+    setTimeout(function(){
+      var id=innserConsumeReturnSvc()||svcId;
+      innserScrollToSvcCard(id);
+    },60);
     return;
   }
-  location.href=homePath+hash;
+  location.href=homePath;
 }
 function innserGoBack(fallback){
   if(fallback && /^svc\d+$/.test(fallback)){
@@ -4693,11 +4703,18 @@ function innserGoBack(fallback){
 }
 function innserApplyHomeHashScroll(){
   try{
-    var h=String(location.hash||'').replace(/^#/,'');
-    if(!/^svc\d+$/.test(h)) return;
     var home=document.getElementById('p-home');
     if(!home||!home.classList.contains('on')) return;
-    setTimeout(function(){ innserScrollToSvcCard(h); },80);
+    var fromStore=innserConsumeReturnSvc();
+    var fromHash=String(location.hash||'').replace(/^#/,'');
+    if(fromHash&&!/^svc\d+$/.test(fromHash)) fromHash='';
+    var target=fromStore||fromHash;
+    if(!target) return;
+    setTimeout(function(){
+      innserScrollToSvcCard(target);
+      // Drop #svcN so a plain refresh stays at the top of home.
+      innserStripHomeSvcHash();
+    },80);
   }catch(e){}
 }
 function parsePathToPage(){
@@ -4755,6 +4772,11 @@ function initInnserPathRoute(){
     return;
   }
   SP(o.pageId,{skipHistory:true});
+  // Deep svc HTML: don't restore a mid-page scroll (related «wymiana koła» looked like a jump).
+  if(/^svc\d+$/.test(o.pageId||'')){
+    try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
+    window.scrollTo(0,0);
+  }
 }
 function syncUrlToPage(p,push){
   if(location.protocol==='file:') return;
@@ -5267,11 +5289,20 @@ function SP(p,opts){
   var bb=document.getElementById('burger-btn'); if(bb) bb.classList.remove('open');
   document.body.classList.remove('menu-open');
   document.body.style.overflow='';
-  // Keep browser scroll restoration on history.back(); otherwise jump to top (or #svcN).
+  // Popstate: prefer one-shot return target, then #svcN; else leave browser restoration.
   if(fromPopstate){
-    var hashSvc=String(location.hash||'').replace(/^#/,'');
-    if(p==='home'&&/^svc\d+$/.test(hashSvc)){
-      setTimeout(function(){ innserScrollToSvcCard(hashSvc); },40);
+    if(p==='home'){
+      var retSvc='';
+      try{ retSvc=sessionStorage.getItem('innser_return_svc')||''; }catch(e){}
+      var hashSvc=String(location.hash||'').replace(/^#/,'');
+      var target=(retSvc&&/^svc\d+$/.test(retSvc))?retSvc:(/^svc\d+$/.test(hashSvc)?hashSvc:'');
+      if(target){
+        try{ sessionStorage.removeItem('innser_return_svc'); }catch(e){}
+        setTimeout(function(){
+          innserScrollToSvcCard(target);
+          innserStripHomeSvcHash();
+        },40);
+      }
     }
   } else if(!opts.skipScroll){
     window.scrollTo({top:0,behavior:'smooth'});
