@@ -487,8 +487,9 @@ function injectGeoScripts(html, pathSeg, tail) {
 
 /** LocalBusiness `name` always matches Google Business Profile; ru/ua only localize alt/description. */
 const LOCAL_BUSINESS_NAME = 'INNSER Pomoc Drogowa';
+/** Official Maps URLs API — bare `place/?q=place_id:` dumps the id into mobile search. */
 const LOCAL_BUSINESS_HAS_MAP =
-  'https://www.google.com/maps/place/?q=place_id:ChIJwfawkL_THkcRMYzVRrnwmbw';
+  'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%2C%20P%C5%82owiecka%202%2C%2004-501%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw';
 const LOCAL_BUSINESS_LOGO = 'https://www.warszawa-laweta.com/assets/innser-logo.png';
 const LOCAL_BUSINESS_SAME_AS = [
   LOCAL_BUSINESS_HAS_MAP,
