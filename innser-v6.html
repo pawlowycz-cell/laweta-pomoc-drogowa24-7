@@ -785,7 +785,7 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
 .page:not(.on) > .page-back-btn{display:none!important;visibility:hidden!important;pointer-events:none!important;}
 .page-back-btn:hover,.page-back-btn:focus-visible{background:rgba(255,209,0,.12);border-color:var(--y);outline:none;}
 body.menu-open .page-back-btn{display:none!important;}
-#svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 14px);}
+#svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 12px);}
 #svc-grid-home .svcc.svc-card-flash{
   border-color:var(--y)!important;
   box-shadow:0 0 0 3px rgba(255,209,0,.7),0 10px 28px rgba(255,209,0,.22)!important;
@@ -4664,10 +4664,16 @@ function innserScrollToSvcCard(svcId){
   if(!svcId) return;
   var el=document.getElementById(svcId);
   if(!el) return;
-  // Pin the yellow frame just under the sticky header (not mid-viewport).
+  // Place the whole yellow card (image + text) in the middle of the visible area
+  // under the sticky header — not flush to the top (that clips the photo).
   var headerH=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--site-header-h'))||107;
-  var gap=14;
-  var y=el.getBoundingClientRect().top+window.pageYOffset-headerH-gap;
+  var callBar=document.querySelector('.mobile-call-bar');
+  var bottomReserve=(callBar&&getComputedStyle(callBar).display!=='none')?Math.ceil(callBar.getBoundingClientRect().height):0;
+  var viewH=Math.max(0, window.innerHeight-headerH-bottomReserve);
+  var rect=el.getBoundingClientRect();
+  var cardH=rect.height;
+  var idealTop=headerH+Math.max(12, Math.round((viewH-cardH)/2));
+  var y=rect.top+window.pageYOffset-idealTop;
   window.scrollTo({top:Math.max(0,Math.round(y)),behavior:'smooth'});
   el.classList.add('svc-card-flash');
   setTimeout(function(){ el.classList.remove('svc-card-flash'); },2200);
