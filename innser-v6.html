@@ -752,6 +752,7 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
 }
 
 
+/* Back control lives inside #p-svcN — hidden with the page (no layout leftover on home). */
 .page-back-btn{
   display:none;
   position:fixed;
@@ -780,8 +781,9 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
   -webkit-tap-highlight-color:transparent;
   text-decoration:none;
 }
+.page.on > .page-back-btn{display:inline-flex;}
+.page:not(.on) > .page-back-btn{display:none!important;visibility:hidden!important;pointer-events:none!important;}
 .page-back-btn:hover,.page-back-btn:focus-visible{background:rgba(255,209,0,.12);border-color:var(--y);outline:none;}
-.show-back .page-back-btn{display:inline-flex;}
 body.menu-open .page-back-btn{display:none!important;}
 #svc-grid-home .svcc[id^="svc"]{scroll-margin-top:calc(var(--site-header-h) + 18px);}
 @media(max-width:768px){
@@ -858,7 +860,6 @@ body.menu-open .page-back-btn{display:none!important;}
   </div>
 </div></nav>
 </header>
-<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 
 <main id="main-content">
 <div class="page on" id="p-home">
@@ -1377,6 +1378,7 @@ body.menu-open .page-back-btn{display:none!important;}
 <!-- ========== SERVICE DETAIL PAGES ========== -->
 
 <div class="page" id="p-svc1">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1440,6 +1442,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc2">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1495,6 +1498,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc4">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1548,6 +1552,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc3">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1600,6 +1605,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc5">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1648,6 +1654,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc6">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     
@@ -1713,6 +1720,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc7">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     <div class="svc-detail-hero">
@@ -1792,6 +1800,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc8">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     <div class="svc-detail-hero">
@@ -1841,6 +1850,7 @@ body.menu-open .page-back-btn{display:none!important;}
 </div>
 
 <div class="page" id="p-svc9">
+<button type="button" class="page-back-btn" data-t-aria="back_home" aria-label="← Strona główna"><span data-t="back_home">← Strona główna</span></button>
 <section class="svc-detail">
   <div class="mx">
     <div class="svc-detail-hero">
@@ -4645,11 +4655,16 @@ function innserGoHomeToSvc(svcId){
   var homePath='/'+seg+'/';
   // Same-tab SPA: user opened the service from the home cards.
   if(__innserHistCount>0 && __innserSvcFrom==='home' && document.getElementById('p-home')){
+    // Switch shell to home immediately so .page.on hides the svc back button
+    // before history.back() / swipe-back settles (Safari bfcache-friendly).
+    SP('home',{skipHistory:true,skipScroll:true});
+    updateBackBtn('home');
     history.back();
     return;
   }
   // Full page entry from this site's home — restore prior scroll via history.
   if(innserCameFromSameSiteHome() && window.history.length>1){
+    updateBackBtn('home');
     history.back();
     return;
   }
@@ -5759,17 +5774,7 @@ function toggleMenu(){
   var open = nm.classList.contains('open');
   document.body.classList.toggle('menu-open', open);
   document.body.style.overflow = open ? 'hidden' : '';
-  // Hide back button when menu is open, restore when closed
-  var backBtn = document.querySelector('.page-back-btn');
-  if(backBtn){
-    if(open){
-      backBtn.style.display = 'none';
-    } else {
-      backBtn.style.display = '';
-      // Re-apply show-back class logic
-      updateBackBtn(document.querySelector('.page.on') ? document.querySelector('.page.on').id.replace('p-','') : 'home');
-    }
-  }
+  if(!open && typeof syncPageBackBtn==='function') syncPageBackBtn();
 }
 // Close menu when clicking a link
 document.addEventListener('DOMContentLoaded', function(){
@@ -6171,48 +6176,47 @@ function renderGalleryPage(){
   ensureGalleryPageCellsInteractive();
   bindGalleryPageClicks();
 }
+function innserRoutePageId(){
+  try{
+    if(location.protocol!=='file:'){
+      var o=parsePathToPage();
+      if(o&&o.pageId) return o.pageId;
+    }
+  }catch(e){}
+  var onp=document.querySelector('.page.on');
+  return onp?onp.id.replace(/^p-/,''):'home';
+}
+/** Back button only on /lang/svcN/ — never on home or other routes. */
 function updateBackBtn(page){
-  var backBtn = document.querySelector('.page-back-btn');
-  if(!backBtn) return;
-  function setLab(key, withArrow){
-    var lab = backBtn.querySelector('span[data-t]');
-    if(!lab) return;
-    lab.setAttribute('data-t', key);
-    var raw = (T[CL] && T[CL][key]) || '';
-    if(key==='back_home') lab.textContent = raw || '← Home';
-    else {
-      raw = raw || key;
-      lab.textContent = withArrow===false ? raw : ('← '+String(raw).replace(/^←\s*/,''));
+  var pageId=(page!=null&&page!=='')?String(page):innserRoutePageId();
+  var isSvc=/^svc\d+$/.test(pageId||'');
+  document.body.classList.toggle('show-back', isSvc);
+  var seg=innserLangPathSeg();
+  var raw=(T[CL]&&T[CL].back_home)||'← Home';
+  document.querySelectorAll('.page-back-btn').forEach(function(backBtn){
+    // Never leave inline display — visibility is .page.on > .page-back-btn only.
+    backBtn.style.removeProperty('display');
+    var lab=backBtn.querySelector('span[data-t]');
+    if(lab){
+      lab.setAttribute('data-t','back_home');
+      lab.textContent=raw;
     }
-    backBtn.setAttribute('aria-label', lab.textContent);
-  }
-  if(page && page !== 'home'){
-    document.body.classList.add('show-back');
-    backBtn.style.display = 'flex';
-    backBtn.removeAttribute('data-home-href');
-    if(page.startsWith('blog-post')){
-      backBtn.onclick = function(){ innserGoBack('blog'); };
-      setLab('nav_blog');
-    } else if(page.startsWith('svc')){
-      var svcId = page;
-      var seg = innserLangPathSeg();
-      backBtn.onclick = function(){ innserGoHomeToSvc(svcId); };
-      setLab('back_home');
-      backBtn.setAttribute('data-home-href', '/'+seg+'/#'+svcId);
-    } else if(page==='district'){
-      backBtn.onclick = function(){ innserGoBack('districts'); };
-      setLab('nav_districts');
-    } else if(page==='districts'){
-      backBtn.onclick = function(){ innserGoBack('home'); };
-      setLab('back_home');
-    } else {
-      backBtn.onclick = function(){ innserGoBack('home'); };
-      setLab('back_home');
+    backBtn.setAttribute('aria-label', raw);
+    var host=backBtn.closest('.page[id^="p-svc"]');
+    var svcId=host?host.id.replace(/^p-/,''):'';
+    var active=isSvc && svcId===pageId;
+    backBtn.setAttribute('aria-hidden', active?'false':'true');
+    if(!active){
+      backBtn.onclick=null;
+      backBtn.removeAttribute('data-home-href');
+      return;
     }
-  } else {
-    document.body.classList.remove('show-back');
-    backBtn.style.display = 'none';
-  }
+    backBtn.setAttribute('data-home-href','/'+seg+'/#'+svcId);
+    backBtn.onclick=function(){ innserGoHomeToSvc(svcId); };
+  });
+}
+function syncPageBackBtn(){
+  updateBackBtn(innserRoutePageId());
 }
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
@@ -7729,6 +7733,11 @@ window.addEventListener('popstate',function(){
   } else {
     SP(pageId,{fromPopstate:true});
   }
+  if(typeof syncPageBackBtn==='function') syncPageBackBtn();
+});
+window.addEventListener('pageshow',function(e){
+  if(typeof syncPageBackBtn==='function') syncPageBackBtn();
+  if(e&&e.persisted && typeof innserApplyHomeHashScroll==='function') innserApplyHomeHashScroll();
 });
 document.addEventListener('DOMContentLoaded',function(){
   var _origSP=SP;
@@ -7750,6 +7759,7 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   };
   initInnserPathRoute();
+  if(typeof syncPageBackBtn==='function') syncPageBackBtn();
   if(typeof renderAreas==='function') renderAreas(typeof CL!=='undefined'?CL:'pl');
   if(typeof syncUrlToPage==='function'&&typeof currentPageSlug==='function') syncUrlToPage(currentPageSlug());
   if(typeof bindHomeGalScroll==='function') bindHomeGalScroll();
