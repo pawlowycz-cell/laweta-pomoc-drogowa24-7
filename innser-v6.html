@@ -4653,6 +4653,14 @@ function innserGoHomeToSvc(svcId){
     history.back();
     return;
   }
+  // Deep /lang/svcN/ HTML is a separate document — always hard-navigate with hash.
+  try{
+    var parts=location.pathname.split('/').filter(Boolean);
+    if(parts.length>=2 && /^svc\d+$/.test(parts[1])){
+      location.href=homePath+hash;
+      return;
+    }
+  }catch(e){}
   if(document.getElementById('p-home')){
     SP('home',{replaceHistory:true,skipScroll:true});
     try{ history.replaceState({innserRoute:1,page:'home'},'',homePath+hash); }catch(e){}
@@ -4754,10 +4762,16 @@ function syncUrlToPage(p,push){
     var locNorm=norm(location.pathname);
     var pathNorm=norm(path);
     var state={innserRoute:1,page:p};
+    // Keep #svcN on home (back-from-service anchors); only strip unrelated hashes.
+    var keepHash='';
+    if(p==='home'){
+      var h=(location.hash||'').replace(/^#/,'');
+      if(/^svc\d+$/.test(h)) keepHash='#'+h;
+    }
     if(locNorm!==pathNorm){
-      if(push){ history.pushState(state,'',path); __innserHistCount++; }
-      else history.replaceState(state,'',path);
-    } else if(location.hash){
+      if(push){ history.pushState(state,'',path+keepHash); __innserHistCount++; }
+      else history.replaceState(state,'',path+keepHash);
+    } else if(location.hash && !keepHash){
       history.replaceState(state,'',path);
     }
   }catch(e){}
