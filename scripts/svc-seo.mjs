@@ -140,11 +140,8 @@ export function buildSvcServiceJsonLd(extractField, langCl, pathSeg, svcId) {
         addressCountry: 'PL',
       },
       openingHours: 'Mo-Su 00:00-23:59',
-      sameAs: [
-        'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%2C%20P%C5%82owiecka%202%2C%2004-501%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw',
-      ],
-      hasMap:
-        'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%2C%20P%C5%82owiecka%202%2C%2004-501%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw',
+      sameAs: ['https://maps.app.goo.gl/Vd7a9aKaQ4mc1WbCA'],
+      hasMap: 'https://maps.app.goo.gl/Vd7a9aKaQ4mc1WbCA',
     },
     areaServed: {
       '@type': 'City',
