@@ -163,7 +163,7 @@ const COPY = {
   pl: {
     h1: (n) => `Laweta ${n} — pomoc drogowa 24h | Warszawa`,
     intro: (n, f) =>
-      `INNSER — tania laweta i pomoc drogowa na trasie ${n}. Obszar: ${f}. Dojazd zwykle 20–40 minut, całodobowo.`,
+      `INNSER — tania laweta i pomoc drogowa na trasie ${n}. Obszar: ${f}. Dojazd 15–20 minut, całodobowo.`,
     p2: (n) =>
       `Holowanie z pasa awaryjnego, awaryjne odpalanie, wymiana koła i otwieranie aut na ${n} i wokół Warszawy. Cena ustalana z góry — bez ukrytych opłat. Zadzwoń: 506-001-057.`,
     svc: 'Nasze usługi w Warszawie',
@@ -173,7 +173,7 @@ const COPY = {
     indexDesc: 'Pomoc drogowa INNSER na A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 i obwodnicy Warszawy. Wybierz trasę — dojazd 24h.',
     seoTitle: (n) => `Laweta ${n} — pomoc drogowa 24h | INNSER`,
     seoDesc: (n) =>
-      `Laweta i holowanie na ${n} przy Warszawie 24/7. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.`,
+      `Laweta i holowanie na ${n} przy Warszawie 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`,
     indexSeoTitle: 'Laweta Warszawa — trasy A2 S2 S7 S8 24/7 | INNSER',
     indexSeoDesc:
       'Pomoc drogowa i laweta na autostradach i drogach wokół Warszawy — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.',
@@ -181,7 +181,7 @@ const COPY = {
   en: {
     h1: (n) => `Tow truck ${n} — roadside assistance 24/7 | Warsaw`,
     intro: (n, f) =>
-      `INNSER — affordable tow truck and roadside help on ${n}. We know ${f}. Arrival usually 20–40 minutes, 24/7.`,
+      `INNSER — affordable tow truck and roadside help on ${n}. We know ${f}. Arrival 15–20 minutes, 24/7.`,
     p2: (n) =>
       `Hard-shoulder towing, jump starts, tyre changes and car lockout on ${n} around Warsaw. Fixed price upfront. Call: 506-001-057.`,
     svc: 'Our services in Warsaw',
@@ -191,7 +191,7 @@ const COPY = {
     indexDesc: 'INNSER roadside assistance on A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 and the Warsaw ring. Pick a road — 24/7 arrival.',
     seoTitle: (n) => `Tow truck ${n} — 24/7 roadside help | INNSER`,
     seoDesc: (n) =>
-      `Towing on ${n} near Warsaw 24/7. From 250 PLN, ~30 min ETA. INNSER: 506-001-057.`,
+      `Towing on ${n} near Warsaw 24/7. From 250 PLN, 15–20 min ETA. INNSER: 506-001-057.`,
     indexSeoTitle: 'Tow truck Warsaw — A2 S2 S7 S8 roads 24/7 | INNSER',
     indexSeoDesc:
       'Roadside assistance on motorways and roads around Warsaw — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.',
@@ -199,7 +199,7 @@ const COPY = {
   ru: {
     h1: (n) => n,
     intro: (n, f) =>
-      `INNSER на трассе ${n}. Знаем ${f}. Приезд обычно 20–40 минут, круглосуточно.`,
+      `INNSER на трассе ${n}. Знаем ${f}. Приезд 15–20 минут, круглосуточно.`,
     p2: (n) =>
       `Эвакуация с аварийной полосы, прикур, замена колеса и открытие авто на ${n} вокруг Варшавы. Цена согласована заранее. Звоните: 506-001-057.`,
     svc: 'Наши услуги в Варшаве',
@@ -209,7 +209,7 @@ const COPY = {
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 и окружной Варшавы. Выберите трассу — приезд 24/7.',
     seoTitle: (n) => `${n} — трасса у Варшавы 24/7 | INNSER`,
     seoDesc: (n) =>
-      `${n}: помощь на трассе 24/7, приезд ~30 мин. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER: 506-001-057.`,
+      `${n}: помощь на трассе 24/7, приезд 15–20 мин. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER: 506-001-057.`,
     indexSeoTitle: 'Трассы у Варшавы | INNSER',
     indexSeoDesc:
       'Трассы вокруг Варшавы — A2, S2, S7, S8, S17, DK50. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER 24/7.',
@@ -217,7 +217,7 @@ const COPY = {
   ua: {
     h1: (n) => n,
     intro: (n, f) =>
-      `INNSER на трасі ${n}. Знаємо ${f}. Приїзд зазвичай 20–40 хвилин, цілодобово.`,
+      `INNSER на трасі ${n}. Знаємо ${f}. Приїзд 15–20 хвилин, цілодобово.`,
     p2: (n) =>
       `Евакуація з аварійної смуги, прикур, заміна колеса та відкриття авто на ${n} навколо Варшави. Ціна домовлена наперед. Телефон: 506-001-057.`,
     svc: 'Наші послуги у Варшаві',
@@ -227,7 +227,7 @@ const COPY = {
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 та об’їзній Варшави. Оберіть трасу — приїзд 24/7.',
     seoTitle: (n) => `${n} — траса біля Варшави 24/7 | INNSER`,
     seoDesc: (n) =>
-      `${n}: допомога на трасі 24/7, приїзд ~30 хв. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER: 506-001-057.`,
+      `${n}: допомога на трасі 24/7, приїзд 15–20 хв. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER: 506-001-057.`,
     indexSeoTitle: 'Траси біля Варшави | INNSER',
     indexSeoDesc:
       'Траси навколо Варшави — A2, S2, S7, S8, S17, DK50. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER 24/7.',
