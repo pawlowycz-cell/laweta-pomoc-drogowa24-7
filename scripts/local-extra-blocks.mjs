@@ -52,25 +52,25 @@ export function districtLocalBlocks(lang, slug, landmarks, locative) {
       `W godzinach 7–9 i 16–19 na ${s0} oraz ${s1} liczy się znajomość objazdów — nie stoimy w korku „na ślepo”. ` +
       `Po nocy przy ${h0} często wystarczy booster; po stłuczce albo awarii przy ${m0} — laweta, także z poziomów −1/−2. ` +
       `Holujemy auta, motocykle i skutery do partnerskiego warsztatu albo pod wskazany adres. ` +
-      `Holowanie od 250 zł (do 15 km), dojazd zwykle 20–40 min w mieście — poza Warszawą doliczamy km. Tel. 506-001-057 (PL / EN / RU / UA).`,
+      `Holowanie od 250 zł (do 15 km), dojazd 15–20 min w mieście — poza Warszawą doliczamy km. Tel. 506-001-057 (PL / EN / RU / UA).`,
     en:
       `Pins we hear most: streets ${streets}; malls and parks ${malls}; hubs ${hubs}. ` +
       `At 7–9 and 16–19 on ${s0} and ${s1} shortcuts matter — we do not sit blind in the jam. ` +
       `After a night out near ${h0} a booster is often enough; after a crash or failure at ${m0} — flatbed, including −1/−2. ` +
       `We tow cars, motorcycles and scooters to a partner workshop or your address. ` +
-      `Towing from 250 PLN (up to 15 km), usually 20–40 min in the city — outside Warsaw we add km. Tel. 506-001-057 (PL / EN / RU / UA).`,
+      `Towing from 250 PLN (up to 15 km), 15–20 min in the city — outside Warsaw we add km. Tel. 506-001-057 (PL / EN / RU / UA).`,
     ru:
       `Точки, которые звучат чаще всего: улицы ${streets}; ТЦ и паркинги ${malls}; ЖК / узлы ${hubs}. ` +
       `В 7–9 и 16–19 на ${s0} и ${s1} важны объезды — не стоим в пробке вслепую. ` +
       `После ночи у ${h0} часто хватает бустера; после ДТП или поломки у ${m0} — лавета, в том числе с −1/−2. ` +
       `Ведём авто, мото и скутеры в партнёрский сервис или по адресу. ` +
-      `Эвакуация от 250 zł (до 15 км), обычно 20–40 мин в городе — за Варшавой добавляем км. Тел. 506-001-057 (RU / PL / EN / UA).`,
+      `Эвакуация от 250 zł (до 15 км), 15–20 мин в городе — за Варшавой добавляем км. Тел. 506-001-057 (RU / PL / EN / UA).`,
     ua:
       `Точки, що звучать найчастіше: вулиці ${streets}; ТРЦ і паркінги ${malls}; ЖК / вузли ${hubs}. ` +
       `О 7–9 і 16–19 на ${s0} та ${s1} важливі об’їзди — не стоїмо в заторі наосліп. ` +
       `Після ночі біля ${h0} часто вистачає бустера; після ДТП чи поломки біля ${m0} — лафета, зокрема з −1/−2. ` +
       `Веземо авто, мото і скутери в партнерський сервіс або за адресою. ` +
-      `Евакуація від 250 zł (до 15 км), зазвичай 20–40 хв у місті — за Варшавою додаємо км. Тел. 506-001-057 (UA / PL / RU / EN).`,
+      `Евакуація від 250 zł (до 15 км), 15–20 хв у місті — за Варшавою додаємо км. Тел. 506-001-057 (UA / PL / RU / EN).`,
   };
 
   return [

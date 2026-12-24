@@ -495,7 +495,7 @@ const COPY = {
         ? `Laweta ${n} — pomoc drogowa 24h`
         : `Laweta Warszawa ${n} — pomoc drogowa 24h`,
     intro: (n, f) =>
-      `INNSER — tania laweta i pomoc drogowa w dzielnicy ${n}. Znamy ${f}. Dojazd zwykle 20–30 minut, całodobowo.`,
+      `INNSER — tania laweta i pomoc drogowa w dzielnicy ${n}. Znamy ${f}. Dojazd 15–20 minut, całodobowo.`,
     p2: (n) =>
       `Holowanie, awaryjne odpalanie, wymiana koła i otwieranie aut w ${n} i całej Warszawie. Cena ustalana z góry — bez ukrytych opłat. Zadzwoń: 506-001-057.`,
     svc: 'Nasze usługi w Warszawie',
@@ -509,8 +509,8 @@ const COPY = {
         : `Laweta Warszawa ${n} — pomoc drogowa 24h | INNSER`,
     seoDesc: (n, kind) =>
       isSuburb(kind)
-        ? `Laweta i pomoc drogowa ${n} 24/7. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.`
-        : `Laweta i pomoc drogowa ${n}, Warszawa 24/7. Holowanie od 250 zł, dojazd ~30 min. INNSER: 506-001-057.`,
+        ? `Laweta i pomoc drogowa ${n} 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`
+        : `Laweta i pomoc drogowa ${n}, Warszawa 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`,
     indexSeoTitle: 'Laweta Warszawa — dzielnice i okolice 24/7 | INNSER',
     indexSeoDesc:
       'Pomoc drogowa i laweta w dzielnicach Warszawy i miastach podmiejskich — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24/7, 506-001-057.',
@@ -521,7 +521,7 @@ const COPY = {
         ? `Tow truck ${n} — roadside assistance 24/7`
         : `Tow truck Warsaw ${n} — roadside assistance 24/7`,
     intro: (n, f) =>
-      `INNSER — affordable tow truck and roadside help in ${n}. We know ${f}. Arrival usually 20–30 minutes, 24/7.`,
+      `INNSER — affordable tow truck and roadside help in ${n}. We know ${f}. Arrival usually 15–20 minutes, 24/7.`,
     p2: (n) =>
       `Towing, jump starts, tyre changes and car lockout service across ${n} and all of Warsaw. Fixed price upfront. Call: 506-001-057.`,
     svc: 'Our services in Warsaw',
@@ -535,8 +535,8 @@ const COPY = {
         : `Tow truck Warsaw ${n} — 24/7 roadside help | INNSER`,
     seoDesc: (n, kind) =>
       isSuburb(kind)
-        ? `Tow truck & roadside assistance ${n} 24/7. Towing from 250 PLN, ~30 min ETA. INNSER: 506-001-057.`
-        : `Tow truck & roadside assistance ${n}, Warsaw 24/7. Towing from 250 PLN, ~30 min ETA. INNSER: 506-001-057.`,
+        ? `Tow truck & roadside assistance ${n} 24/7. Towing from 250 PLN, 15–20 min ETA. INNSER: 506-001-057.`
+        : `Tow truck & roadside assistance ${n}, Warsaw 24/7. Towing from 250 PLN, 15–20 min ETA. INNSER: 506-001-057.`,
     indexSeoTitle: 'Tow truck Warsaw — districts & suburbs 24/7 | INNSER',
     indexSeoDesc:
       'Roadside assistance in Warsaw districts and suburbs — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24/7, 506-001-057.',
@@ -547,7 +547,7 @@ const COPY = {
         ? 'Эвакуатор Срудместье (центр Варшавы) 24/7'
         : `Эвакуатор ${n} 24/7`,
     intro: (n, f) =>
-      `INNSER в ${n}. Знаем ${f}. Приезд обычно 20–30 минут, круглосуточно.`,
+      `INNSER в ${n}. Знаем ${f}. Приезд 15–20 минут, круглосуточно.`,
     p2: (n) =>
       `Эвакуация, прикур, замена колеса и открытие авто в ${n}. Цена согласована заранее. Звоните: 506-001-057.`,
     svc: 'Наши услуги в Варшаве',
@@ -563,18 +563,18 @@ const COPY = {
           : `${n}: помощь на дороге 24/7 | район Варшавы | INNSER`,
     seoDesc: (n) =>
       n === 'Срудместье'
-        ? 'Эвакуатор в Срудместье и центре Варшавы — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.'
-        : `Эвакуатор в районе ${n} — приезд ~30 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.`,
+        ? 'Эвакуатор в Срудместье и центре Варшавы — приезд 15–20 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.'
+        : `Эвакуатор в районе ${n} — приезд 15–20 мин, 24/7. Говорим по-русски. Цена от 250 зл. INNSER: 506-001-057.`,
     indexSeoTitle: 'Районы Варшавы и пригороды | INNSER',
     indexSeoDesc:
-      'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Приезд ~30 мин, 24/7. INNSER: 506-001-057.',
+      'Районы и пригороды Варшавы — Мокотув, Воля, Прага, Урсынув. Приезд 15–20 мин, 24/7. INNSER: 506-001-057.',
     citywideHtml: (seg) =>
       `Нужен городской <a href="/${seg}/"><strong>эвакуатор в Варшаве</strong></a>? Здесь только помощь в районе. Платформа: <a href="/${seg}/svc6/"><strong>лавета Варшава</strong></a>.`,
   },
   ua: {
     h1: (n) => `Евакуатор ${n} 24/7`,
     intro: (n, f) =>
-      `INNSER у ${n}. Знаємо ${f}. Приїзд зазвичай 20–30 хвилин, цілодобово.`,
+      `INNSER у ${n}. Знаємо ${f}. Приїзд 15–20 хвилин, цілодобово.`,
     p2: (n) =>
       `Евакуація, прикур, заміна колеса та відкриття авто в ${n}. Ціна домовлена наперед. Телефон: 506-001-057.`,
     svc: 'Наші послуги у Варшаві',
@@ -587,10 +587,10 @@ const COPY = {
         ? `${n}: евакуатор 24/7 біля Варшави | INNSER`
         : `${n}: допомога на дорозі 24/7 | район Варшави | INNSER`,
     seoDesc: (n) =>
-      `Евакуатор у районі ${n} — приїзд ~30 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.`,
+      `Евакуатор у районі ${n} — приїзд 15–20 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.`,
     indexSeoTitle: 'Райони Варшави та передмістя | INNSER',
     indexSeoDesc:
-      'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Приїзд ~30 хв, 24/7. INNSER: 506-001-057.',
+      'Райони та передмістя Варшави — Мокотув, Воля, Прага, Урсинув. Приїзд 15–20 хв, 24/7. INNSER: 506-001-057.',
     citywideHtml: (seg) =>
       `Потрібен міський <a href="/${seg}/"><strong>евакуатор Варшава</strong></a>? Тут лише допомога в районі. Платформа: <a href="/${seg}/svc6/"><strong>лафета Варшава</strong></a>.`,
   },

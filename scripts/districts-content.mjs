@@ -287,14 +287,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Mokotowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Sadyba i Stegny." }
       ],
       h2transport: "Laweta Mokotów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Mokotowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Mokotowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Mokotowie",
       helpIntro: "W Mokotowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Mokotowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Mokotów i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Mokotowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -307,14 +307,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Mokotów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Sadyba and Stegny." }
       ],
       h2transport: "Tow truck Mokotów — vehicle transport 24/7",
-      transport: "Need a tow truck in Mokotów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Mokotów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Mokotów",
       helpIntro: "In Mokotów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Mokotów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Mokotów underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Mokotów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -327,14 +327,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Мокотув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Sadyba и Stegny." }
       ],
       h2transport: "Перевозка авто в Мокотув",
-      transport: "Нужна помощь в Мокотуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Мокотуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Мокотув",
       helpIntro: "В Мокотув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Мокотуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Mokotów и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Мокотув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -347,14 +347,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Мокотув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Sadyba та Stegny." }
       ],
       h2transport: "Перевезення авто в Мокотув",
-      transport: "Потрібна допомога в Мокотуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Мокотуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Мокотув",
       helpIntro: "У Мокотув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Мокотуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Mokotów та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Мокотув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -369,14 +369,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Woli często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Rondo Daszyńskiego i Dworzec Zachodni." }
       ],
       h2transport: "Laweta Wola — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Woli? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Woli? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Woli",
       helpIntro: "W Woli oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Woli — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Wola Park i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Woli. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -389,14 +389,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Wola we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Rondo Daszyńskiego and Dworzec Zachodni." }
       ],
       h2transport: "Tow truck Wola — vehicle transport 24/7",
-      transport: "Need a tow truck in Wola? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Wola? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Wola",
       helpIntro: "In Wola we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Wola — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Wola Park underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Wola, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -409,14 +409,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Воля часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Rondo Daszyńskiego и Dworzec Zachodni." }
       ],
       h2transport: "Перевозка авто в Воля",
-      transport: "Нужна помощь в Воле? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Воле? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Воля",
       helpIntro: "В Воля делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Воле — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Wola Park и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Воля. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -429,14 +429,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Воля часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Rondo Daszyńskiego та Dworzec Zachodni." }
       ],
       h2transport: "Перевезення авто в Воля",
-      transport: "Потрібна допомога в Волі? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Волі? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Воля",
       helpIntro: "У Воля надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Волі — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Wola Park та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Воля. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -451,14 +451,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Pradze-Południe często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Stadion Narodowy i Saska Kępa." }
       ],
       h2transport: "Laweta Praga-Południe — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Pradze-Południe? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Pradze-Południe? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Pradze-Południe",
       helpIntro: "W Pradze-Południe oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Pradze-Południe — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Promenada i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Pradze-Południe. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -471,14 +471,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Praga-Południe we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Stadion Narodowy and Saska Kępa." }
       ],
       h2transport: "Tow truck Praga-Południe — vehicle transport 24/7",
-      transport: "Need a tow truck in Praga-Południe? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Praga-Południe? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Praga-Południe",
       helpIntro: "In Praga-Południe we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Praga-Południe — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Promenada underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Praga-Południe, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -491,14 +491,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Прага-Полудне часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Stadion Narodowy и Saska Kępa." }
       ],
       h2transport: "Перевозка авто в Прага-Полудне",
-      transport: "Нужна помощь в Праге-Полудне? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Праге-Полудне? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Прага-Полудне",
       helpIntro: "В Прага-Полудне делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Праге-Полудне — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Promenada и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Прага-Полудне. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -511,14 +511,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Прага-Полудне часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Stadion Narodowy та Saska Kępa." }
       ],
       h2transport: "Перевезення авто в Прага-Полудне",
-      transport: "Потрібна допомога в Праці-Полудне? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Праці-Полудне? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Прага-Полудне",
       helpIntro: "У Прага-Полудне надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Праці-Полудне — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Promenada та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Прага-Полудне. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -533,14 +533,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Pradze-Północ często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Stara Praga i Most Świętokrzyski." }
       ],
       h2transport: "Laweta Praga-Północ — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Pradze-Północ? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Pradze-Północ? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Pradze-Północ",
       helpIntro: "W Pradze-Północ oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Pradze-Północ — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Wileńska i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Pradze-Północ. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -553,14 +553,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Praga-Północ we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Stara Praga and Most Świętokrzyski." }
       ],
       h2transport: "Tow truck Praga-Północ — vehicle transport 24/7",
-      transport: "Need a tow truck in Praga-Północ? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Praga-Północ? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Praga-Północ",
       helpIntro: "In Praga-Północ we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Praga-Północ — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Wileńska underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Praga-Północ, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -573,14 +573,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Прага-Пулноц часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Stara Praga и Most Świętokrzyski." }
       ],
       h2transport: "Перевозка авто в Прага-Пулноц",
-      transport: "Нужна помощь в Праге-Пулноц? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Праге-Пулноц? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Прага-Пулноц",
       helpIntro: "В Прага-Пулноц делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Праге-Пулноц — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Wileńska и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Прага-Пулноц. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -593,14 +593,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Прага-Північ часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Stara Praga та Most Świętokrzyski." }
       ],
       h2transport: "Перевезення авто в Прага-Північ",
-      transport: "Потрібна допомога в Праці-Північ? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Праці-Північ? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Прага-Північ",
       helpIntro: "У Прага-Північ надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Праці-Північ — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Wileńska та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Прага-Північ. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -615,14 +615,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Śródmieściu często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Dworzec Centralny i Pałac Kultury." }
       ],
       h2transport: "Laweta Śródmieście — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Śródmieściu? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Śródmieściu? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Śródmieściu",
       helpIntro: "W Śródmieściu oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Śródmieściu — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Złote Tarasy i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Śródmieściu. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -635,14 +635,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Śródmieście we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Dworzec Centralny and Pałac Kultury." }
       ],
       h2transport: "Tow truck Śródmieście — vehicle transport 24/7",
-      transport: "Need a tow truck in Śródmieście? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Śródmieście? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Śródmieście",
       helpIntro: "In Śródmieście we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Śródmieście — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Złote Tarasy underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Śródmieście, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -655,14 +655,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Срудместье часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Dworzec Centralny и Pałac Kultury." }
       ],
       h2transport: "Перевозка авто в Срудместье",
-      transport: "Нужна помощь в Срудместье? INNSER — эвакуатор в центре Варшавы, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Срудместье? INNSER — эвакуатор в центре Варшавы, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Срудместье",
       helpIntro: "В Срудместье делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Срудместье — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Złote Tarasy и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Срудместье. Честная цена, сотни выездов и обслуживание на четырёх языках.",
       extraSections: [
@@ -681,14 +681,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Середмістя часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Dworzec Centralny та Pałac Kultury." }
       ],
       h2transport: "Перевезення авто в Середмістя",
-      transport: "Потрібна допомога в Середмісті? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Середмісті? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Середмістя",
       helpIntro: "У Середмістя надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Середмісті — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Złote Tarasy та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Середмістя. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -703,14 +703,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Ursynowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Kabaty i Natolin." }
       ],
       h2transport: "Laweta Ursynów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Ursynowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Ursynowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Ursynowie",
       helpIntro: "W Ursynowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Ursynowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Atrium Reduta i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Ursynowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -723,14 +723,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Ursynów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Kabaty and Natolin." }
       ],
       h2transport: "Tow truck Ursynów — vehicle transport 24/7",
-      transport: "Need a tow truck in Ursynów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Ursynów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Ursynów",
       helpIntro: "In Ursynów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Ursynów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Atrium Reduta underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Ursynów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -743,14 +743,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Урсынув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Kabaty и Natolin." }
       ],
       h2transport: "Перевозка авто в Урсынув",
-      transport: "Нужна помощь в Урсынуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Урсынуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Урсынув",
       helpIntro: "В Урсынув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Урсынуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Atrium Reduta и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Урсынув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -763,14 +763,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Урсинув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Kabaty та Natolin." }
       ],
       h2transport: "Перевезення авто в Урсинув",
-      transport: "Потрібна допомога в Урсинуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Урсинуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Урсинув",
       helpIntro: "У Урсинув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Урсинуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Atrium Reduta та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Урсинув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -785,14 +785,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Bielanach często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Młociny i Słodowiec." }
       ],
       h2transport: "Laweta Bielany — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Bielanach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Bielanach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Bielanach",
       helpIntro: "W Bielanach oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Bielanach — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Lider i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Bielanach. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -805,14 +805,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Bielany we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Młociny and Słodowiec." }
       ],
       h2transport: "Tow truck Bielany — vehicle transport 24/7",
-      transport: "Need a tow truck in Bielany? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Bielany? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Bielany",
       helpIntro: "In Bielany we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Bielany — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Lider underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Bielany, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -825,14 +825,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Беляны часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Młociny и Słodowiec." }
       ],
       h2transport: "Перевозка авто в Беляны",
-      transport: "Нужна помощь в Белянах? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Белянах? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Беляны",
       helpIntro: "В Беляны делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Белянах — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Lider и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Беляны. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -845,14 +845,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Біляни часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Młociny та Słodowiec." }
       ],
       h2transport: "Перевезення авто в Біляни",
-      transport: "Потрібна допомога в Білянах? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Білянах? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Біляни",
       helpIntro: "У Біляни надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Білянах — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Lider та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Біляни. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -867,14 +867,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Bemowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Lotnisko Chopina i Górce." }
       ],
       h2transport: "Laweta Bemowo — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Bemowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Bemowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Bemowie",
       helpIntro: "W Bemowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Bemowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Bemowo i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Bemowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -887,14 +887,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Bemowo we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Lotnisko Chopina and Górce." }
       ],
       h2transport: "Tow truck Bemowo — vehicle transport 24/7",
-      transport: "Need a tow truck in Bemowo? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Bemowo? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Bemowo",
       helpIntro: "In Bemowo we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Bemowo — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Bemowo underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Bemowo, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -907,14 +907,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Бемово часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Lotnisko Chopina и Górce." }
       ],
       h2transport: "Перевозка авто в Бемово",
-      transport: "Нужна помощь в Бемово? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Бемово? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Бемово",
       helpIntro: "В Бемово делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Бемово — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Bemowo и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Бемово. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -927,14 +927,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Бемово часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Lotnisko Chopina та Górce." }
       ],
       h2transport: "Перевезення авто в Бемово",
-      transport: "Потрібна допомога в Бемово? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Бемово? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Бемово",
       helpIntro: "У Бемово надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Бемово — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Bemowo та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Бемово. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -949,14 +949,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Targówku często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Bródno i Zacisze." }
       ],
       h2transport: "Laweta Targówek — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Targówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Targówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Targówku",
       helpIntro: "W Targówku oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Targówku — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Targówek i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Targówku. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -969,14 +969,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Targówek we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Bródno and Zacisze." }
       ],
       h2transport: "Tow truck Targówek — vehicle transport 24/7",
-      transport: "Need a tow truck in Targówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Targówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Targówek",
       helpIntro: "In Targówek we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Targówek — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Targówek underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Targówek, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -989,14 +989,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Таргувек часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Bródno и Zacisze." }
       ],
       h2transport: "Перевозка авто в Таргувек",
-      transport: "Нужна помощь в Таргувеке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Таргувеке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Таргувек",
       helpIntro: "В Таргувек делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Таргувеке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Targówek и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Таргувек. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1009,14 +1009,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Таргувек часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Bródno та Zacisze." }
       ],
       h2transport: "Перевезення авто в Таргувек",
-      transport: "Потрібна допомога в Таргувеку? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Таргувеку? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Таргувек",
       helpIntro: "У Таргувек надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Таргувеку — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Targówek та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Таргувек. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1031,14 +1031,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Ochocie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Dworzec Zachodni i Rakowiec." }
       ],
       h2transport: "Laweta Ochota — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Ochocie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Ochocie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Ochocie",
       helpIntro: "W Ochocie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Ochocie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Blue City i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Ochocie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1051,14 +1051,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Ochota we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Dworzec Zachodni and Rakowiec." }
       ],
       h2transport: "Tow truck Ochota — vehicle transport 24/7",
-      transport: "Need a tow truck in Ochota? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Ochota? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Ochota",
       helpIntro: "In Ochota we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Ochota — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Blue City underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Ochota, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1071,14 +1071,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Охота часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Dworzec Zachodni и Rakowiec." }
       ],
       h2transport: "Перевозка авто в Охота",
-      transport: "Нужна помощь в Охоте? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Охоте? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Охота",
       helpIntro: "В Охота делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Охоте — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Blue City и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Охота. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1091,14 +1091,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Охота часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Dworzec Zachodni та Rakowiec." }
       ],
       h2transport: "Перевезення авто в Охота",
-      transport: "Потрібна допомога в Охоті? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Охоті? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Охота",
       helpIntro: "У Охота надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Охоті — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Blue City та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Охота. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1113,14 +1113,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Wawrze często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Falenica i Anin." }
       ],
       h2transport: "Laweta Wawer — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Wawrze? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Wawrze? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Wawrze",
       helpIntro: "W Wawrze oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Wawrze — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Auchan King Cross i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Wawrze. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1133,14 +1133,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Wawer we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Falenica and Anin." }
       ],
       h2transport: "Tow truck Wawer — vehicle transport 24/7",
-      transport: "Need a tow truck in Wawer? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Wawer? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Wawer",
       helpIntro: "In Wawer we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Wawer — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Auchan King Cross underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Wawer, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1153,14 +1153,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Вавер часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Falenica и Anin." }
       ],
       h2transport: "Перевозка авто в Вавер",
-      transport: "Нужна помощь в Вавере? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Вавере? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Вавер",
       helpIntro: "В Вавер делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Вавере — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Auchan King Cross и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Вавер. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1173,14 +1173,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Вавер часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Falenica та Anin." }
       ],
       h2transport: "Перевезення авто в Вавер",
-      transport: "Потрібна допомога в Вавері? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Вавері? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Вавер",
       helpIntro: "У Вавер надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Вавері — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Auchan King Cross та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Вавер. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1195,14 +1195,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Białołęce często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Tarchomin i Nowodwory." }
       ],
       h2transport: "Laweta Białołęka — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Białołęce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Białołęce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Białołęce",
       helpIntro: "W Białołęce oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Białołęce — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Galeria Północna i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Białołęce. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1215,14 +1215,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Białołęka we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Tarchomin and Nowodwory." }
       ],
       h2transport: "Tow truck Białołęka — vehicle transport 24/7",
-      transport: "Need a tow truck in Białołęka? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Białołęka? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Białołęka",
       helpIntro: "In Białołęka we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Białołęka — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Galeria Północna underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Białołęka, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1235,14 +1235,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Бялоленка часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Tarchomin и Nowodwory." }
       ],
       h2transport: "Перевозка авто в Бялоленка",
-      transport: "Нужна помощь в Бялоленке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Бялоленке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Бялоленка",
       helpIntro: "В Бялоленка делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Бялоленке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Galeria Północna и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Бялоленка. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1255,14 +1255,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Бялоленка часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Tarchomin та Nowodwory." }
       ],
       h2transport: "Перевезення авто в Бялоленка",
-      transport: "Потрібна допомога в Бялоленці? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Бялоленці? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Бялоленка",
       helpIntro: "У Бялоленка надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Бялоленці — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Galeria Północna та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Бялоленка. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1277,14 +1277,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Wilanowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Miasteczko Wilanów i Pałac w Wilanowie." }
       ],
       h2transport: "Laweta Wilanów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Wilanowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Wilanowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Wilanowie",
       helpIntro: "W Wilanowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Wilanowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Wilanów Park i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Wilanowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1297,14 +1297,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Wilanów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Miasteczko Wilanów and Pałac w Wilanowie." }
       ],
       h2transport: "Tow truck Wilanów — vehicle transport 24/7",
-      transport: "Need a tow truck in Wilanów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Wilanów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Wilanów",
       helpIntro: "In Wilanów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Wilanów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Wilanów Park underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Wilanów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1317,14 +1317,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Виланув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Miasteczko Wilanów и Pałac w Wilanowie." }
       ],
       h2transport: "Перевозка авто в Виланув",
-      transport: "Нужна помощь в Вилануве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Вилануве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Виланув",
       helpIntro: "В Виланув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Вилануве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Wilanów Park и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Виланув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1337,14 +1337,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Вілянув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Miasteczko Wilanów та Pałac w Wilanowie." }
       ],
       h2transport: "Перевезення авто в Вілянув",
-      transport: "Потрібна допомога в Вілянуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Вілянуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Вілянув",
       helpIntro: "У Вілянув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Вілянуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Wilanów Park та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Вілянув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1359,14 +1359,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Ursusie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Czechowice i Skorosze." }
       ],
       h2transport: "Laweta Ursus — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Ursusie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Ursusie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Ursusie",
       helpIntro: "W Ursusie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Ursusie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Factory Ursus i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Ursusie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1379,14 +1379,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Ursus we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Czechowice and Skorosze." }
       ],
       h2transport: "Tow truck Ursus — vehicle transport 24/7",
-      transport: "Need a tow truck in Ursus? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Ursus? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Ursus",
       helpIntro: "In Ursus we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Ursus — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Factory Ursus underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Ursus, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1399,14 +1399,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Урсус часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Czechowice и Skorosze." }
       ],
       h2transport: "Перевозка авто в Урсус",
-      transport: "Нужна помощь в Урсусе? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Урсусе? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Урсус",
       helpIntro: "В Урсус делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Урсусе — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Factory Ursus и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Урсус. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1419,14 +1419,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Урсус часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Czechowice та Skorosze." }
       ],
       h2transport: "Перевезення авто в Урсус",
-      transport: "Потрібна допомога в Урсусі? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Урсусі? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Урсус",
       helpIntro: "У Урсус надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Урсусі — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Factory Ursus та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Урсус. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1441,14 +1441,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Włochach często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Lotnisko Chopina i Okęcie." }
       ],
       h2transport: "Laweta Włochy — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Włochach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Włochach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Włochach",
       helpIntro: "W Włochach oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Włochach — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Blue City i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Włochach. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1461,14 +1461,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Włochy we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Lotnisko Chopina and Okęcie." }
       ],
       h2transport: "Tow truck Włochy — vehicle transport 24/7",
-      transport: "Need a tow truck in Włochy? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Włochy? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Włochy",
       helpIntro: "In Włochy we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Włochy — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Blue City underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Włochy, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1481,14 +1481,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Влохи часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Lotnisko Chopina и Okęcie." }
       ],
       h2transport: "Перевозка авто в Влохи",
-      transport: "Нужна помощь в Влохах? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Влохах? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Влохи",
       helpIntro: "В Влохи делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Влохах — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Blue City и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Влохи. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1501,14 +1501,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Влохи часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Lotnisko Chopina та Okęcie." }
       ],
       h2transport: "Перевезення авто в Влохи",
-      transport: "Потрібна допомога в Влохах? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Влохах? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Влохи",
       helpIntro: "У Влохи надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Влохах — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Blue City та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Влохи. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1523,14 +1523,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Rembertowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Kawęczyn i Nowy Rembertów." }
       ],
       h2transport: "Laweta Rembertów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Rembertowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Rembertowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Rembertowie",
       helpIntro: "W Rembertowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Rembertowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH King Cross i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Rembertowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1543,14 +1543,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Rembertów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Kawęczyn and Nowy Rembertów." }
       ],
       h2transport: "Tow truck Rembertów — vehicle transport 24/7",
-      transport: "Need a tow truck in Rembertów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Rembertów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Rembertów",
       helpIntro: "In Rembertów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Rembertów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH King Cross underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Rembertów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1563,14 +1563,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Рембертув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Kawęczyn и Nowy Rembertów." }
       ],
       h2transport: "Перевозка авто в Рембертув",
-      transport: "Нужна помощь в Рембертуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Рембертуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Рембертув",
       helpIntro: "В Рембертув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Рембертуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH King Cross и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Рембертув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1583,14 +1583,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Рембертув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Kawęczyn та Nowy Rembertów." }
       ],
       h2transport: "Перевезення авто в Рембертув",
-      transport: "Потрібна допомога в Рембертуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Рембертуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Рембертув",
       helpIntro: "У Рембертув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Рембертуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH King Cross та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Рембертув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1605,14 +1605,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Wesołej często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Stara Miłosna i Wola Grzybowska." }
       ],
       h2transport: "Laweta Wesoła — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Wesołej? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Wesołej? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Wesołej",
       helpIntro: "W Wesołej oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Wesołej — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Wileńska i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Wesołej. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1625,14 +1625,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Wesoła we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Stara Miłosna and Wola Grzybowska." }
       ],
       h2transport: "Tow truck Wesoła — vehicle transport 24/7",
-      transport: "Need a tow truck in Wesoła? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Wesoła? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Wesoła",
       helpIntro: "In Wesoła we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Wesoła — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Wileńska underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Wesoła, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1645,14 +1645,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Весола часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Stara Miłosna и Wola Grzybowska." }
       ],
       h2transport: "Перевозка авто в Весола",
-      transport: "Нужна помощь в Весолой? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Весолой? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Весола",
       helpIntro: "В Весола делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Весолой — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Wileńska и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Весола. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1665,14 +1665,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Весола часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Stara Miłosna та Wola Grzybowska." }
       ],
       h2transport: "Перевезення авто в Весола",
-      transport: "Потрібна допомога в Весолій? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Весолій? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Весола",
       helpIntro: "У Весола надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Весолій — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Wileńska та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Весола. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1687,14 +1687,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Żoliborzu często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Plac Wilsona i Stary Żoliborz." }
       ],
       h2transport: "Laweta Żoliborz — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Żoliborzu? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Żoliborzu? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Żoliborzu",
       helpIntro: "W Żoliborzu oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Żoliborzu — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Arkadia i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Żoliborzu. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1707,14 +1707,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Żoliborz we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Plac Wilsona and Stary Żoliborz." }
       ],
       h2transport: "Tow truck Żoliborz — vehicle transport 24/7",
-      transport: "Need a tow truck in Żoliborz? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Żoliborz? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Żoliborz",
       helpIntro: "In Żoliborz we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Żoliborz — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Arkadia underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Żoliborz, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1727,14 +1727,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Жолибож часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Plac Wilsona и Stary Żoliborz." }
       ],
       h2transport: "Перевозка авто в Жолибож",
-      transport: "Нужна помощь в Жолибоже? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Жолибоже? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Жолибож",
       helpIntro: "В Жолибож делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Жолибоже — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Arkadia и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Жолибож. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1747,14 +1747,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Жолібож часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Plac Wilsona та Stary Żoliborz." }
       ],
       h2transport: "Перевезення авто в Жолібож",
-      transport: "Потрібна допомога в Жолібожі? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Жолібожі? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Жолібож",
       helpIntro: "У Жолібож надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Жолібожі — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Arkadia та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Жолібож. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1769,14 +1769,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Ząbkach często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Ząbki Centrum i DK8 / Radzymińska." }
       ],
       h2transport: "Laweta Ząbki — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Ząbkach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Ząbkach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Ząbkach",
       helpIntro: "W Ząbkach oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Ząbkach — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Ząbki i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Ząbkach. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1789,14 +1789,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Ząbki we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Ząbki Centrum and DK8 / Radzymińska." }
       ],
       h2transport: "Tow truck Ząbki — vehicle transport 24/7",
-      transport: "Need a tow truck in Ząbki? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Ząbki? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Ząbki",
       helpIntro: "In Ząbki we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Ząbki — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Ząbki underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Ząbki, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1809,14 +1809,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Зомбки часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Ząbki Centrum и DK8 / Radzymińska." }
       ],
       h2transport: "Перевозка авто в Зомбки",
-      transport: "Нужна помощь в Зомбках? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Зомбках? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Зомбки",
       helpIntro: "В Зомбки делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Зомбках — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Ząbki и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Зомбки. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1829,14 +1829,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Зомбки часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Ząbki Centrum та DK8 / Radzymińska." }
       ],
       h2transport: "Перевезення авто в Зомбки",
-      transport: "Потрібна допомога в Зомбках? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Зомбках? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Зомбки",
       helpIntro: "У Зомбки надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Зомбках — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Ząbki та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Зомбки. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1851,14 +1851,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Markach często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie M1 Marki i Pustelnik." }
       ],
       h2transport: "Laweta Marki — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Markach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Markach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Markach",
       helpIntro: "W Markach oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Markach — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego M1 Marki i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Markach. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1871,14 +1871,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Marki we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near M1 Marki and Pustelnik." }
       ],
       h2transport: "Tow truck Marki — vehicle transport 24/7",
-      transport: "Need a tow truck in Marki? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Marki? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Marki",
       helpIntro: "In Marki we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Marki — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from M1 Marki underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Marki, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1891,14 +1891,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Марки часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у M1 Marki и Pustelnik." }
       ],
       h2transport: "Перевозка авто в Марки",
-      transport: "Нужна помощь в Марках? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Марках? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Марки",
       helpIntro: "В Марки делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Марках — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга M1 Marki и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Марки. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1911,14 +1911,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Маркі часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля M1 Marki та Pustelnik." }
       ],
       h2transport: "Перевезення авто в Маркі",
-      transport: "Потрібна допомога в Марках? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Марках? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Маркі",
       helpIntro: "У Маркі надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Марках — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу M1 Marki та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Маркі. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -1933,14 +1933,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Otwocku często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Świder i Otwock Centrum." }
       ],
       h2transport: "Laweta Otwock — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Otwocku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Otwocku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Otwocku",
       helpIntro: "W Otwocku oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Otwocku — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Otwock i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Otwocku. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -1953,14 +1953,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Otwock we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Świder and Otwock Centrum." }
       ],
       h2transport: "Tow truck Otwock — vehicle transport 24/7",
-      transport: "Need a tow truck in Otwock? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Otwock? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Otwock",
       helpIntro: "In Otwock we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Otwock — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Otwock underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Otwock, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -1973,14 +1973,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Отвоцк часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Świder и Otwock Centrum." }
       ],
       h2transport: "Перевозка авто в Отвоцк",
-      transport: "Нужна помощь в Отвоцке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Отвоцке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Отвоцк",
       helpIntro: "В Отвоцк делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Отвоцке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Otwock и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Отвоцк. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -1993,14 +1993,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Отвоцьк часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Świder та Otwock Centrum." }
       ],
       h2transport: "Перевезення авто в Отвоцьк",
-      transport: "Потрібна допомога в Отвоцьку? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Отвоцьку? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Отвоцьк",
       helpIntro: "У Отвоцьк надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Отвоцьку — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Otwock та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Отвоцьк. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2015,14 +2015,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Pruszkowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Pruszków Centrum i Żbików." }
       ],
       h2transport: "Laweta Pruszków — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Pruszkowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Pruszkowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Pruszkowie",
       helpIntro: "W Pruszkowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Pruszkowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Pruszków i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Pruszkowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2035,14 +2035,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Pruszków we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Pruszków Centrum and Żbików." }
       ],
       h2transport: "Tow truck Pruszków — vehicle transport 24/7",
-      transport: "Need a tow truck in Pruszków? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Pruszków? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Pruszków",
       helpIntro: "In Pruszków we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Pruszków — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Pruszków underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Pruszków, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2055,14 +2055,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Прушкув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Pruszków Centrum и Żbików." }
       ],
       h2transport: "Перевозка авто в Прушкув",
-      transport: "Нужна помощь в Прушкуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Прушкуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Прушкув",
       helpIntro: "В Прушкув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Прушкуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Pruszków и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Прушкув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2075,14 +2075,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Прушкув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Pruszków Centrum та Żbików." }
       ],
       h2transport: "Перевезення авто в Прушкув",
-      transport: "Потрібна допомога в Прушкуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Прушкуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Прушкув",
       helpIntro: "У Прушкув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Прушкуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Pruszków та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Прушкув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2097,14 +2097,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Piasecznie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Piaseczno Centrum i Zalesie Górne." }
       ],
       h2transport: "Laweta Piaseczno — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Piasecznie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Piasecznie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Piasecznie",
       helpIntro: "W Piasecznie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Piasecznie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Auchan Piaseczno i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Piasecznie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2117,14 +2117,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Piaseczno we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Piaseczno Centrum and Zalesie Górne." }
       ],
       h2transport: "Tow truck Piaseczno — vehicle transport 24/7",
-      transport: "Need a tow truck in Piaseczno? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Piaseczno? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Piaseczno",
       helpIntro: "In Piaseczno we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Piaseczno — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Auchan Piaseczno underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Piaseczno, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2137,14 +2137,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Пясечно часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Piaseczno Centrum и Zalesie Górne." }
       ],
       h2transport: "Перевозка авто в Пясечно",
-      transport: "Нужна помощь в Пясечно? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Пясечно? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Пясечно",
       helpIntro: "В Пясечно делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Пясечно — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Auchan Piaseczno и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Пясечно. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2157,14 +2157,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Пясечно часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Piaseczno Centrum та Zalesie Górne." }
       ],
       h2transport: "Перевезення авто в Пясечно",
-      transport: "Потрібна допомога в Пясечно? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Пясечно? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Пясечно",
       helpIntro: "У Пясечно надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Пясечно — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Auchan Piaseczno та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Пясечно. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2179,14 +2179,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Legionowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Legionowo Centrum i DK61." }
       ],
       h2transport: "Laweta Legionowo — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Legionowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Legionowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Legionowie",
       helpIntro: "W Legionowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Legionowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Legionowo i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Legionowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2199,14 +2199,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Legionowo we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Legionowo Centrum and DK61." }
       ],
       h2transport: "Tow truck Legionowo — vehicle transport 24/7",
-      transport: "Need a tow truck in Legionowo? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Legionowo? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Legionowo",
       helpIntro: "In Legionowo we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Legionowo — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Legionowo underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Legionowo, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2219,14 +2219,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Легионово часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Legionowo Centrum и DK61." }
       ],
       h2transport: "Перевозка авто в Легионово",
-      transport: "Нужна помощь в Легионово? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Легионово? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Легионово",
       helpIntro: "В Легионово делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Легионово — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Legionowo и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Легионово. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2239,14 +2239,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Легіоново часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Legionowo Centrum та DK61." }
       ],
       h2transport: "Перевезення авто в Легіоново",
-      transport: "Потрібна допомога в Легіоново? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Легіоново? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Легіоново",
       helpIntro: "У Легіоново надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Легіоново — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Legionowo та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Легіоново. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2261,14 +2261,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Wołominie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Wołomin Centrum i DK8." }
       ],
       h2transport: "Laweta Wołomin — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Wołominie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Wołominie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Wołominie",
       helpIntro: "W Wołominie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Wołominie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Wołomin i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Wołominie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2281,14 +2281,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Wołomin we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Wołomin Centrum and DK8." }
       ],
       h2transport: "Tow truck Wołomin — vehicle transport 24/7",
-      transport: "Need a tow truck in Wołomin? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Wołomin? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Wołomin",
       helpIntro: "In Wołomin we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Wołomin — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Wołomin underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Wołomin, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2301,14 +2301,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Воломин часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Wołomin Centrum и DK8." }
       ],
       h2transport: "Перевозка авто в Воломин",
-      transport: "Нужна помощь в Воломине? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Воломине? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Воломин",
       helpIntro: "В Воломин делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Воломине — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Wołomin и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Воломин. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2321,14 +2321,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Воломін часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Wołomin Centrum та DK8." }
       ],
       h2transport: "Перевезення авто в Воломін",
-      transport: "Потрібна допомога в Воломіні? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Воломіні? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Воломін",
       helpIntro: "У Воломін надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Воломіні — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Wołomin та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Воломін. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2343,14 +2343,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Zielonce często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Zielonka Centrum i granica z Markami." }
       ],
       h2transport: "Laweta Zielonka — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Zielonce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Zielonce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Zielonce",
       helpIntro: "W Zielonce oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Zielonce — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Zielonka i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Zielonce. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2363,14 +2363,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Zielonka we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Zielonka Centrum and granica z Markami." }
       ],
       h2transport: "Tow truck Zielonka — vehicle transport 24/7",
-      transport: "Need a tow truck in Zielonka? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Zielonka? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Zielonka",
       helpIntro: "In Zielonka we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Zielonka — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Zielonka underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Zielonka, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2383,14 +2383,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Зеленка часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Zielonka Centrum и granica z Markami." }
       ],
       h2transport: "Перевозка авто в Зеленка",
-      transport: "Нужна помощь в Зеленке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Зеленке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Зеленка",
       helpIntro: "В Зеленка делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Зеленке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Zielonka и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Зеленка. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2403,14 +2403,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Зеленка часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Zielonka Centrum та granica z Markami." }
       ],
       h2transport: "Перевезення авто в Зеленка",
-      transport: "Потрібна допомога в Зеленці? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Зеленці? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Зеленка",
       helpIntro: "У Зеленка надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Зеленці — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Zielonka та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Зеленка. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2425,14 +2425,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Kobyłce często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Kobyłka Centrum i DK8." }
       ],
       h2transport: "Laweta Kobyłka — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Kobyłce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Kobyłce? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Kobyłce",
       helpIntro: "W Kobyłce oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Kobyłce — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Kobyłka i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Kobyłce. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2445,14 +2445,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Kobyłka we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Kobyłka Centrum and DK8." }
       ],
       h2transport: "Tow truck Kobyłka — vehicle transport 24/7",
-      transport: "Need a tow truck in Kobyłka? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Kobyłka? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Kobyłka",
       helpIntro: "In Kobyłka we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Kobyłka — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Kobyłka underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Kobyłka, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2465,14 +2465,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Кобылка часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Kobyłka Centrum и DK8." }
       ],
       h2transport: "Перевозка авто в Кобылка",
-      transport: "Нужна помощь в Кобылке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Кобылке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Кобылка",
       helpIntro: "В Кобылка делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Кобылке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Kobyłka и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Кобылка. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2485,14 +2485,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Кобилка часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Kobyłka Centrum та DK8." }
       ],
       h2transport: "Перевезення авто в Кобилка",
-      transport: "Потрібна допомога в Кобилці? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Кобилці? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Кобилка",
       helpIntro: "У Кобилка надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Кобилці — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Kobyłka та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Кобилка. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2507,14 +2507,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Józefowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Józefów Centrum i Świder." }
       ],
       h2transport: "Laweta Józefów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Józefowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Józefowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Józefowie",
       helpIntro: "W Józefowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Józefowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Otwock (blisko) i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Józefowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2527,14 +2527,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Józefów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Józefów Centrum and Świder." }
       ],
       h2transport: "Tow truck Józefów — vehicle transport 24/7",
-      transport: "Need a tow truck in Józefów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Józefów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Józefów",
       helpIntro: "In Józefów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Józefów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Otwock (blisko) underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Józefów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2547,14 +2547,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Юзефув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Józefów Centrum и Świder." }
       ],
       h2transport: "Перевозка авто в Юзефув",
-      transport: "Нужна помощь в Юзефуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Юзефуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Юзефув",
       helpIntro: "В Юзефув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Юзефуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Otwock (blisko) и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Юзефув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2567,14 +2567,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Юзефув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Józefów Centrum та Świder." }
       ],
       h2transport: "Перевезення авто в Юзефув",
-      transport: "Потрібна допомога в Юзефуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Юзефуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Юзефув",
       helpIntro: "У Юзефув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Юзефуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Otwock (blisko) та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Юзефув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2589,14 +2589,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Łomiankach często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Łomianki Centrum i DK7." }
       ],
       h2transport: "Laweta Łomianki — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Łomiankach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Łomiankach? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Łomiankach",
       helpIntro: "W Łomiankach oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Łomiankach — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Łomianki i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Łomiankach. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2609,14 +2609,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Łomianki we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Łomianki Centrum and DK7." }
       ],
       h2transport: "Tow truck Łomianki — vehicle transport 24/7",
-      transport: "Need a tow truck in Łomianki? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Łomianki? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Łomianki",
       helpIntro: "In Łomianki we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Łomianki — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Łomianki underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Łomianki, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2629,14 +2629,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Ломянки часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Łomianki Centrum и DK7." }
       ],
       h2transport: "Перевозка авто в Ломянки",
-      transport: "Нужна помощь в Ломянках? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Ломянках? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Ломянки",
       helpIntro: "В Ломянки делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Ломянках — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Łomianki и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Ломянки. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2649,14 +2649,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Ломянки часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Łomianki Centrum та DK7." }
       ],
       h2transport: "Перевезення авто в Ломянки",
-      transport: "Потрібна допомога в Ломянках? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Ломянках? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Ломянки",
       helpIntro: "У Ломянки надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Ломянках — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Łomianki та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Ломянки. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2671,14 +2671,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Konstancinie-Jeziornie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Konstancin Centrum i Jeziorna." }
       ],
       h2transport: "Laweta Konstancin-Jeziorna — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Konstancinie-Jeziornie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Konstancinie-Jeziornie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Konstancinie-Jeziornie",
       helpIntro: "W Konstancinie-Jeziornie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Konstancinie-Jeziornie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Galeria Konstancin i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Konstancinie-Jeziornie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2691,14 +2691,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Konstancin-Jeziorna we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Konstancin Centrum and Jeziorna." }
       ],
       h2transport: "Tow truck Konstancin-Jeziorna — vehicle transport 24/7",
-      transport: "Need a tow truck in Konstancin-Jeziorna? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Konstancin-Jeziorna? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Konstancin-Jeziorna",
       helpIntro: "In Konstancin-Jeziorna we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Konstancin-Jeziorna — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Galeria Konstancin underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Konstancin-Jeziorna, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2711,14 +2711,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Констанцин-Езёрна часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Konstancin Centrum и Jeziorna." }
       ],
       h2transport: "Перевозка авто в Констанцин-Езёрна",
-      transport: "Нужна помощь в Констанцине-Езёрне? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Констанцине-Езёрне? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Констанцин-Езёрна",
       helpIntro: "В Констанцин-Езёрна делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Констанцине-Езёрне — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Galeria Konstancin и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Констанцин-Езёрна. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2731,14 +2731,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Констанцін-Єзьорна часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Konstancin Centrum та Jeziorna." }
       ],
       h2transport: "Перевезення авто в Констанцін-Єзьорна",
-      transport: "Потрібна допомога в Констанціні-Єзьорні? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Констанціні-Єзьорні? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Констанцін-Єзьорна",
       helpIntro: "У Констанцін-Єзьорна надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Констанціні-Єзьорні — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Galeria Konstancin та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Констанцін-Єзьорна. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2753,14 +2753,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Piastowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Piastów Centrum i DK720." }
       ],
       h2transport: "Laweta Piastów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Piastowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Piastowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Piastowie",
       helpIntro: "W Piastowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Piastowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Pruszków (blisko) i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Piastowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2773,14 +2773,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Piastów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Piastów Centrum and DK720." }
       ],
       h2transport: "Tow truck Piastów — vehicle transport 24/7",
-      transport: "Need a tow truck in Piastów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Piastów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Piastów",
       helpIntro: "In Piastów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Piastów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Pruszków (blisko) underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Piastów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2793,14 +2793,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Пястув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Piastów Centrum и DK720." }
       ],
       h2transport: "Перевозка авто в Пястув",
-      transport: "Нужна помощь в Пястуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Пястуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Пястув",
       helpIntro: "В Пястув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Пястуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Pruszków (blisko) и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Пястув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2813,14 +2813,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Пястув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Piastów Centrum та DK720." }
       ],
       h2transport: "Перевезення авто в Пястув",
-      transport: "Потрібна допомога в Пястуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Пястуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Пястув",
       helpIntro: "У Пястув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Пястуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Pruszków (blisko) та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Пястув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2835,14 +2835,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Sulejówku często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Sulejówek Centrum i Miłosna." }
       ],
       h2transport: "Laweta Sulejówek — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Sulejówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Sulejówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Sulejówku",
       helpIntro: "W Sulejówku oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Sulejówku — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Promenada (blisko) i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Sulejówku. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2855,14 +2855,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Sulejówek we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Sulejówek Centrum and Miłosna." }
       ],
       h2transport: "Tow truck Sulejówek — vehicle transport 24/7",
-      transport: "Need a tow truck in Sulejówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Sulejówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Sulejówek",
       helpIntro: "In Sulejówek we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Sulejówek — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Promenada (blisko) underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Sulejówek, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2875,14 +2875,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Сулеювек часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Sulejówek Centrum и Miłosna." }
       ],
       h2transport: "Перевозка авто в Сулеювек",
-      transport: "Нужна помощь в Сулеювеке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Сулеювеке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Сулеювек",
       helpIntro: "В Сулеювек делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Сулеювеке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Promenada (blisko) и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Сулеювек. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2895,14 +2895,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Сулєювек часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Sulejówek Centrum та Miłosna." }
       ],
       h2transport: "Перевезення авто в Сулєювек",
-      transport: "Потрібна допомога в Сулєювеку? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Сулєювеку? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Сулєювек",
       helpIntro: "У Сулєювек надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Сулєювеку — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Promenada (blisko) та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Сулєювек. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2917,14 +2917,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Milanówku często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Milanówek Centrum i linia WKD." }
       ],
       h2transport: "Laweta Milanówek — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Milanówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Milanówku? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Milanówku",
       helpIntro: "W Milanówku oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Milanówku — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Grodzisk (blisko) i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Milanówku. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -2937,14 +2937,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Milanówek we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Milanówek Centrum and linia WKD." }
       ],
       h2transport: "Tow truck Milanówek — vehicle transport 24/7",
-      transport: "Need a tow truck in Milanówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Milanówek? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Milanówek",
       helpIntro: "In Milanówek we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Milanówek — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Grodzisk (blisko) underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Milanówek, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -2957,14 +2957,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Миланувек часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Milanówek Centrum и linia WKD." }
       ],
       h2transport: "Перевозка авто в Миланувек",
-      transport: "Нужна помощь в Миланувеке? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Миланувеке? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Миланувек",
       helpIntro: "В Миланувек делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Миланувеке — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Grodzisk (blisko) и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Миланувек. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -2977,14 +2977,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Міланувек часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Milanówek Centrum та linia WKD." }
       ],
       h2transport: "Перевезення авто в Міланувек",
-      transport: "Потрібна допомога в Міланувеку? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Міланувеку? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Міланувек",
       helpIntro: "У Міланувек надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Міланувеку — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Grodzisk (blisko) та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Міланувек. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -2999,14 +2999,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Brwinowie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Brwinów Centrum i WKD." }
       ],
       h2transport: "Laweta Brwinów — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Brwinowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Brwinowie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Brwinowie",
       helpIntro: "W Brwinowie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Brwinowie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Pruszków (blisko) i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Brwinowie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -3019,14 +3019,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Brwinów we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Brwinów Centrum and WKD." }
       ],
       h2transport: "Tow truck Brwinów — vehicle transport 24/7",
-      transport: "Need a tow truck in Brwinów? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Brwinów? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Brwinów",
       helpIntro: "In Brwinów we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Brwinów — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Pruszków (blisko) underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Brwinów, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -3039,14 +3039,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Брвинув часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Brwinów Centrum и WKD." }
       ],
       h2transport: "Перевозка авто в Брвинув",
-      transport: "Нужна помощь в Брвинуве? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Брвинуве? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Брвинув",
       helpIntro: "В Брвинув делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Брвинуве — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Pruszków (blisko) и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Брвинув. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -3059,14 +3059,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Брвінув часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Brwinów Centrum та WKD." }
       ],
       h2transport: "Перевезення авто в Брвінув",
-      transport: "Потрібна допомога в Брвінуві? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Брвінуві? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Брвінув",
       helpIntro: "У Брвінув надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Брвінуві — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Pruszków (blisko) та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Брвінув. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -3081,14 +3081,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Nadarzynie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Ptak Warsaw Expo i Janki." }
       ],
       h2transport: "Laweta Nadarzyn — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Nadarzynie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Nadarzynie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Nadarzynie",
       helpIntro: "W Nadarzynie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Nadarzynie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego Ptak Warsaw Expo i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Nadarzynie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -3101,14 +3101,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Nadarzyn we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Ptak Warsaw Expo and Janki." }
       ],
       h2transport: "Tow truck Nadarzyn — vehicle transport 24/7",
-      transport: "Need a tow truck in Nadarzyn? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Nadarzyn? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Nadarzyn",
       helpIntro: "In Nadarzyn we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Nadarzyn — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from Ptak Warsaw Expo underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Nadarzyn, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -3121,14 +3121,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Надажин часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Ptak Warsaw Expo и Janki." }
       ],
       h2transport: "Перевозка авто в Надажин",
-      transport: "Нужна помощь в Надажине? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Надажине? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Надажин",
       helpIntro: "В Надажин делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Надажине — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга Ptak Warsaw Expo и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Надажин. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -3141,14 +3141,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Надажин часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Ptak Warsaw Expo та Janki." }
       ],
       h2transport: "Перевезення авто в Надажин",
-      transport: "Потрібна допомога в Надажині? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Надажині? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Надажин",
       helpIntro: "У Надажин надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Надажині — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу Ptak Warsaw Expo та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Надажин. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -3163,14 +3163,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Raszynie często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Janki i węzeł S2/S8." }
       ],
       h2transport: "Laweta Raszyn — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Raszynie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Raszynie? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Raszynie",
       helpIntro: "W Raszynie oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Raszynie — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Janki i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Raszynie. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -3183,14 +3183,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Raszyn we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Janki and węzeł S2/S8." }
       ],
       h2transport: "Tow truck Raszyn — vehicle transport 24/7",
-      transport: "Need a tow truck in Raszyn? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Raszyn? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Raszyn",
       helpIntro: "In Raszyn we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Raszyn — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Janki underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Raszyn, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -3203,14 +3203,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Рашин часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Janki и węzeł S2/S8." }
       ],
       h2transport: "Перевозка авто в Рашин",
-      transport: "Нужна помощь в Рашине? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Рашине? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Рашин",
       helpIntro: "В Рашин делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Рашине — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Janki и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Рашин. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -3223,14 +3223,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Рашин часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Janki та węzeł S2/S8." }
       ],
       h2transport: "Перевезення авто в Рашин",
-      transport: "Потрібна допомога в Рашині? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Рашині? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Рашин",
       helpIntro: "У Рашин надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Рашині — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Janki та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Рашин. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -3245,14 +3245,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Grodzisku Mazowieckim często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Grodzisk Centrum i WKD." }
       ],
       h2transport: "Laweta Grodzisk Mazowiecki — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Grodzisku Mazowieckim? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Grodzisku Mazowieckim? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Grodzisku Mazowieckim",
       helpIntro: "W Grodzisku Mazowieckim oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Grodzisku Mazowieckim — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Grodzisk i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Grodzisku Mazowieckim. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -3265,14 +3265,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Grodzisk Mazowiecki we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Grodzisk Centrum and WKD." }
       ],
       h2transport: "Tow truck Grodzisk Mazowiecki — vehicle transport 24/7",
-      transport: "Need a tow truck in Grodzisk Mazowiecki? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Grodzisk Mazowiecki? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Grodzisk Mazowiecki",
       helpIntro: "In Grodzisk Mazowiecki we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Grodzisk Mazowiecki — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Grodzisk underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Grodzisk Mazowiecki, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -3285,14 +3285,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Гродзиск-Мазовецки часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Grodzisk Centrum и WKD." }
       ],
       h2transport: "Перевозка авто в Гродзиск-Мазовецки",
-      transport: "Нужна помощь в Гродзиске-Мазовецком? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Гродзиске-Мазовецком? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Гродзиск-Мазовецки",
       helpIntro: "В Гродзиск-Мазовецки делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Гродзиске-Мазовецком — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Grodzisk и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Гродзиск-Мазовецки. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -3305,14 +3305,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Гродзиськ-Мазовецький часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Grodzisk Centrum та WKD." }
       ],
       h2transport: "Перевезення авто в Гродзиськ-Мазовецький",
-      transport: "Потрібна допомога в Гродзиську-Мазовецькому? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Гродзиську-Мазовецькому? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Гродзиськ-Мазовецький",
       helpIntro: "У Гродзиськ-Мазовецький надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Гродзиську-Мазовецькому — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Grodzisk та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Гродзиськ-Мазовецький. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },
@@ -3327,14 +3327,14 @@ const DISTRICT_RICH = {
         { title: "Samochody, motocykle, skutery i hulajnogi", text: "W Nowym Dworze Mazowieckim często transportujemy nie tylko auta osobowe, ale też motocykle, skutery i hulajnogi elektryczne — z ulic, osiedli i spod biurowców w rejonie Modlin Airport i centrum Nowego Dworu." }
       ],
       h2transport: "Laweta Nowy Dwór Mazowiecki — holowanie i transport pojazdów 24h",
-      transport: "Potrzebujesz lawety w Nowym Dworze Mazowieckim? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd zwykle w 20–40 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
+      transport: "Potrzebujesz lawety w Nowym Dworze Mazowieckim? INNSER — pomoc drogowa w Warszawie i okolicach, dojazd w 15–20 minut. Holowanie od 250 zł (do 15 km), wycena przez telefon. Transport aut, motocykli i skuterów do warsztatu lub w dowolne miejsce w promieniu 500 km.",
       h2help: "Całodobowa pomoc drogowa w Nowym Dworze Mazowieckim",
       helpIntro: "W Nowym Dworze Mazowieckim oferujemy pełen zakres usług pomocy drogowej — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       bullets: [
         "Holowanie i laweta w Nowym Dworze Mazowieckim — auta, motocykle, skutery, hulajnogi",
         "Awaryjne odpalanie — rozładowany akumulator (kable / booster), także w garażu",
         "Holowanie z parkingu podziemnego CH Nowy Dwór i innych CH",
-        "Dojazd ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Dojazd 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — lokalna pomoc drogowa i laweta w Nowym Dworze Mazowieckim. Setki interwencji w Warszawie i okolicach, uczciwa wycena i obsługa w czterech językach."
     },
@@ -3347,14 +3347,14 @@ const DISTRICT_RICH = {
         { title: "Cars, motorcycles, scooters and e-scooters", text: "In Nowy Dwór Mazowiecki we often transport not only cars but also motorcycles, scooters and electric scooters — from streets, estates and office areas near Modlin Airport and centrum Nowego Dworu." }
       ],
       h2transport: "Tow truck Nowy Dwór Mazowiecki — vehicle transport 24/7",
-      transport: "Need a tow truck in Nowy Dwór Mazowiecki? INNSER — towing and breakdown assistance in Warsaw and suburbs, usually on site in 20–40 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
+      transport: "Need a tow truck in Nowy Dwór Mazowiecki? INNSER — towing and breakdown assistance in Warsaw and suburbs, on site in 15–20 minutes. Towing from 250 PLN (up to 15 km), quote by phone. We transport cars, motorcycles and scooters to a workshop or anywhere within 500 km.",
       h2help: "24/7 roadside assistance in Nowy Dwór Mazowiecki",
       helpIntro: "In Nowy Dwór Mazowiecki we offer a full roadside package — we speak Polish, English, Russian and Ukrainian:",
       bullets: [
         "Towing and flatbed in Nowy Dwór Mazowiecki — cars, motorcycles, scooters, e-scooters",
         "Jump start for a flat / dead battery (cables or booster), including underground garages",
         "Recovery from CH Nowy Dwór underground parking and other malls",
-        "Arrival ~20–40 min, tel. 506-001-057 — PL / EN / RU / UA"
+        "Arrival 15–20 min, tel. 506-001-057 — PL / EN / RU / UA"
       ],
       closing: "INNSER — local towing and breakdown assistance in Nowy Dwór Mazowiecki, near Warsaw. Honest pricing, hundreds of local jobs and service in four languages."
     },
@@ -3367,14 +3367,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоциклы, скутеры и электросамокаты", text: "В Новы-Двур-Мазовецки часто перевозим не только легковые авто, но и мотоциклы, скутеры и электрические самокаты — с улиц, ЖК и от офисов у Modlin Airport и centrum Nowego Dworu." }
       ],
       h2transport: "Перевозка авто в Новы-Двур-Мазовецки",
-      transport: "Нужна помощь в Новом-Двуре-Мазовецком? INNSER — помощь на дороге в Варшаве и пригородах, обычно приезд за 20–40 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
+      transport: "Нужна помощь в Новом-Двуре-Мазовецком? INNSER — помощь на дороге в Варшаве и пригородах, приезд за 15–20 минут. Эвакуация от 250 zł (до 15 км), цена по телефону заранее. Перевозка авто, мотоциклов и скутеров в сервис или в любую точку в радиусе 500 км.",
       h2help: "Круглосуточная помощь на дороге — Новы-Двур-Мазовецки",
       helpIntro: "В Новы-Двур-Мазовецки делаем полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       bullets: [
         "Эвакуация и перевозка в Новом-Двуре-Мазовецком — авто, мотоциклы, скутеры, электросамокаты",
         "Прикурить машину — разряжен аккумулятор (кабели / бустер), в том числе в подземном гараже",
         "Эвакуация с подземного паркинга CH Nowy Dwór и других ТЦ",
-        "Приезд ~20–40 мин, тел. 506-001-057 — RU / PL / EN / UA"
+        "Приезд 15–20 мин, тел. 506-001-057 — RU / PL / EN / UA"
       ],
       closing: "INNSER — локальная помощь на дороге в районе Новы-Двур-Мазовецки. Честная цена, сотни выездов и обслуживание на четырёх языках."
     },
@@ -3387,14 +3387,14 @@ const DISTRICT_RICH = {
         { title: "Авто, мотоцикли, скутери та електросамокати", text: "У Новий-Двір-Мазовецький часто перевозимо не лише легкові авто, а й мотоцикли, скутери та електричні самокати — з вулиць, ЖК і від офісів біля Modlin Airport та centrum Nowego Dworu." }
       ],
       h2transport: "Перевезення авто в Новий-Двір-Мазовецький",
-      transport: "Потрібна допомога в Новому-Дворі-Мазовецькому? INNSER — допомога на дорозі у Варшаві та передмістях, зазвичай приїзд за 20–40 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
+      transport: "Потрібна допомога в Новому-Дворі-Мазовецькому? INNSER — допомога на дорозі у Варшаві та передмістях, приїзд за 15–20 хвилин. Евакуація від 250 zł (до 15 км), ціна телефоном наперед. Перевезення авто, мотоциклів і скутерів у сервіс або в будь-яку точку в радіусі 500 км.",
       h2help: "Цілодобова допомога на дорозі — Новий-Двір-Мазовецький",
       helpIntro: "У Новий-Двір-Мазовецький надаємо повний спектр послуг — Розмовляємо Українською, польською, російською та англійською:",
       bullets: [
         "Евакуація і перевезення в Новому-Дворі-Мазовецькому — авто, мотоцикли, скутери, електросамокати",
         "Прикурити авто — розряджений акумулятор (кабелі / бустер), зокрема в підземному гаражі",
         "Евакуація з підземного паркінгу CH Nowy Dwór та інших ТЦ",
-        "Приїзд ~20–40 хв, тел. 506-001-057 — UA / PL / RU / EN"
+        "Приїзд 15–20 хв, тел. 506-001-057 — UA / PL / RU / EN"
       ],
       closing: "INNSER — локальна допомога на дорозі в районі Новий-Двір-Мазовецький. Чесна ціна, сотні виїздів і обслуговування чотирма мовами."
     },

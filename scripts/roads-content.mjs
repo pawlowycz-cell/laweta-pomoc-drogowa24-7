@@ -137,7 +137,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta A2 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na A2? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z A2 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na A2? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z A2 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na A2",
       "helpIntro": "Na A2 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -166,7 +166,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck A2 — roadside recovery 24/7",
-      "transport": "Need a tow truck on A2? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on A2? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on A2",
       "helpIntro": "On A2 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -195,7 +195,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на A2",
-      "transport": "Нужна помощь на A2? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на A2? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на A2",
       "helpIntro": "На A2 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -224,7 +224,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на A2",
-      "transport": "Потрібна допомога на A2? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на A2? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на A2",
       "helpIntro": "На A2 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -255,7 +255,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta S2 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na S2? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S2 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na S2? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S2 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na S2",
       "helpIntro": "Na S2 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -284,7 +284,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck S2 — roadside recovery 24/7",
-      "transport": "Need a tow truck on S2? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on S2? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on S2",
       "helpIntro": "On S2 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -313,7 +313,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на S2",
-      "transport": "Нужна помощь на S2? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на S2? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на S2",
       "helpIntro": "На S2 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -342,7 +342,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на S2",
-      "transport": "Потрібна допомога на S2? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на S2? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на S2",
       "helpIntro": "На S2 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -373,7 +373,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta S7 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na S7? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S7 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na S7? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S7 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na S7",
       "helpIntro": "Na S7 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -402,7 +402,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck S7 — roadside recovery 24/7",
-      "transport": "Need a tow truck on S7? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on S7? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on S7",
       "helpIntro": "On S7 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -431,7 +431,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на S7",
-      "transport": "Нужна помощь на S7? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на S7? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на S7",
       "helpIntro": "На S7 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -460,7 +460,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на S7",
-      "transport": "Потрібна допомога на S7? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на S7? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на S7",
       "helpIntro": "На S7 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -491,7 +491,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta S8 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na S8? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S8 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na S8? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S8 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na S8",
       "helpIntro": "Na S8 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -520,7 +520,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck S8 — roadside recovery 24/7",
-      "transport": "Need a tow truck on S8? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on S8? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on S8",
       "helpIntro": "On S8 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -549,7 +549,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на S8",
-      "transport": "Нужна помощь на S8? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на S8? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на S8",
       "helpIntro": "На S8 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -578,7 +578,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на S8",
-      "transport": "Потрібна допомога на S8? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на S8? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на S8",
       "helpIntro": "На S8 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -609,7 +609,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta S17 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na S17? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S17 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na S17? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S17 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na S17",
       "helpIntro": "Na S17 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -638,7 +638,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck S17 — roadside recovery 24/7",
-      "transport": "Need a tow truck on S17? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on S17? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on S17",
       "helpIntro": "On S17 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -667,7 +667,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на S17",
-      "transport": "Нужна помощь на S17? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на S17? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на S17",
       "helpIntro": "На S17 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -696,7 +696,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на S17",
-      "transport": "Потрібна допомога на S17? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на S17? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на S17",
       "helpIntro": "На S17 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -727,7 +727,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta S79 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na S79? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S79 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na S79? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z S79 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na S79",
       "helpIntro": "Na S79 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -756,7 +756,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck S79 — roadside recovery 24/7",
-      "transport": "Need a tow truck on S79? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on S79? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on S79",
       "helpIntro": "On S79 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -785,7 +785,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на S79",
-      "transport": "Нужна помощь на S79? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на S79? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на S79",
       "helpIntro": "На S79 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -814,7 +814,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на S79",
-      "transport": "Потрібна допомога на S79? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на S79? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на S79",
       "helpIntro": "На S79 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -845,7 +845,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta DK7 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na DK7? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK7 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na DK7? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK7 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na DK7",
       "helpIntro": "Na DK7 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -874,7 +874,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck DK7 — roadside recovery 24/7",
-      "transport": "Need a tow truck on DK7? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on DK7? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on DK7",
       "helpIntro": "On DK7 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -903,7 +903,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на DK7",
-      "transport": "Нужна помощь на DK7? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на DK7? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на DK7",
       "helpIntro": "На DK7 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -932,7 +932,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на DK7",
-      "transport": "Потрібна допомога на DK7? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на DK7? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на DK7",
       "helpIntro": "На DK7 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -963,7 +963,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta DK8 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na DK8? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK8 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na DK8? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK8 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na DK8",
       "helpIntro": "Na DK8 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -992,7 +992,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck DK8 — roadside recovery 24/7",
-      "transport": "Need a tow truck on DK8? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on DK8? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on DK8",
       "helpIntro": "On DK8 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -1021,7 +1021,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на DK8",
-      "transport": "Нужна помощь на DK8? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на DK8? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на DK8",
       "helpIntro": "На DK8 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -1050,7 +1050,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на DK8",
-      "transport": "Потрібна допомога на DK8? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на DK8? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на DK8",
       "helpIntro": "На DK8 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -1081,7 +1081,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta DK17 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na DK17? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK17 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na DK17? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK17 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na DK17",
       "helpIntro": "Na DK17 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -1110,7 +1110,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck DK17 — roadside recovery 24/7",
-      "transport": "Need a tow truck on DK17? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on DK17? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on DK17",
       "helpIntro": "On DK17 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -1139,7 +1139,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на DK17",
-      "transport": "Нужна помощь на DK17? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на DK17? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на DK17",
       "helpIntro": "На DK17 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -1168,7 +1168,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на DK17",
-      "transport": "Потрібна допомога на DK17? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на DK17? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на DK17",
       "helpIntro": "На DK17 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -1199,7 +1199,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta DK50 — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na DK50? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK50 do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na DK50? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z DK50 do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na DK50",
       "helpIntro": "Na DK50 oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -1228,7 +1228,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck DK50 — roadside recovery 24/7",
-      "transport": "Need a tow truck on DK50? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on DK50? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on DK50",
       "helpIntro": "On DK50 we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -1257,7 +1257,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на DK50",
-      "transport": "Нужна помощь на DK50? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на DK50? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на DK50",
       "helpIntro": "На DK50 полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -1286,7 +1286,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на DK50",
-      "transport": "Потрібна допомога на DK50? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на DK50? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на DK50",
       "helpIntro": "На DK50 повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
@@ -1317,7 +1317,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Laweta Obwodnica — holowanie na trasie 24h",
-      "transport": "Potrzebujesz lawety na Obwodnica? INNSER — pomoc drogowa Warszawa i okolice, dojazd zwykle 20–40 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z Obwodnica do serwisu lub parkingu.",
+      "transport": "Potrzebujesz lawety na Obwodnica? INNSER — pomoc drogowa Warszawa i okolice, dojazd 15–20 minut do węzłów przy stolicy. Holowanie od 250 zł (do 15 km), wycena telefoniczna. Transport auta z Obwodnica do serwisu lub parkingu.",
       "h2help": "Całodobowa pomoc drogowa na Obwodnica",
       "helpIntro": "Na Obwodnica oferujemy pełen zakres — mówimy po polsku, angielsku, rosyjsku i ukraińsku:",
       "bullets": [
@@ -1346,7 +1346,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Tow truck Obwodnica — roadside recovery 24/7",
-      "transport": "Need a tow truck on Obwodnica? INNSER — roadside assistance Warsaw area, usually 20–40 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
+      "transport": "Need a tow truck on Obwodnica? INNSER — roadside assistance Warsaw area, 15–20 minutes to junctions near the capital. Towing from 250 PLN (up to 15 km).",
       "h2help": "24/7 roadside assistance on Obwodnica",
       "helpIntro": "On Obwodnica we offer a full package — we speak Polish, English, Russian and Ukrainian:",
       "bullets": [
@@ -1375,7 +1375,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевозка на Obwodnica",
-      "transport": "Нужна помощь на Obwodnica? INNSER — помощь на дороге в Варшаве и окрестностях, обычно 20–40 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
+      "transport": "Нужна помощь на Obwodnica? INNSER — помощь на дороге в Варшаве и окрестностях, 15–20 минут до развязок у столицы. Эвакуация от 250 zł (до 15 км).",
       "h2help": "Круглосуточная помощь на Obwodnica",
       "helpIntro": "На Obwodnica полный спектр услуг — говорим по-русски, по-польски, по-английски и по-украински:",
       "bullets": [
@@ -1404,7 +1404,7 @@ const ROAD_RICH = {
         }
       ],
       "h2transport": "Перевезення на Obwodnica",
-      "transport": "Потрібна допомога на Obwodnica? INNSER — допомога на дорозі у Варшаві та околицях, зазвичай 20–40 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
+      "transport": "Потрібна допомога на Obwodnica? INNSER — допомога на дорозі у Варшаві та околицях, 15–20 хвилин до розв’язок біля столиці. Евакуація від 250 zł (до 15 км).",
       "h2help": "Цілодобова допомога на Obwodnica",
       "helpIntro": "На Obwodnica повний спектр послуг — розмовляємо українською, польською, російською та англійською:",
       "bullets": [
