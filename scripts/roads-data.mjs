@@ -301,7 +301,8 @@ export function renderRoadStaticHtml(lang, slug, localePathSeg) {
   const n = roadName(slug, lang);
   const seg = localePathSeg;
   const labels = SVC_LABELS[lang] || SVC_LABELS.pl;
-  const svcPaths = ['svc1', 'svc6', 'svc2', 'svc4', 'svc5', 'svc9', 'prices'];
+  const pricesTail = { pl: 'pomoc-drogowa-warszawa-cena', en: 'tow-truck-warsaw-price', ru: 'evakuator-varshava-cena', uk: 'evakuator-varshava-cina' }[seg] || 'pomoc-drogowa-warszawa-cena';
+  const svcPaths = ['svc1', 'svc6', 'svc2', 'svc4', 'svc5', 'svc9', pricesTail];
   const svcItems = svcPaths
     .map(
       (p, i) =>

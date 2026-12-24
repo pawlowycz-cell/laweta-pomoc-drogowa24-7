@@ -1058,6 +1058,46 @@
       "permanent": true
     },
     {
+      "source": "/pl/prices",
+      "destination": "/pl/pomoc-drogowa-warszawa-cena/",
+      "statusCode": 301
+    },
+    {
+      "source": "/pl/prices/",
+      "destination": "/pl/pomoc-drogowa-warszawa-cena/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/prices",
+      "destination": "/en/tow-truck-warsaw-price/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/prices/",
+      "destination": "/en/tow-truck-warsaw-price/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/prices",
+      "destination": "/ru/evakuator-varshava-cena/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ru/prices/",
+      "destination": "/ru/evakuator-varshava-cena/",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/prices",
+      "destination": "/uk/evakuator-varshava-cina/",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/prices/",
+      "destination": "/uk/evakuator-varshava-cina/",
+      "statusCode": 301
+    },
+    {
       "source": "/pl",
       "destination": "/pl/",
       "permanent": true
@@ -1093,8 +1133,8 @@
       "permanent": true
     },
     {
-      "source": "/pl/prices",
-      "destination": "/pl/prices/",
+      "source": "/pl/pomoc-drogowa-warszawa-cena",
+      "destination": "/pl/pomoc-drogowa-warszawa-cena/",
       "permanent": true
     },
     {
@@ -1443,8 +1483,8 @@
       "permanent": true
     },
     {
-      "source": "/en/prices",
-      "destination": "/en/prices/",
+      "source": "/en/tow-truck-warsaw-price",
+      "destination": "/en/tow-truck-warsaw-price/",
       "permanent": true
     },
     {
@@ -1793,8 +1833,8 @@
       "permanent": true
     },
     {
-      "source": "/ru/prices",
-      "destination": "/ru/prices/",
+      "source": "/ru/evakuator-varshava-cena",
+      "destination": "/ru/evakuator-varshava-cena/",
       "permanent": true
     },
     {
@@ -2143,8 +2183,8 @@
       "permanent": true
     },
     {
-      "source": "/uk/prices",
-      "destination": "/uk/prices/",
+      "source": "/uk/evakuator-varshava-cina",
+      "destination": "/uk/evakuator-varshava-cina/",
       "permanent": true
     },
     {
@@ -2484,8 +2524,8 @@
       "destination": "/pl/services/index.html"
     },
     {
-      "source": "/pl/prices/",
-      "destination": "/pl/prices/index.html"
+      "source": "/pl/pomoc-drogowa-warszawa-cena/",
+      "destination": "/pl/pomoc-drogowa-warszawa-cena/index.html"
     },
     {
       "source": "/pl/about/",
@@ -2760,8 +2800,8 @@
       "destination": "/en/services/index.html"
     },
     {
-      "source": "/en/prices/",
-      "destination": "/en/prices/index.html"
+      "source": "/en/tow-truck-warsaw-price/",
+      "destination": "/en/tow-truck-warsaw-price/index.html"
     },
     {
       "source": "/en/about/",
@@ -3036,8 +3076,8 @@
       "destination": "/ru/services/index.html"
     },
     {
-      "source": "/ru/prices/",
-      "destination": "/ru/prices/index.html"
+      "source": "/ru/evakuator-varshava-cena/",
+      "destination": "/ru/evakuator-varshava-cena/index.html"
     },
     {
       "source": "/ru/about/",
@@ -3312,8 +3352,8 @@
       "destination": "/uk/services/index.html"
     },
     {
-      "source": "/uk/prices/",
-      "destination": "/uk/prices/index.html"
+      "source": "/uk/evakuator-varshava-cina/",
+      "destination": "/uk/evakuator-varshava-cina/index.html"
     },
     {
       "source": "/uk/about/",

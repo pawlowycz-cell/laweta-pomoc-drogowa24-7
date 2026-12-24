@@ -87,6 +87,7 @@ document.addEventListener('click',function(e){
 <script>
 (function(){
   var O='https://www.warszawa-laweta.com';
+  var PRICES_PATH={pl:'pomoc-drogowa-warszawa-cena',en:'tow-truck-warsaw-price',ru:'evakuator-varshava-cena',uk:'evakuator-varshava-cina'};
   if(location.protocol==='file:')return;
   try{
     if(/^\/ua(\/|$)/.test(location.pathname)){
@@ -106,7 +107,8 @@ document.addEventListener('click',function(e){
     else if(rest[0]==='trasy'&&rest[1])r='/'+s+'/trasy/'+rest[1]+'/';
     else if(rest[0]==='trasy')r='/'+s+'/trasy/';
     else if(rest.length===1&&rest[0]==='gallery')r='/'+s+'/gallery/';
-    else if(rest.length===1&&/^(services|prices|about|map|contact|partners|polityka-prywatnosci)$/.test(rest[0]))r='/'+s+'/'+rest[0]+'/';
+    else if(rest.length===1&&(rest[0]==='prices'||rest[0]===PRICES_PATH[seg]||rest[0]==='pomoc-drogowa-warszawa-cena'||rest[0]==='tow-truck-warsaw-price'||rest[0]==='evakuator-varshava-cena'||rest[0]==='evakuator-varshava-cina'))r='/'+s+'/'+PRICES_PATH[s]+'/';
+    else if(rest.length===1&&/^(services|about|map|contact|partners|polityka-prywatnosci)$/.test(rest[0]))r='/'+s+'/'+rest[0]+'/';
     else if(rest.length===1&&/^svc\d+$/.test(rest[0]))r='/'+s+'/'+rest[0]+'/';
     return O+r;
   }
@@ -849,7 +851,7 @@ body.menu-open .page-back-btn{display:none!important;}
   <ul class="nm" id="nm">
     <li><a href="/pl/" class="on" data-p="home" data-t="nav_home" onclick="SP('home');return false;">Strona główna</a></li>
     <li><a href="/pl/services/" data-p="services" data-t="nav_svc" onclick="SP('services');return false;">Usługi</a></li>
-    <li><a href="/pl/prices/" data-p="prices" data-t="nav_prices" onclick="SP('prices');return false;">Ceny</a></li>
+    <li><a href="/pl/pomoc-drogowa-warszawa-cena/" data-p="prices" data-t="nav_prices" onclick="SP('prices');return false;">Ceny</a></li>
     <li><a href="/pl/about/" data-p="about" data-t="nav_about" onclick="SP('about');return false;">Co robimy</a></li>
     <li><a href="/pl/dzielnice/" data-p="districts" data-t="nav_districts" onclick="SP('districts');return false;">Dzielnice</a></li>
     <li><a href="/pl/blog/" data-p="blog" data-t="nav_blog" onclick="SP('blog');return false;">Blog</a></li>
@@ -1430,7 +1432,7 @@ body.menu-open .page-back-btn{display:none!important;}
           <li><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc1_link_wheel">Wymiana koła →</a></li>
           <li><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc_rel_hol">Laweta Warszawa 24h →</a></li>
         </ul>
-        <p style="margin:20px 0;"><a href="/pl/prices/" class="btn btn-o" data-p="prices" onclick="SP('prices');return false;" data-t="prices_calc_link">Kalkulator wyceny holowania →</a></p>
+        <p style="margin:20px 0;"><a href="/pl/pomoc-drogowa-warszawa-cena/" class="btn btn-o" data-p="prices" onclick="SP('prices');return false;" data-t="prices_calc_link">Kalkulator wyceny holowania →</a></p>
         <div class="svc-detail-tel-wrap"><a href="tel:+48506001057" class="btn btn-y svc-detail-mid-tel">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a></div>
       </div>
       <div class="svc-detail-faq">
@@ -3096,7 +3098,7 @@ ru:{
   svc_rel_tow:"Эвакуатор в Варшаве 24/7 →",
   svc_more:"Другие услуги INNSER",
   faq_tag:"FAQ",faq_title:"ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ",
-  faq_q1:"Сколько стоит эвакуатор в Варшаве?",faq_a1:"От 250 zł до 15 км, дальше по тарифу. <a href=\"/ru/prices/\" data-p=\"prices\" onclick=\"SP('prices');return false;\">Все цены — /ru/prices/</a>",
+  faq_q1:"Сколько стоит эвакуатор в Варшаве?",faq_a1:"От 250 zł до 15 км, дальше по тарифу. <a href=\"/ru/evakuator-varshava-cena/\" data-p=\"prices\" onclick=\"SP('prices');return false;\">Все цены — /ru/evakuator-varshava-cena/</a>",
   faq_q2:"Как быстро приедет эвакуатор?",faq_a2:"Обычно 15–20 минут по Варшаве, зависит от района и пробок.",
   faq_q3:"Как заказать или вызвать эвакуатор в Варшаве?",faq_a3:"Позвоните на 506-001-057 или напишите в WhatsApp, Telegram или Viber. Назовите адрес, марку авто и что случилось — отправим ближайший эвакуатор, за 15–20 минут.",
   faq_q4:"Заедет ли эвакуатор на подземный паркинг и сколько это стоит?",faq_a4:"Да. У нас низкопрофильное оборудование для подземных паркингов торговых центров, жилых комплексов и офисов по всей Варшаве. К тарифу добавляется 200 zł. Перед выездом уточните высоту въезда в паркинг — мы подберём подходящую машину.",
@@ -4411,7 +4413,7 @@ function buildDistrictPageHtml(slug,lang){
   var n=(d.names&&d.names[lang])||d.names.pl;
   var seg=lang==='ua'?'uk':lang;
   var labels=districtSvcLabels(lang);
-  var paths=['svc1','svc6','svc2','svc4','svc5','svc9','prices'];
+  var paths=['svc1','svc6','svc2','svc4','svc5','svc9',innserPricesTail(seg)];
   var svc=paths.map(function(p,i){return '<li><a href="/'+seg+'/'+p+'/">'+labels[i]+'</a></li>';}).join('');
   var near=(d.neighbors||[]).map(function(nb){
     var nd=getDistrictBySlug(nb);
@@ -4536,7 +4538,7 @@ function buildRoadPageHtml(slug,lang){
   var n=(d.names&&d.names[lang])||d.names.pl;
   var seg=lang==='ua'?'uk':lang;
   var labels=districtSvcLabels(lang);
-  var paths=['svc1','svc6','svc2','svc4','svc5','svc9','prices'];
+  var paths=['svc1','svc6','svc2','svc4','svc5','svc9',innserPricesTail(seg)];
   var svc=paths.map(function(p,i){return '<li><a href="/'+seg+'/'+p+'/">'+labels[i]+'</a></li>';}).join('');
   var near=(d.neighbors||[]).map(function(nb){
     var nd=getRoadBySlug(nb);
@@ -4622,8 +4624,16 @@ function goLang(l){
   var LANG = {pl:1,en:1,ru:1,uk:1};
   if (parts.length && LANG[parts[0]]) parts[0] = seg;
   else parts = [seg];
+  if (parts.length===2 && innserIsPricesTail(parts[1])) parts[1]=innserPricesTail(seg);
   u.pathname = '/' + parts.join('/') + '/';
   location.href = u.toString();
+}
+var INNSER_PRICES_PATH={pl:'pomoc-drogowa-warszawa-cena',en:'tow-truck-warsaw-price',ru:'evakuator-varshava-cena',uk:'evakuator-varshava-cina'};
+function innserPricesTail(seg){
+  return INNSER_PRICES_PATH[seg]||INNSER_PRICES_PATH.pl;
+}
+function innserIsPricesTail(tail){
+  return tail==='prices'||tail===INNSER_PRICES_PATH.pl||tail===INNSER_PRICES_PATH.en||tail===INNSER_PRICES_PATH.ru||tail===INNSER_PRICES_PATH.uk;
 }
 var INNSER_NAV_PAGES={services:1,prices:1,about:1,contact:1,partners:1,districts:1};
 var __innserDistrictSlug='';
@@ -4751,6 +4761,7 @@ function parsePathToPage(){
     if(rest.length===1&&a==='gallery') return {langSeg:langSeg,pageId:'gallery'};
     if(rest.length===1&&a==='polityka-prywatnosci') return {langSeg:langSeg,pageId:'privacy'};
     if(rest.length===1&&a==='map') return {langSeg:langSeg,pageId:'about'};
+    if(rest.length===1&&innserIsPricesTail(a)) return {langSeg:langSeg,pageId:'prices'};
     if(rest.length===1&&INNSER_NAV_PAGES[a]) return {langSeg:langSeg,pageId:a};
     return null;
   }catch(e){ return null; }
@@ -4802,6 +4813,7 @@ function syncUrlToPage(p,push){
     else if(p==='roads') path='/'+seg+'/trasy/';
     else if(p==='road'&&__innserRoadSlug) path='/'+seg+'/trasy/'+__innserRoadSlug+'/';
     else if(p==='privacy') path='/'+seg+'/polityka-prywatnosci/';
+    else if(p==='prices') path='/'+seg+'/'+innserPricesTail(seg)+'/';
     else if(INNSER_NAV_PAGES[p]) path='/'+seg+'/'+p+'/';
     else if(/^svc\d+$/.test(p)) path='/'+seg+'/'+p+'/';
     syncLangSwitcherHrefs(p);
@@ -4823,7 +4835,7 @@ function syncUrlToPage(p,push){
   }catch(e){}
 }
 var INNSER_SITE_ORIGIN='https://www.warszawa-laweta.com';
-function innserPathTailFromPageId(p){
+function innserPathTailFromPageId(p, seg){
   var m;
   if((m=/^blog-post-(b\d+)$/.exec(p))) return 'blog/'+m[1];
   if(p==='blog') return 'blog';
@@ -4833,15 +4845,17 @@ function innserPathTailFromPageId(p){
   if(p==='roads') return 'trasy';
   if(p==='road'&&__innserRoadSlug) return 'trasy/'+__innserRoadSlug;
   if(p==='privacy') return 'polityka-prywatnosci';
+  if(p==='prices') return innserPricesTail(seg || (CL==='ua'?'uk':CL));
   if(INNSER_NAV_PAGES[p]) return p;
   if(/^svc\d+$/.test(p)) return p;
   return '';
 }
 function syncLangSwitcherHrefs(pageId){
-  var tail=innserPathTailFromPageId(pageId||currentPageSlug());
+  var pid=pageId||currentPageSlug();
   document.querySelectorAll('a.lb[id^="lb-"]').forEach(function(a){
     var id=a.id.replace(/^lb-/,'');
     var seg=id==='ua'?'uk':id;
+    var tail=pid==='prices'?innserPricesTail(seg):innserPathTailFromPageId(pid);
     a.setAttribute('href', tail?'/'+seg+'/'+tail+'/':'/'+seg+'/');
   });
 }
@@ -4853,7 +4867,7 @@ function innserPageHref(p,lang,districtSlug,roadSlug){
   if(p==='district'&&districtSlug) return '/'+seg+'/dzielnice/'+districtSlug+'/';
   if(p==='roads') return '/'+seg+'/trasy/';
   if(p==='road'&&roadSlug) return '/'+seg+'/trasy/'+roadSlug+'/';
-  var tail=innserPathTailFromPageId(p);
+  var tail=innserPathTailFromPageId(p, seg);
   return tail?'/'+seg+'/'+tail+'/':'/'+seg+'/';
 }
 function patchInnserLinkHrefs(lang){
@@ -4873,9 +4887,9 @@ function patchInnserLinkHrefs(lang){
 function updateCanonicalAndHreflang(pageId){
   var c=document.getElementById('innser-canonical');
   if(!c) return;
-  var tail=innserPathTailFromPageId(pageId);
   var ps=CL==='ua'?'uk':CL;
   function absUrl(seg){
+    var tail=pageId==='prices'?innserPricesTail(seg):innserPathTailFromPageId(pageId);
     return tail?INNSER_SITE_ORIGIN+'/'+seg+'/'+tail+'/':INNSER_SITE_ORIGIN+'/'+seg+'/';
   }
   c.setAttribute('href',absUrl(ps));
@@ -7879,7 +7893,7 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="foot-g">
     <div class="foot-brand"><div class="logo" style="cursor:default;">INNSER</div><p data-t="foot_desc"><strong>Pomoc drogowa 24/7</strong>. <strong>Tania laweta</strong>, <strong>tanie holowanie Warszawa</strong> — zadzwoń po wycenę.</p></div>
     <div class="foot-col-svc"><div class="foot-h" data-t="foot_svc">USŁUGI</div><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc1_t">Pomoc Drogowa w Warszawie 24h</a><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc2_t">Odpalanie na kable</a><a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;" data-t="svc3_t">Odpalanie z Boostera</a><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc4_t">Wymiana koła</a><a href="/pl/svc5/" data-p="svc5" onclick="SP('svc5');return false;" data-t="svc5_t">Otwieranie</a><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc6_t">Laweta Warszawa 24h</a><a href="/pl/svc7/" data-p="svc7" onclick="SP('svc7');return false;" data-t="svc7_t">Skup aut za gotówkę</a><a href="/pl/svc8/" data-p="svc8" onclick="SP('svc8');return false;" data-t="svc8_t">Złomowanie pojazdów</a><a href="/pl/svc9/" data-p="svc9" onclick="SP('svc9');return false;" data-t="svc9_t">Laweta z parkingu podziemnego i wyciąganie z rowu</a></div>
-    <div><div class="foot-h" data-t="foot_nav">NAWIGACJA</div><a href="/pl/" data-p="home" onclick="SP('home');return false;" data-t="nav_home">Strona główna</a><a href="/pl/services/" data-p="services" onclick="SP('services');return false;" data-t="nav_svc">Usługi</a><a href="/pl/prices/" data-p="prices" onclick="SP('prices');return false;" data-t="nav_prices">Ceny</a><a href="/pl/about/" data-p="about" onclick="SP('about');return false;" data-t="nav_about">Co robimy</a><a href="/pl/blog/" data-p="blog" onclick="SP('blog');return false;" data-t="nav_blog">Blog</a><a href="/pl/partners/" data-p="partners" onclick="SP('partners');return false;" data-t="nav_partners">Współpracja</a><a href="/pl/contact/" data-p="contact" onclick="SP('contact');return false;" data-t="nav_cnt">Kontakt</a><a href="/pl/polityka-prywatnosci/" data-p="privacy" onclick="SP('privacy');return false;" data-t="foot_priv">Polityka prywatności</a></div>
+    <div><div class="foot-h" data-t="foot_nav">NAWIGACJA</div><a href="/pl/" data-p="home" onclick="SP('home');return false;" data-t="nav_home">Strona główna</a><a href="/pl/services/" data-p="services" onclick="SP('services');return false;" data-t="nav_svc">Usługi</a><a href="/pl/pomoc-drogowa-warszawa-cena/" data-p="prices" onclick="SP('prices');return false;" data-t="nav_prices">Ceny</a><a href="/pl/about/" data-p="about" onclick="SP('about');return false;" data-t="nav_about">Co robimy</a><a href="/pl/blog/" data-p="blog" onclick="SP('blog');return false;" data-t="nav_blog">Blog</a><a href="/pl/partners/" data-p="partners" onclick="SP('partners');return false;" data-t="nav_partners">Współpracja</a><a href="/pl/contact/" data-p="contact" onclick="SP('contact');return false;" data-t="nav_cnt">Kontakt</a><a href="/pl/polityka-prywatnosci/" data-p="privacy" onclick="SP('privacy');return false;" data-t="foot_priv">Polityka prywatności</a></div>
     <div><div class="foot-h" data-t="foot_cnt">KONTAKT</div><div class="foot-nap"><div class="foot-nap-name">INNSER Pomoc Drogowa</div><div class="foot-nap-addr">Płowiecka 2, 04-501 Warszawa</div><a class="foot-nap-phone" href="tel:+48506001057">+48 506 001 057</a><a class="foot-nap-maps" href="https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%20P%C5%82owiecka%202%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw" target="_blank" rel="noopener noreferrer" data-t="cnt_maps_link">Otwórz w Mapach Google</a></div></div>
   </div>
   <div class="foot-bot"><span><span id="admin-trigger" style="cursor:default;">© 2024-2026 INNSER Pomoc Drogowa Warszawa.</span> <span data-t="foot_rights">Wszelkie prawa zastrzeżone.</span></span><span data-t="foot_line">Pomoc drogowa Warszawa | Holowanie | Laweta 24h</span></div>
