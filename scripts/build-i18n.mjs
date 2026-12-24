@@ -185,14 +185,14 @@ const LOCALES = {
     pathSeg: 'pl',
     htmlLang: 'pl',
     cl: 'pl',
-    title: 'Pomoc drogowa i laweta Warszawa | INNSER',
+    title: 'Pomoc Drogowa Warszawa 24h | 506-001-057 | INNSER | Tanio | Szybki dojazd | Profesjonalnie',
     description:
       'Laweta i holowanie Warszawa 24h. Dojazd ok. 30 min. Odpalanie, wymiana koła, otwieranie aut. 506-001-057.',
-    ogTitle: 'Pomoc drogowa i laweta Warszawa | INNSER',
+    ogTitle: 'Pomoc Drogowa Warszawa 24h | 506-001-057 | INNSER | Tanio | Szybki dojazd | Profesjonalnie',
     ogDescription:
       'Pomoc drogowa Warszawa 24h — laweta, holowanie, odpalanie, wymiana koła. Dojazd ~30 min. 506-001-057.',
     ogLocale: 'pl_PL',
-    twitterTitle: 'Pomoc drogowa i laweta Warszawa | INNSER',
+    twitterTitle: 'Pomoc Drogowa Warszawa 24h | 506-001-057 | INNSER | Tanio | Szybki dojazd | Profesjonalnie',
     twitterDescription:
       'Tanio: laweta i holowanie Warszawa 24h. Szybki dojazd, uczciwa wycena. 506-001-057.',
     ogImageAlt: 'INNSER — logo pomocy drogowej Warszawa 24h',
@@ -201,14 +201,14 @@ const LOCALES = {
     pathSeg: 'en',
     htmlLang: 'en',
     cl: 'en',
-    title: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
+    title: 'Affordable Tow Truck Warsaw 24/7 | ~30 min | 506-001-057',
     description:
       'Tow truck & towing Warsaw 24/7. ~30 min arrival. Jump start, tire change, lockout. Call 506-001-057.',
-    ogTitle: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
+    ogTitle: 'Affordable Tow Truck Warsaw 24/7 — INNSER',
     ogDescription:
       'Tow truck & towing Warsaw 24/7: jump start, tire change, lockout. ~30 min ETA. Call 506-001-057.',
     ogLocale: 'en_US',
-    twitterTitle: 'Tow Truck Warsaw – Roadside Assistance | INNSER',
+    twitterTitle: 'Affordable Tow Truck Warsaw 24/7 | 506-001-057',
     twitterDescription:
       'Affordable tow truck & towing Warsaw 24/7. Fast arrival, fair quote. 506-001-057.',
     ogImageAlt: 'INNSER — roadside assistance Warsaw logo',
@@ -217,14 +217,14 @@ const LOCALES = {
     pathSeg: 'ru',
     htmlLang: 'ru',
     cl: 'ru',
-    title: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
+    title: 'Эвакуатор Варшава 24/7 | 506-001-057 | INNSER | Разговариваем на русском',
     description:
       'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
-    ogTitle: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
+    ogTitle: 'Эвакуатор Варшава 24/7 | 506-001-057 | INNSER | Разговариваем на русском',
     ogDescription:
       'Эвакуатор в Варшаве 24/7. Приезд от 30 минут, лавета, прикурить, открыть машину. Говорим по-русски. ☎ 506-001-057',
     ogLocale: 'ru_RU',
-    twitterTitle: 'Эвакуатор Варшава — лавета, по-русски | INNSER',
+    twitterTitle: 'Эвакуатор Варшава 24/7 | 506-001-057 | INNSER | Разговариваем на русском',
     twitterDescription:
       'Эвакуатор в Варшаве 24/7. Приезд от 30 минут. Говорим по-русски. ☎ 506-001-057',
     ogImageAlt: 'INNSER — эвакуатор Варшава 24/7',
@@ -233,14 +233,14 @@ const LOCALES = {
     pathSeg: 'uk',
     htmlLang: 'uk',
     cl: 'ua',
-    title: 'Евакуатор Варшава — лавета, українською | INNSER',
+    title: 'Евакуатор Варшава 24/7 | 506-001-057 | INNSER | Розмовляємо українською',
     description:
       'Евакуатор і лавета Варшава 24/7: прикурити авто, евакуація. Приїзд ~30 хв. 506-001-057.',
-    ogTitle: 'Евакуатор Варшава — лавета, українською | INNSER',
+    ogTitle: 'Евакуатор Варшава 24/7 | 506-001-057 | INNSER | Розмовляємо українською',
     ogDescription:
       'Евакуатор і лавета Варшава 24/7: допомога на дорозі, прикур, евакуація. Приїзд ~30 хв. 506-001-057.',
     ogLocale: 'uk_UA',
-    twitterTitle: 'Евакуатор Варшава — лавета, українською | INNSER',
+    twitterTitle: 'Евакуатор Варшава 24/7 | 506-001-057 | INNSER | Розмовляємо українською',
     twitterDescription:
       'Евакуатор і лавета Варшава: прикур, евакуація. 506-001-057.',
     ogImageAlt: 'INNSER — евакуатор і лавета Варшава 24/7',
@@ -954,32 +954,32 @@ function seoMetaForTail(raw, localePathSeg, tail) {
 /** Keyword-rich <title> для nav-страниц (H1/data-t не меняем — только SEO title). */
 const NAV_TITLE_OVERRIDE = {
   pl: {
-    services: 'Laweta i pomoc drogowa Warszawa — usługi | INNSER',
+    services: 'Laweta i pomoc drogowa Warszawa 24/7 — usługi | INNSER',
     prices: 'Ceny holowania Warszawa — kalkulator wyceny | INNSER 506-001-057',
-    about: 'O nas — laweta i pomoc drogowa Warszawa | INNSER',
-    map: 'Laweta Warszawa — obszar działania i dojazd | INNSER',
-    contact: 'Kontakt — laweta i pomoc drogowa Warszawa | INNSER',
+    about: 'O nas — laweta i pomoc drogowa Warszawa 24/7 | INNSER',
+    map: 'Laweta Warszawa — obszar działania i dojazd 24/7 | INNSER',
+    contact: 'Kontakt — laweta i pomoc drogowa Warszawa 24/7 | INNSER',
   },
   ru: {
-    services: 'Эвакуатор и лавета Варшава — услуги | 506-001-057',
+    services: 'Эвакуатор и лавета Варшава 24/7 — услуги | 506-001-057',
     prices: 'Цены эвакуатора Варшава — калькулятор стоимости | INNSER',
-    about: 'О нас — эвакуатор и лавета Варшава | INNSER',
-    map: 'Эвакуатор Варшава — зона обслуживания и приезд | INNSER',
-    contact: 'Контакт — эвакуатор и лавета Варшава | 506-001-057',
+    about: 'О нас — эвакуатор и лавета Варшава 24/7 | INNSER',
+    map: 'Эвакуатор Варшава — зона обслуживания и приезд 24/7 | INNSER',
+    contact: 'Контакт — эвакуатор и лавета Варшава 24/7 | 506-001-057',
   },
   ua: {
-    services: 'Евакуатор і лавета Варшава — послуги | 506-001-057',
+    services: 'Евакуатор і лавета Варшава 24/7 — послуги | 506-001-057',
     prices: 'Ціни евакуатора Варшава — калькулятор вартості | INNSER',
-    about: 'Про нас — евакуатор і лавета Варшава | INNSER',
-    map: 'Евакуатор Варшава — зона обслуговування та приїзд | INNSER',
-    contact: 'Контакт — евакуатор і лавета Варшава | 506-001-057',
+    about: 'Про нас — евакуатор і лавета Варшава 24/7 | INNSER',
+    map: 'Евакуатор Варшава — зона обслуговування та приїзд 24/7 | INNSER',
+    contact: 'Контакт — евакуатор і лавета Варшава 24/7 | 506-001-057',
   },
   en: {
-    services: 'Tow truck & roadside assistance Warsaw — services | INNSER',
+    services: 'Tow truck & roadside assistance Warsaw 24/7 — services | INNSER',
     prices: 'Tow truck prices Warsaw — price calculator | INNSER 506-001-057',
-    about: 'About us — tow truck & roadside assistance Warsaw | INNSER',
-    map: 'Tow truck Warsaw — service area & arrival | INNSER',
-    contact: 'Contact — tow truck & roadside assistance Warsaw | INNSER',
+    about: 'About us — tow truck & roadside assistance Warsaw 24/7 | INNSER',
+    map: 'Tow truck Warsaw — service area & arrival 24/7 | INNSER',
+    contact: 'Contact — tow truck & roadside assistance Warsaw 24/7 | INNSER',
   },
 };
 
