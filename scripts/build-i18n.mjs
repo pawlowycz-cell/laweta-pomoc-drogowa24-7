@@ -201,10 +201,10 @@ const LOCALES = {
     pathSeg: 'en',
     htmlLang: 'en',
     cl: 'en',
-    title: 'Affordable Tow Truck Warsaw 24/7 | ~30 min | 506-001-057',
+    title: 'Affordable Tow Truck Warsaw 24/7 | 15–20 min | 506-001-057',
     description:
       'Tow truck & towing Warsaw 24/7. 15–20 min arrival. Jump start, tire change, lockout. Call 506-001-057.',
-    ogTitle: 'Affordable Tow Truck Warsaw 24/7 — INNSER',
+    ogTitle: 'Affordable Tow Truck Warsaw 24/7 | 15–20 min | 506-001-057',
     ogDescription:
       'Tow truck & towing Warsaw 24/7: jump start, tire change, lockout. 15–20 min ETA. Call 506-001-057.',
     ogLocale: 'en_US',
@@ -567,7 +567,7 @@ const LOCAL_BUSINESS_SCHEMA = {
       'Laweta Warszawa 24h',
     ],
     description:
-      'Эвакуатор и лавета Варшава 24/7. Дешевый эвакуатор, помощь на дороге: прикурить машину, эвакуация авто, замена колеса. Приезд ~30 мин. 506-001-057.',
+      'Эвакуатор и лавета Варшава 24/7. Дешевый эвакуатор, помощь на дороге: прикурить машину, эвакуация авто, замена колеса. Приезд 15–20 мин. 506-001-057.',
   },
   ua: {
     alternateName: [
@@ -578,7 +578,7 @@ const LOCAL_BUSINESS_SCHEMA = {
       'Laweta Warszawa 24h',
     ],
     description:
-      'Евакуатор і лавета Варшава 24/7. Дешевий евакуатор, допомога на дорозі: прикурити авто, евакуація, заміна колеса. Приїзд ~30 хв. 506-001-057.',
+      'Евакуатор і лавета Варшава 24/7. Дешевий евакуатор, допомога на дорозі: прикурити авто, евакуація, заміна колеса. Приїзд 15–20 хв. 506-001-057.',
   },
 };
 
