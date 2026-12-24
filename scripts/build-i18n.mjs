@@ -74,6 +74,30 @@ const SITE = 'https://www.warszawa-laweta.com';
 /** SPA-вкладки меню с отдельным URL (как gallery/blog) — синхрон с INNSER_NAV_PAGES в innser-v6.html */
 const NAV_PAGE_TAILS = ['services', 'prices', 'about', 'contact', 'partners'];
 const PRIVACY_PAGE_TAIL = 'polityka-prywatnosci';
+/** Public price-page slugs. Page id stays `prices`; URL differs per locale. */
+const PRICES_TAILS = {
+  pl: 'pomoc-drogowa-warszawa-cena',
+  en: 'tow-truck-warsaw-price',
+  ru: 'evakuator-varshava-cena',
+  uk: 'evakuator-varshava-cina',
+};
+const PRICES_TAIL_SET = new Set(Object.values(PRICES_TAILS));
+
+function isPricesTail(tail) {
+  const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
+  return trimmed === 'prices' || PRICES_TAIL_SET.has(trimmed);
+}
+
+/** Map an internal or public tail onto the public URL segment for `seg`. */
+function publicRouteTail(tail, seg) {
+  const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
+  if (isPricesTail(trimmed)) return PRICES_TAILS[seg] || PRICES_TAILS.pl;
+  return trimmed;
+}
+
+function navFileTail(nav, seg) {
+  return nav === 'prices' ? PRICES_TAILS[seg] : nav;
+}
 
 /**
  * Своя іконка (вкладка, Google, apple-touch з цього ж PNG):
@@ -440,13 +464,14 @@ function bakeDataTAlt(html, raw, langCl) {
 /** Language switcher is a real link to the same page in the other locale. */
 function patchLangSwitcher(html, pathSeg, tail) {
   const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
-  const suffix = trimmed ? `${trimmed}/` : '';
   const idToSeg = { pl: 'pl', en: 'en', ru: 'ru', ua: 'uk' };
   return html.replace(
     /<a class="lb(?: on)?" href="\/(?:pl|en|ru|uk)\/[^"]*" id="lb-(pl|en|ru|ua)"/g,
     (_full, id) => {
       const seg = idToSeg[id];
       const on = seg === pathSeg ? ' on' : '';
+      const localeTail = publicRouteTail(trimmed, seg);
+      const suffix = localeTail ? `${localeTail}/` : '';
       return `<a class="lb${on}" href="/${seg}/${suffix}" id="lb-${id}"`;
     }
   );
@@ -894,6 +919,7 @@ function seoMetaForTail(raw, localePathSeg, tail) {
     };
   }
 
+  const seoKey = isPricesTail(trimmed) ? 'prices' : trimmed;
   const NAV_SEO = {
     services: { title: 'svc_title', desc: 'svc_desc' },
     prices: { title: 'prices_title', desc: 'prices_desc' },
@@ -902,9 +928,9 @@ function seoMetaForTail(raw, localePathSeg, tail) {
     contact: { title: 'cnt_title', desc: 'cnt_desc' },
     partners: { title: 'coop_seo_title', desc: 'coop_seo_desc', kw: 'coop_keywords' },
   };
-  if (NAV_SEO[trimmed]) {
-    const cfg = NAV_SEO[trimmed];
-    const override = NAV_TITLE_OVERRIDE[langCl]?.[trimmed];
+  if (NAV_SEO[seoKey]) {
+    const cfg = NAV_SEO[seoKey];
+    const override = NAV_TITLE_OVERRIDE[langCl]?.[seoKey];
     const title =
       override || stripHtmlForSeo(extractTranslationField(raw, langCl, cfg.title));
     const desc = stripHtmlForSeo(extractTranslationField(raw, langCl, cfg.desc));
@@ -998,23 +1024,25 @@ function tailToPageId(tail) {
   if (trimmed === 'trasy') return 'roads';
   if (/^trasy\/[a-z0-9-]+$/.test(trimmed)) return 'road';
   if (trimmed === PRIVACY_PAGE_TAIL) return 'privacy';
+  if (isPricesTail(trimmed)) return 'prices';
   return trimmed;
 }
 
-function pageIdToPathTail(pageId, districtSlug, roadSlug) {
+function pageIdToPathTail(pageId, districtSlug, roadSlug, localePathSeg) {
   if (pageId === 'home') return '';
   if (pageId === 'districts') return 'dzielnice';
   if (pageId === 'district' && districtSlug) return `dzielnice/${districtSlug}`;
   if (pageId === 'roads') return 'trasy';
   if (pageId === 'road' && roadSlug) return `trasy/${roadSlug}`;
   if (pageId === 'privacy') return PRIVACY_PAGE_TAIL;
+  if (pageId === 'prices') return PRICES_TAILS[localePathSeg] || PRICES_TAILS.pl;
   const blogM = /^blog-post-(b\d+)$/.exec(pageId);
   if (blogM) return `blog/${blogM[1]}`;
   return pageId;
 }
 
 function innserHrefForPage(pageId, localePathSeg, districtSlug, roadSlug) {
-  const tail = pageIdToPathTail(pageId, districtSlug, roadSlug);
+  const tail = pageIdToPathTail(pageId, districtSlug, roadSlug, localePathSeg);
   return tail ? `/${localePathSeg}/${tail}/` : `/${localePathSeg}/`;
 }
 
@@ -1272,7 +1300,7 @@ function patchHtmlActivePage(html, tail) {
 function patchHtmlSeoForTail(html, localePathSeg, tail, raw) {
   const trimmed = String(tail).replace(/^\/+|\/+$/g, '');
   function loc(langSeg) {
-    return `${SITE}/${langSeg}/${trimmed}/`;
+    return `${SITE}/${langSeg}/${publicRouteTail(trimmed, langSeg)}/`;
   }
   const block = [
     `<link rel="canonical" id="innser-canonical" href="${loc(localePathSeg)}">`,
@@ -1493,20 +1521,21 @@ function writeDeepRouteHtmlCopies(raw) {
     const basePath = path.join(OUT, seg, 'index.html');
     const baseHtml = fs.readFileSync(basePath, 'utf8');
     for (const tail of tails) {
-      const parts = tail.split('/');
+      const routeTail = tail === 'prices' ? PRICES_TAILS[seg] : tail;
+      const parts = routeTail.split('/');
       const dir = path.join(OUT, seg, ...parts);
       fs.mkdirSync(dir, { recursive: true });
-      let html = patchHtmlSeoForTail(baseHtml, seg, tail, raw);
+      let html = patchHtmlSeoForTail(baseHtml, seg, routeTail, raw);
       html = stripFaqJsonLd(html);
       html = stripHowToJsonLd(html);
-      html = patchHtmlActivePage(html, tail);
+      html = patchHtmlActivePage(html, routeTail);
       html = patchHtmlLinkHrefs(html, seg);
       // Keep index shells localized on every deep page (baseHtml already has them from home bake).
-      if (tail.startsWith('dzielnice')) {
-        html = injectDistrictStaticBlock(html, langCl, seg, tail);
+      if (routeTail.startsWith('dzielnice')) {
+        html = injectDistrictStaticBlock(html, langCl, seg, routeTail);
       }
-      if (tail.startsWith('trasy')) {
-        html = injectRoadStaticBlock(html, langCl, seg, tail);
+      if (routeTail.startsWith('trasy')) {
+        html = injectRoadStaticBlock(html, langCl, seg, routeTail);
       }
       if (tail === 'gallery' && galleryItems.length) {
         const pageUrl = `${SITE}/${seg}/gallery/`;
@@ -1517,9 +1546,9 @@ function writeDeepRouteHtmlCopies(raw) {
         );
       }
       // SEO: drop hidden SPA pages + unused rich JSON (noise for Google on every URL).
-      const keepId = tailToPageId(tail);
+      const keepId = tailToPageId(routeTail);
       html = pruneInactivePages(html, keepId);
-      html = scopeRichRuntimeJson(html, tail);
+      html = scopeRichRuntimeJson(html, routeTail);
       const extract = (lc, field) => extractTranslationField(raw, lc, field);
       if (keepId && String(keepId).startsWith('blog-post-')) {
         html = keepArticleJsonLdForSlug(html, String(keepId).replace(/^blog-post-/, ''));
@@ -1542,11 +1571,11 @@ function writeDeepRouteHtmlCopies(raw) {
       if (keepId === 'services' || keepId === 'home') {
         html = injectStaticSvcGrids(html, extract, langCl, seg);
       }
-      html = bakeGoogleReviewsForPage(html, langCl, keepId || 'home', tail);
-      html = patchLangSwitcher(html, seg, tail);
+      html = bakeGoogleReviewsForPage(html, langCl, keepId || 'home', routeTail);
+      html = patchLangSwitcher(html, seg, routeTail);
       html = patchLocaleHomeUrls(html, seg);
       html = stripGeoScripts(html, seg);
-      html = injectGeoScripts(html, seg, tail);
+      html = injectGeoScripts(html, seg, routeTail);
       fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
       n++;
     }
@@ -2028,6 +2057,24 @@ function discoverSvcPageIds(html) {
 
 /** Один канонический URL со слэшем — Google не видит /ru и /ru/ как две страницы. */
 
+/** Legacy price URLs → locale price URL. Both slash variants, one hop, HTTP 301. */
+function appendLegacyPricesRedirects(redirects) {
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    const dest = `/${seg}/${PRICES_TAILS[seg]}/`;
+    redirects.push({ source: `/${seg}/prices`, destination: dest, statusCode: 301 });
+    redirects.push({ source: `/${seg}/prices/`, destination: dest, statusCode: 301 });
+  }
+}
+
+function appendLegacyPricesNetlify(lines) {
+  lines.push('# legacy price URLs → locale price URLs');
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    const dest = `/${seg}/${PRICES_TAILS[seg]}/`;
+    lines.push(`/${seg}/prices  ${dest}  301`);
+    lines.push(`/${seg}/prices/  ${dest}  301`);
+  }
+}
+
 /** Removed service: keep old /svc10 URLs alive → ditch/parking recovery (svc9). */
 function appendRetiredSvcRedirects(redirects) {
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2102,6 +2149,17 @@ function appendLegacyBlogPostPathNetlify(lines, html) {
   }
 }
 
+/** Legacy price folders must not stay published after the URL rename. */
+function removeLegacyPricesOrphans() {
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    const dir = path.join(OUT, seg, 'prices');
+    if (fs.existsSync(dir)) {
+      fs.rmSync(dir, { recursive: true, force: true });
+      console.log('Removed orphan', path.relative(REPO_ROOT, dir));
+    }
+  }
+}
+
 /** Drop stale retired service folders left from previous builds (OUT is not wiped). */
 function removeRetiredSvcOrphans() {
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2143,7 +2201,8 @@ function appendTrailingSlashRedirects(redirects, html) {
       permanent: true,
     });
     for (const nav of NAV_PAGE_TAILS) {
-      redirects.push({ source: `/${seg}/${nav}`, destination: `/${seg}/${nav}/`, permanent: true });
+      const fileTail = navFileTail(nav, seg);
+      redirects.push({ source: `/${seg}/${fileTail}`, destination: `/${seg}/${fileTail}/`, permanent: true });
     }
     for (const svc of svcIds) {
       if (svc === 'svc10') continue;
@@ -2187,7 +2246,8 @@ function appendTrailingSlashNetlify(lines, html) {
     lines.push(`/${seg}/trasy  /${seg}/trasy/  301`);
     lines.push(`/${seg}/${PRIVACY_PAGE_TAIL}  /${seg}/${PRIVACY_PAGE_TAIL}/  301`);
     for (const nav of NAV_PAGE_TAILS) {
-      lines.push(`/${seg}/${nav}  /${seg}/${nav}/  301`);
+      const fileTail = navFileTail(nav, seg);
+      lines.push(`/${seg}/${fileTail}  /${seg}/${fileTail}/  301`);
     }
     for (const svc of svcIds) {
       if (svc === 'svc10') continue;
@@ -2245,7 +2305,7 @@ function writeSitemapAndRobots(html) {
 
   function locFor(seg, tail) {
     if (tail == null) return `${SITE}/${seg}/`;
-    return `${SITE}/${seg}/${tail}/`;
+    return `${SITE}/${seg}/${publicRouteTail(tail, seg)}/`;
   }
 
   function alternateBlock(tail) {
@@ -2395,6 +2455,7 @@ function writeNetlifyRedirects(html) {
   }
   appendLegacyBlogPostPathNetlify(lines, html);
   appendRetiredBlogNetlify(lines);
+  appendLegacyPricesNetlify(lines);
   appendTrailingSlashNetlify(lines, html);
   lines.push('# SPA: отдельный HTML на каждый URL (каноникал + title для Google)');
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2404,7 +2465,8 @@ function writeNetlifyRedirects(html) {
     lines.push(`/${seg}/dzielnice/  /${seg}/dzielnice/index.html  200`);
     lines.push(`/${seg}/trasy/  /${seg}/trasy/index.html  200`);
     for (const nav of NAV_PAGE_TAILS) {
-      lines.push(`/${seg}/${nav}/  /${seg}/${nav}/index.html  200`);
+      const fileTail = navFileTail(nav, seg);
+      lines.push(`/${seg}/${fileTail}/  /${seg}/${fileTail}/index.html  200`);
     }
     lines.push(`/${seg}/blog/*/  /${seg}/blog/:splat/index.html  200`);
     for (const svc of svcIds) {
@@ -2482,6 +2544,7 @@ function writeVercelProjectJson(html) {
   appendRetiredSvcRedirects(redirects);
   appendLegacyBlogPostPathRedirects(redirects, html);
   appendRetiredBlogRedirects(redirects);
+  appendLegacyPricesRedirects(redirects);
   appendTrailingSlashRedirects(redirects, html);
   const rewrites = [];
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2491,7 +2554,8 @@ function writeVercelProjectJson(html) {
     rewrites.push({ source: `/${seg}/dzielnice/`, destination: `/${seg}/dzielnice/index.html` });
     rewrites.push({ source: `/${seg}/trasy/`, destination: `/${seg}/trasy/index.html` });
     for (const nav of NAV_PAGE_TAILS) {
-      rewrites.push({ source: `/${seg}/${nav}/`, destination: `/${seg}/${nav}/index.html` });
+      const fileTail = navFileTail(nav, seg);
+      rewrites.push({ source: `/${seg}/${fileTail}/`, destination: `/${seg}/${fileTail}/index.html` });
     }
     for (const slug of blogSlugs) {
       rewrites.push({
@@ -2811,6 +2875,7 @@ async function main() {
   }
 
   writeDeepRouteHtmlCopies(raw);
+  removeLegacyPricesOrphans();
   removeRetiredSvcOrphans();
   removeRetiredBlogOrphans();
 
