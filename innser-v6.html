@@ -832,7 +832,7 @@ body.menu-open .page-back-btn{display:none!important;}
 <a href="tel:+48506001057" class="mobile-call-bar" data-t-aria="sticky_call_aria" aria-label="Zadzwoń po pomoc drogową — 506-001-057"><span class="mobile-call-bar__inner"><span class="mobile-call-bar__label" data-t="sticky_call_lbl">Zadzwoń teraz</span><span class="mobile-call-bar__num">506-001-057</span></span></a>
 <div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:99999;align-items:center;justify-content:center;cursor:pointer;" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="Gallery">
   <button type="button" onclick="prevPhoto(event)" aria-label="Previous" style="position:absolute;left:20px;top:50%;transform:translateY(-50%);background:rgba(255,209,0,.15);border:2px solid var(--y);color:var(--y);width:50px;height:50px;border-radius:50%;font-size:1.8rem;cursor:pointer;">‹</button>
-  <img id="lightbox-img" alt="INNSER — laweta Warszawa, zdjęcie" width="800" height="600" onclick="event.stopPropagation()" style="max-width:90vw;max-height:70vh;object-fit:contain;border-radius:8px;box-shadow:0 0 60px rgba(0,0,0,.8);cursor:default;">
+  <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="INNSER — laweta Warszawa, zdjęcie" width="800" height="600" onclick="event.stopPropagation()" style="max-width:90vw;max-height:70vh;object-fit:contain;border-radius:8px;box-shadow:0 0 60px rgba(0,0,0,.8);cursor:default;">
   <p id="lightbox-caption" style="position:absolute;bottom:52px;left:50%;transform:translateX(-50%);max-width:min(90vw,720px);margin:0;padding:0 12px;color:#e8e8e8;font-size:.85rem;line-height:1.45;text-align:center;pointer-events:none;text-shadow:0 1px 8px rgba(0,0,0,.9);"></p>
   <button type="button" onclick="nextPhoto(event)" aria-label="Next" style="position:absolute;right:20px;top:50%;transform:translateY(-50%);background:rgba(255,209,0,.15);border:2px solid var(--y);color:var(--y);width:50px;height:50px;border-radius:50%;font-size:1.8rem;cursor:pointer;">›</button>
   <button type="button" onclick="closeLightbox(event)" aria-label="Close" style="position:absolute;top:20px;right:20px;background:rgba(255,209,0,.15);border:2px solid var(--y);color:var(--y);width:44px;height:44px;border-radius:50%;font-size:1.5rem;cursor:pointer;z-index:1;">✕</button>
@@ -4174,7 +4174,7 @@ ua:{
 };
 
 const SVCS = [
-  {id:'svc1',icon:'🚨',img:null,k:'svc1_t',dk:'svc1_d'},
+  {id:'svc1',icon:'🚨',img:'/assets/gallery/svc1-laweta-noca-skoda-warszawa-innser.jpg',k:'svc1_t',dk:'svc1_d'},
   {id:'svc2',icon:'🔌',img:'/assets/gallery/svc2-odpalanie-na-kable-warszawa-innser.jpg',k:'svc2_t',dk:'svc2_d'},
   {id:'svc3',icon:'🔋',img:'/assets/gallery/svc3-odpalanie-z-boostera-warszawa-innser.jpg',k:'svc3_t',dk:'svc3_d'},
   {id:'svc4',icon:'🛞',img:'/assets/gallery/svc4-wymiana-kola-warszawa-innser.jpg',k:'svc4_t',dk:'svc4_d'},
@@ -5347,14 +5347,23 @@ function SP(p,opts){
   if(typeof renderGoogleReviews==='function') renderGoogleReviews();
 }
 
-var imgs = ["/assets/gallery/jpg-62e60b37e1a4.jpg","/assets/gallery/svc2-odpalanie-na-kable-warszawa-innser.jpg","/assets/gallery/svc3-odpalanie-z-boostera-warszawa-innser.jpg","/assets/gallery/svc4-wymiana-kola-warszawa-innser.jpg","/assets/gallery/jpg-9f81b1ef5248.jpg"];
+var imgs = ["/assets/gallery/svc1-laweta-noca-skoda-warszawa-innser.jpg","/assets/gallery/svc2-odpalanie-na-kable-warszawa-innser.jpg","/assets/gallery/svc3-odpalanie-z-boostera-warszawa-innser.jpg","/assets/gallery/svc4-wymiana-kola-warszawa-innser.jpg","/assets/gallery/jpg-9f81b1ef5248.jpg"];
 function getSvcPhoto(svcId){
   var map={svc1:imgs[0],svc2:imgs[1],svc3:imgs[2],svc4:imgs[3],svc5:'/assets/gallery/svc5-awaryjne-otwieranie-auta-warszawa-innser.jpg',svc6:'/assets/gallery/svc6-laweta-noca-policja-suv-warszawa-innser.jpg',svc7:'/assets/gallery/svc7-skup-aut-laweta-noca-warszawa-innser.jpg',svc8:'/assets/gallery/svc8-skup-auta-na-czesci-laweta-warszawa-innser.jpg',svc9:'/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg'};
-  if(map[svcId])return map[svcId];
   for(var i=0;i<SVCS.length;i++){
     if(SVCS[i].id===svcId&&SVCS[i].img)return SVCS[i].img;
   }
+  if(map[svcId])return map[svcId];
   return null;
+}
+function svcCardAlt(s){
+  if(s&&s.id==='svc1'){
+    if(CL==='ru')return 'Эвакуатор в Варшаве 24/7 Warszawa INNSER';
+    if(CL==='ua')return 'Евакуатор у Варшаві 24/7 Warszawa INNSER';
+    if(CL==='en')return 'Tow truck Warsaw 24/7 INNSER';
+    return 'Pomoc drogowa Warszawa 24h INNSER';
+  }
+  return T[CL][s.k]+' Warszawa INNSER';
 }
 function svcDetailAltFromPage(page){
   var h1=page.querySelector('.svc-detail-hero h1[data-t]');
@@ -5383,7 +5392,7 @@ function buildSvcCard(s,from){
   from=from||'home';
   var photo = getSvcPhoto(s.id);
   var imgHTML = photo
-    ? '<div class="svcc-img"><img src="'+photo+'" alt="'+T[CL][s.k]+' Warszawa INNSER" width="360" height="220" loading="lazy"></div>'
+    ? '<div class="svcc-img"><img src="'+photo+'" alt="'+svcCardAlt(s)+'" width="360" height="220" loading="lazy"></div>'
     : '<div class="svcc-img svcc-img-icon">'+s.icon+'</div>';
   var phone = '<a href="tel:+48506001057" class="svcc-phone" onclick="event.stopPropagation()">📞 <span data-t="cta_btn">'+T[CL]['cta_btn']+'</span></a>';
   var href = innserPageHref(s.id);
@@ -6144,7 +6153,7 @@ function closeLightbox(e){
   lb.style.display='none';
   document.body.style.overflow='';
   var lbImg=document.getElementById('lightbox-img');
-  if(lbImg){ lbImg.removeAttribute('src'); lbImg.setAttribute('alt','INNSER — laweta Warszawa, zdjęcie'); }
+  if(lbImg){ lbImg.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=='; lbImg.setAttribute('alt','INNSER — laweta Warszawa, zdjęcie'); }
   var lbCap=document.getElementById('lightbox-caption');
   if(lbCap) lbCap.textContent='';
 }
