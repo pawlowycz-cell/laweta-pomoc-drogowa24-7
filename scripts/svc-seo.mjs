@@ -21,9 +21,17 @@ function decodeJsTranslation(s) {
     .replace(/\\\\/g, '\\');
 }
 
+/** Card photo alts for svc1 — titles stay unchanged; alt is independent of svc1_t. */
+const SVC1_CARD_ALT = {
+  ru: 'Эвакуатор в Варшаве 24/7 Warszawa INNSER',
+  ua: 'Евакуатор у Варшаві 24/7 Warszawa INNSER',
+  pl: 'Pomoc drogowa Warszawa 24h INNSER',
+  en: 'Tow truck Warsaw 24/7 INNSER',
+};
+
 /** Mirrors SVCS + getSvcPhoto defaults in innser-v6.html */
 export const SVC_DEFS = [
-  { id: 'svc1', icon: '🚨', img: null },
+  { id: 'svc1', icon: '🚨', img: '/assets/gallery/svc1-laweta-noca-skoda-warszawa-innser.jpg' },
   { id: 'svc2', icon: '🔌', img: '/assets/gallery/svc2-odpalanie-na-kable-warszawa-innser.jpg' },
   { id: 'svc3', icon: '🔋', img: '/assets/gallery/svc3-odpalanie-z-boostera-warszawa-innser.jpg' },
   { id: 'svc4', icon: '🛞', img: '/assets/gallery/svc4-wymiana-kola-warszawa-innser.jpg' },
@@ -54,8 +62,12 @@ export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
     const title = plain(extractField(langCl, `${s.id}_t`)) || s.id;
     const desc = plain(extractField(langCl, `${s.id}_d`)) || '';
     const href = `/${pathSeg}/${s.id}/`;
+    const alt =
+      s.id === 'svc1'
+        ? SVC1_CARD_ALT[langCl] || SVC1_CARD_ALT.pl
+        : `${title} Warszawa INNSER`;
     const imgHTML = s.img
-      ? `<div class="svcc-img"><img src="${esc(s.img)}" alt="${esc(title)} Warszawa INNSER" width="360" height="220" loading="lazy"></div>`
+      ? `<div class="svcc-img"><img src="${esc(s.img)}" alt="${esc(alt)}" width="360" height="220" loading="lazy"></div>`
       : `<div class="svcc-img svcc-img-icon">${s.icon}</div>`;
     const phone = `<a href="tel:+48506001057" class="svcc-phone" onclick="event.stopPropagation()">📞 <span data-t="cta_btn">${esc(cta)}</span></a>`;
     const idAttr = from === 'home' ? ` id="${s.id}"` : '';
