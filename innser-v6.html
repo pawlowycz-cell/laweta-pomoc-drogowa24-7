@@ -4625,6 +4625,7 @@ function goLang(l){
   if (parts.length && LANG[parts[0]]) parts[0] = seg;
   else parts = [seg];
   if (parts.length===2 && innserIsPricesTail(parts[1])) parts[1]=innserPricesTail(seg);
+  if (parts.length===2) parts[1]=innserExtraTail(parts[1], seg);
   u.pathname = '/' + parts.join('/') + '/';
   location.href = u.toString();
 }
@@ -4634,6 +4635,32 @@ function innserPricesTail(seg){
 }
 function innserIsPricesTail(tail){
   return tail==='prices'||tail===INNSER_PRICES_PATH.pl||tail===INNSER_PRICES_PATH.en||tail===INNSER_PRICES_PATH.ru||tail===INNSER_PRICES_PATH.uk;
+}
+var INNSER_EXTRA_PAGES={
+  'xl-cheap':{pl:'tania-laweta-warszawa',en:'cheap-tow-truck-warsaw',ru:'deshevyj-evakuator-varshava',uk:'deshevyj-evakuator-varshava'},
+  'xl-truck':{pl:'odpalanie-ciezarowek-tir-warszawa',en:'truck-jump-start-warsaw',ru:'prikurit-gruzovik-tir-varshava',uk:'prykuryty-vantazhivku-tir-varshava'},
+  'xl-night':{pl:'nocna-pomoc-drogowa-warszawa',en:'night-tow-truck-warsaw',ru:'evakuator-nochyu-varshava',uk:'evakuator-vnochi-varshava'},
+  'xl-lock-wola':{pl:'awaryjne-otwieranie-samochodu-wola',en:'svc5',ru:'svc5',uk:'svc5'},
+  'xl-lock-piastow':{pl:'awaryjne-otwieranie-samochodu-piastow',en:'svc5',ru:'svc5',uk:'svc5'},
+  'xl-jump-mokotow':{pl:'odpalanie-samochodu-mokotow',en:'svc3',ru:'svc3',uk:'svc3'}
+};
+function innserExtraPageId(seg, tail){
+  for (var id in INNSER_EXTRA_PAGES){
+    if(INNSER_EXTRA_PAGES[id][seg]===tail && (id.indexOf('xl-lock')!==0 && id!=='xl-jump-mokotow' || seg==='pl')) return id;
+  }
+  return '';
+}
+function innserExtraTail(tail, seg){
+  for (var id in INNSER_EXTRA_PAGES){
+    var map=INNSER_EXTRA_PAGES[id];
+    var plOnly=id.indexOf('xl-lock')===0||id==='xl-jump-mokotow';
+    if(plOnly){
+      if(tail===map.pl) return map[seg]||map.pl;
+      continue;
+    }
+    for (var s in map){ if(map[s]===tail) return map[seg]||map.pl; }
+  }
+  return tail;
 }
 var INNSER_NAV_PAGES={services:1,prices:1,about:1,contact:1,partners:1,districts:1};
 var __innserDistrictSlug='';
@@ -4758,6 +4785,10 @@ function parsePathToPage(){
     if(rest.length===1&&a==='trasy') return {langSeg:langSeg,pageId:'roads'};
     if(rest.length===2&&a==='trasy'&&/^[a-z0-9-]+$/.test(b)) return {langSeg:langSeg,pageId:'road',roadSlug:b};
     if(rest.length===1&&/^svc\d+$/.test(a)) return {langSeg:langSeg,pageId:a};
+    if(rest.length===1){
+      var extraId=innserExtraPageId(langSeg, a);
+      if(extraId) return {langSeg:langSeg,pageId:extraId};
+    }
     if(rest.length===1&&a==='gallery') return {langSeg:langSeg,pageId:'gallery'};
     if(rest.length===1&&a==='polityka-prywatnosci') return {langSeg:langSeg,pageId:'privacy'};
     if(rest.length===1&&a==='map') return {langSeg:langSeg,pageId:'about'};
@@ -4816,6 +4847,7 @@ function syncUrlToPage(p,push){
     else if(p==='prices') path='/'+seg+'/'+innserPricesTail(seg)+'/';
     else if(INNSER_NAV_PAGES[p]) path='/'+seg+'/'+p+'/';
     else if(/^svc\d+$/.test(p)) path='/'+seg+'/'+p+'/';
+    else if(INNSER_EXTRA_PAGES[p]) path='/'+seg+'/'+INNSER_EXTRA_PAGES[p][seg]+'/';
     syncLangSwitcherHrefs(p);
     var locNorm=norm(location.pathname);
     var pathNorm=norm(path);
@@ -4848,6 +4880,7 @@ function innserPathTailFromPageId(p, seg){
   if(p==='prices') return innserPricesTail(seg || (CL==='ua'?'uk':CL));
   if(INNSER_NAV_PAGES[p]) return p;
   if(/^svc\d+$/.test(p)) return p;
+  if(INNSER_EXTRA_PAGES[p]) return INNSER_EXTRA_PAGES[p][seg || (CL==='ua'?'uk':CL)]||'';
   return '';
 }
 function syncLangSwitcherHrefs(pageId){
@@ -4855,7 +4888,7 @@ function syncLangSwitcherHrefs(pageId){
   document.querySelectorAll('a.lb[id^="lb-"]').forEach(function(a){
     var id=a.id.replace(/^lb-/,'');
     var seg=id==='ua'?'uk':id;
-    var tail=pid==='prices'?innserPricesTail(seg):innserPathTailFromPageId(pid);
+    var tail=pid==='prices'?innserPricesTail(seg):(INNSER_EXTRA_PAGES[pid]?INNSER_EXTRA_PAGES[pid][seg]:innserPathTailFromPageId(pid, seg));
     a.setAttribute('href', tail?'/'+seg+'/'+tail+'/':'/'+seg+'/');
   });
 }
@@ -5150,6 +5183,8 @@ function applyRouteSeo(pageSlug){
     setMeta('meta[property="og:description"]','content',ric.idxSeoD);
     setMeta('meta[name="twitter:title"]','content',ric.idxSeoT);
     setMeta('meta[name="twitter:description"]','content',ric.idxSeoD);
+  } else if(String(pageSlug||'').indexOf('xl-')===0){
+    return;
   } else if(pageSlug==='privacy'&&t.priv_seo_title){
     setDocumentTitle(t.priv_seo_title);
     setMeta('meta[name="description"]','content',t.priv_seo_desc||'');
@@ -6252,7 +6287,7 @@ function innserRoutePageId(){
 /** Back button only on /lang/svcN/ — never on home or other routes. */
 function updateBackBtn(page){
   var pageId=(page!=null&&page!=='')?String(page):innserRoutePageId();
-  var isSvc=/^svc\d+$/.test(pageId||'');
+  var isSvc=/^svc\d+$/.test(pageId||'')||String(pageId||'').indexOf('xl-')===0;
   document.body.classList.toggle('show-back', isSvc);
   var seg=innserLangPathSeg();
   var raw=(T[CL]&&T[CL].back_home)||'← Home';
@@ -6265,7 +6300,7 @@ function updateBackBtn(page){
       lab.textContent=raw;
     }
     backBtn.setAttribute('aria-label', raw);
-    var host=backBtn.closest('.page[id^="p-svc"]');
+    var host=backBtn.closest('.page[id^="p-svc"], .page[id^="p-xl-"]');
     var svcId=host?host.id.replace(/^p-/,''):'';
     var active=isSvc && svcId===pageId;
     backBtn.setAttribute('aria-hidden', active?'false':'true');
@@ -6274,8 +6309,11 @@ function updateBackBtn(page){
       backBtn.removeAttribute('data-home-href');
       return;
     }
-    backBtn.setAttribute('data-home-href','/'+seg+'/#'+svcId);
-    backBtn.onclick=function(){ innserGoHomeToSvc(svcId); };
+    backBtn.setAttribute('data-home-href','/'+seg+'/');
+    backBtn.onclick=function(){
+      if(/^svc\d+$/.test(svcId)) innserGoHomeToSvc(svcId);
+      else location.href='/'+seg+'/';
+    };
   });
 }
 function syncPageBackBtn(){

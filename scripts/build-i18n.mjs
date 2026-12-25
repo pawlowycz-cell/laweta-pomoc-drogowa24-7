@@ -45,6 +45,16 @@ import {
   keepArticleJsonLdForSlug,
 } from './svc-seo.mjs';
 import {
+  extraPublicTail,
+  extraRoutesForSeg,
+  extraSeoLinks,
+  extraJsonLd,
+  extraSlugList,
+  injectDiscoveryLinks,
+  renderExtraPage,
+  sitemapExtraXml,
+} from './extra-landing-pages.mjs';
+import {
   getSvcReviews,
   getHomeReviews,
   getPartnersReviews,
@@ -92,6 +102,8 @@ function isPricesTail(tail) {
 function publicRouteTail(tail, seg) {
   const trimmed = String(tail || '').replace(/^\/+|\/+$/g, '');
   if (isPricesTail(trimmed)) return PRICES_TAILS[seg] || PRICES_TAILS.pl;
+  const extra = extraPublicTail(trimmed, seg);
+  if (extra) return extra;
   return trimmed;
 }
 
@@ -2208,6 +2220,9 @@ function appendTrailingSlashRedirects(redirects, html) {
       if (svc === 'svc10') continue;
       redirects.push({ source: `/${seg}/${svc}`, destination: `/${seg}/${svc}/`, permanent: true });
     }
+    for (const extra of extraSlugList().filter((row) => row.seg === seg)) {
+      redirects.push({ source: `/${seg}/${extra.slug}`, destination: `/${seg}/${extra.slug}/`, permanent: true });
+    }
     for (const slug of blogSlugs) {
       redirects.push({
         source: `/${seg}/blog/${slug}`,
@@ -2252,6 +2267,9 @@ function appendTrailingSlashNetlify(lines, html) {
     for (const svc of svcIds) {
       if (svc === 'svc10') continue;
       lines.push(`/${seg}/${svc}  /${seg}/${svc}/  301`);
+    }
+    for (const extra of extraSlugList().filter((row) => row.seg === seg)) {
+      lines.push(`/${seg}/${extra.slug}  /${seg}/${extra.slug}/  301`);
     }
     lines.push(`/${seg}/svc10  /${seg}/svc9/  301`);
     lines.push(`/${seg}/svc10/  /${seg}/svc9/  301`);
@@ -2379,6 +2397,7 @@ ${alt}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urlChunks.join('\n')}
+${sitemapExtraXml(lastmod)}
 </urlset>
 `;
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), xml, 'utf8');
@@ -2471,6 +2490,9 @@ function writeNetlifyRedirects(html) {
     lines.push(`/${seg}/blog/*/  /${seg}/blog/:splat/index.html  200`);
     for (const svc of svcIds) {
       lines.push(`/${seg}/${svc}/  /${seg}/${svc}/index.html  200`);
+    }
+    for (const extra of extraSlugList().filter((row) => row.seg === seg)) {
+      lines.push(`/${seg}/${extra.slug}/  /${seg}/${extra.slug}/index.html  200`);
     }
     for (const dslug of distSlugs) {
       lines.push(`/${seg}/dzielnice/${dslug}/  /${seg}/dzielnice/${dslug}/index.html  200`);
@@ -2566,6 +2588,9 @@ function writeVercelProjectJson(html) {
     for (const svc of svcIds) {
       if (svc === 'svc10') continue;
       rewrites.push({ source: `/${seg}/${svc}/`, destination: `/${seg}/${svc}/index.html` });
+    }
+    for (const extra of extraSlugList().filter((row) => row.seg === seg)) {
+      rewrites.push({ source: `/${seg}/${extra.slug}/`, destination: `/${seg}/${extra.slug}/index.html` });
     }
     for (const dslug of distSlugs) {
       rewrites.push({
@@ -2831,6 +2856,95 @@ function escapeHtmlAttr(s) {
     .replace(/</g, '&lt;');
 }
 
+function injectExtraDiscoveryLinks() {
+  const jobs = [
+    ['services', 'services'],
+    ['svc1', 'svc1'],
+    ['svc6', 'svc6'],
+  ];
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    for (const [tail, kind] of jobs) {
+      const file = path.join(OUT, seg, tail, 'index.html');
+      if (!fs.existsSync(file)) continue;
+      const html = fs.readFileSync(file, 'utf8');
+      fs.writeFileSync(file, injectDiscoveryLinks(html, seg, kind), 'utf8');
+    }
+  }
+  const plJobs = [
+    ['svc5', 'svc5'],
+    ['svc3', 'svc3'],
+    [path.join('dzielnice', 'wola'), 'wola'],
+    [path.join('dzielnice', 'mokotow'), 'mokotow'],
+    [path.join('dzielnice', 'piastow'), 'piastow'],
+  ];
+  for (const [tail, kind] of plJobs) {
+    const file = path.join(OUT, 'pl', tail, 'index.html');
+    if (!fs.existsSync(file)) {
+      console.warn('Missing page for extra link inject:', file);
+      continue;
+    }
+    const html = fs.readFileSync(file, 'utf8');
+    const next = injectDiscoveryLinks(html, 'pl', kind);
+    if (next === html) console.warn('Extra link inject made no change:', kind);
+    fs.writeFileSync(file, next, 'utf8');
+  }
+}
+
+function writeExtraLandingPages(raw) {
+  let n = 0;
+  for (const key of Object.keys(LOCALES)) {
+    const L = LOCALES[key];
+    const seg = L.pathSeg;
+    const baseHtml = fs.readFileSync(path.join(OUT, seg, 'index.html'), 'utf8');
+    for (const route of extraRoutesForSeg(seg)) {
+      const rendered = renderExtraPage(route, seg);
+      let html = baseHtml;
+      html = html.replace(
+        /<!--innser-seo-links-->[\s\S]*?<!--\/innser-seo-links-->/,
+        `<!--innser-seo-links-->\n${extraSeoLinks(route, seg)}\n<!--/innser-seo-links-->`
+      );
+      const pageUrl = `${SITE}/${seg}/${route.slug}/`;
+      html = html.replace(
+        /<meta property="og:url" id="innser-og-url" content="[^"]*">/,
+        `<meta property="og:url" id="innser-og-url" content="${pageUrl}">`
+      );
+      const title = escHtmlAttr(rendered.copy.title);
+      const desc = escHtmlAttr(rendered.copy.desc);
+      html = html.replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`);
+      html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${title}">`);
+      html = html.replace(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${title}">`);
+      html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${desc}">`);
+      html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${desc}">`);
+      html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${desc}">`);
+      html = stripFaqJsonLd(html);
+      html = stripHowToJsonLd(html);
+      html = stripArticleJsonLd(html);
+      html = stripServiceJsonLdOnDeepRoute(html, route.id);
+      html = html.replace('</head>', `${extraJsonLd(route, seg, rendered.copy)}\n</head>`);
+      if (!html.includes('id="p-home"') && !html.includes(`id="p-${route.id}"`)) {
+        throw new Error('extra page shell missing home marker for ' + route.slug);
+      }
+      if (!html.includes('id="google-reviews-global"')) {
+        throw new Error('reviews marker missing for extra page ' + route.slug);
+      }
+      html = html.replace(
+        '<section class="sec" id="google-reviews-global"',
+        `${rendered.html}\n<section class="sec" id="google-reviews-global"`
+      );
+      html = pruneInactivePages(html, route.id);
+      html = patchHtmlLinkHrefs(html, seg);
+      html = patchLangSwitcher(html, seg, route.slug);
+      html = patchLocaleHomeUrls(html, seg);
+      html = stripGeoScripts(html, seg);
+      const dir = path.join(OUT, seg, route.slug);
+      fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+      n++;
+    }
+  }
+  console.log(`Wrote ${n} extra landing pages`);
+}
+
 async function main() {
   if (!fs.existsSync(SRC)) {
     console.error('Missing source:', SRC);
@@ -2875,6 +2989,8 @@ async function main() {
   }
 
   writeDeepRouteHtmlCopies(raw);
+  injectExtraDiscoveryLinks();
+  writeExtraLandingPages(raw);
   removeLegacyPricesOrphans();
   removeRetiredSvcOrphans();
   removeRetiredBlogOrphans();
