@@ -1198,6 +1198,36 @@
       "permanent": true
     },
     {
+      "source": "/pl/tania-laweta-warszawa",
+      "destination": "/pl/tania-laweta-warszawa/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/odpalanie-ciezarowek-tir-warszawa",
+      "destination": "/pl/odpalanie-ciezarowek-tir-warszawa/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/nocna-pomoc-drogowa-warszawa",
+      "destination": "/pl/nocna-pomoc-drogowa-warszawa/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/awaryjne-otwieranie-samochodu-wola",
+      "destination": "/pl/awaryjne-otwieranie-samochodu-wola/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/awaryjne-otwieranie-samochodu-piastow",
+      "destination": "/pl/awaryjne-otwieranie-samochodu-piastow/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/odpalanie-samochodu-mokotow",
+      "destination": "/pl/odpalanie-samochodu-mokotow/",
+      "permanent": true
+    },
+    {
       "source": "/pl/blog/b4",
       "destination": "/pl/blog/b4/",
       "permanent": true
@@ -1545,6 +1575,21 @@
     {
       "source": "/en/svc9",
       "destination": "/en/svc9/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cheap-tow-truck-warsaw",
+      "destination": "/en/cheap-tow-truck-warsaw/",
+      "permanent": true
+    },
+    {
+      "source": "/en/truck-jump-start-warsaw",
+      "destination": "/en/truck-jump-start-warsaw/",
+      "permanent": true
+    },
+    {
+      "source": "/en/night-tow-truck-warsaw",
+      "destination": "/en/night-tow-truck-warsaw/",
       "permanent": true
     },
     {
@@ -1898,6 +1943,21 @@
       "permanent": true
     },
     {
+      "source": "/ru/deshevyj-evakuator-varshava",
+      "destination": "/ru/deshevyj-evakuator-varshava/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/prikurit-gruzovik-tir-varshava",
+      "destination": "/ru/prikurit-gruzovik-tir-varshava/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/evakuator-nochyu-varshava",
+      "destination": "/ru/evakuator-nochyu-varshava/",
+      "permanent": true
+    },
+    {
       "source": "/ru/blog/b4",
       "destination": "/ru/blog/b4/",
       "permanent": true
@@ -2248,6 +2308,21 @@
       "permanent": true
     },
     {
+      "source": "/uk/deshevyj-evakuator-varshava",
+      "destination": "/uk/deshevyj-evakuator-varshava/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/prykuryty-vantazhivku-tir-varshava",
+      "destination": "/uk/prykuryty-vantazhivku-tir-varshava/",
+      "permanent": true
+    },
+    {
+      "source": "/uk/evakuator-vnochi-varshava",
+      "destination": "/uk/evakuator-vnochi-varshava/",
+      "permanent": true
+    },
+    {
       "source": "/uk/blog/b4",
       "destination": "/uk/blog/b4/",
       "permanent": true
@@ -2580,6 +2655,30 @@
       "destination": "/pl/svc9/index.html"
     },
     {
+      "source": "/pl/tania-laweta-warszawa/",
+      "destination": "/pl/tania-laweta-warszawa/index.html"
+    },
+    {
+      "source": "/pl/odpalanie-ciezarowek-tir-warszawa/",
+      "destination": "/pl/odpalanie-ciezarowek-tir-warszawa/index.html"
+    },
+    {
+      "source": "/pl/nocna-pomoc-drogowa-warszawa/",
+      "destination": "/pl/nocna-pomoc-drogowa-warszawa/index.html"
+    },
+    {
+      "source": "/pl/awaryjne-otwieranie-samochodu-wola/",
+      "destination": "/pl/awaryjne-otwieranie-samochodu-wola/index.html"
+    },
+    {
+      "source": "/pl/awaryjne-otwieranie-samochodu-piastow/",
+      "destination": "/pl/awaryjne-otwieranie-samochodu-piastow/index.html"
+    },
+    {
+      "source": "/pl/odpalanie-samochodu-mokotow/",
+      "destination": "/pl/odpalanie-samochodu-mokotow/index.html"
+    },
+    {
       "source": "/pl/dzielnice/mokotow/",
       "destination": "/pl/dzielnice/mokotow/index.html"
     },
@@ -2854,6 +2953,18 @@
     {
       "source": "/en/svc9/",
       "destination": "/en/svc9/index.html"
+    },
+    {
+      "source": "/en/cheap-tow-truck-warsaw/",
+      "destination": "/en/cheap-tow-truck-warsaw/index.html"
+    },
+    {
+      "source": "/en/truck-jump-start-warsaw/",
+      "destination": "/en/truck-jump-start-warsaw/index.html"
+    },
+    {
+      "source": "/en/night-tow-truck-warsaw/",
+      "destination": "/en/night-tow-truck-warsaw/index.html"
     },
     {
       "source": "/en/dzielnice/mokotow/",
@@ -3132,6 +3243,18 @@
       "destination": "/ru/svc9/index.html"
     },
     {
+      "source": "/ru/deshevyj-evakuator-varshava/",
+      "destination": "/ru/deshevyj-evakuator-varshava/index.html"
+    },
+    {
+      "source": "/ru/prikurit-gruzovik-tir-varshava/",
+      "destination": "/ru/prikurit-gruzovik-tir-varshava/index.html"
+    },
+    {
+      "source": "/ru/evakuator-nochyu-varshava/",
+      "destination": "/ru/evakuator-nochyu-varshava/index.html"
+    },
+    {
       "source": "/ru/dzielnice/mokotow/",
       "destination": "/ru/dzielnice/mokotow/index.html"
     },
@@ -3406,6 +3529,18 @@
     {
       "source": "/uk/svc9/",
       "destination": "/uk/svc9/index.html"
+    },
+    {
+      "source": "/uk/deshevyj-evakuator-varshava/",
+      "destination": "/uk/deshevyj-evakuator-varshava/index.html"
+    },
+    {
+      "source": "/uk/prykuryty-vantazhivku-tir-varshava/",
+      "destination": "/uk/prykuryty-vantazhivku-tir-varshava/index.html"
+    },
+    {
+      "source": "/uk/evakuator-vnochi-varshava/",
+      "destination": "/uk/evakuator-vnochi-varshava/index.html"
     },
     {
       "source": "/uk/dzielnice/mokotow/",
