@@ -506,13 +506,13 @@ const COPY = {
     indexDesc: 'Pomoc drogowa INNSER w dzielnicach Warszawy i miastach podmiejskich (Ząbki, Marki, Otwock, Pruszków, Piaseczno…). Wybierz swój rejon — dojazd 24h.',
     seoTitle: (n) =>
       n === 'Śródmieście'
-        ? 'Laweta Śródmieście (centrum) 24h | 506-001-057 | Szybki dojazd 20 min | INNSER'
-        : `Laweta ${n} 24h | 506-001-057 | Szybki dojazd 20 min | INNSER`,
+        ? 'Pomoc Drogowa Śródmieście (centrum Warszawy) 24h | 506-001-057 | Szybki dojazd 20 min | INNSER'
+        : `Pomoc Drogowa ${n} 24h | 506-001-057 | Szybki dojazd 20 min | INNSER`,
     seoDesc: (n, kind) =>
       isSuburb(kind)
         ? `Laweta i pomoc drogowa ${n} 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`
         : `Laweta i pomoc drogowa ${n}, Warszawa 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Dzielnice i okolice — laweta 24h | INNSER',
+    indexSeoTitle: 'Dzielnice i okolice — pomoc drogowa 24h | INNSER',
     indexSeoDesc:
       'Pomoc drogowa i laweta w dzielnicach Warszawy i miastach podmiejskich — Ząbki, Marki, Piaseczno, Pruszków, Otwock. INNSER 24/7, 506-001-057.',
   },
@@ -532,7 +532,7 @@ const COPY = {
     indexDesc: 'INNSER roadside assistance in Warsaw districts and suburbs (Ząbki, Marki, Otwock, Pruszków, Piaseczno…). Pick your area — 24/7 arrival.',
     seoTitle: (n) =>
       n === 'Śródmieście'
-        ? 'Tow Truck Śródmieście (centre) 24/7 | 506-001-057 | Arrival in 20 min | INNSER'
+        ? 'Tow Truck Śródmieście (Warsaw centre) 24/7 | 506-001-057 | Arrival in 20 min | INNSER'
         : `Tow Truck ${n} 24/7 | 506-001-057 | Arrival in 20 min | INNSER`,
     seoDesc: (n, kind) =>
       isSuburb(kind)
@@ -558,7 +558,7 @@ const COPY = {
     indexDesc: 'INNSER в районах Варшавы и пригородах (Зомбки, Марки, Отвоцк, Прушкув, Пясечно…). Выберите свой — приезд 24/7.',
     seoTitle: (n) =>
       n === 'Срудместье'
-        ? 'Эвакуатор Срудместье (центр) 24/7 | Разговариваем на Русском | 506-001-057 | INNSER'
+        ? 'Эвакуатор Срудместье (центр Варшавы) 24/7 | Разговариваем на Русском | 506-001-057 | INNSER'
         : `Эвакуатор ${n} 24/7 | Разговариваем на Русском | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       n === 'Срудместье'
@@ -583,7 +583,7 @@ const COPY = {
     indexDesc: 'INNSER у районах Варшави та передмістях (Зомбки, Маркі, Отвоцьк, Прушкув, Пясечно…). Оберіть свій — приїзд 24/7.',
     seoTitle: (n) =>
       n === 'Середмістя'
-        ? 'Евакуатор Середмістя (центр) 24/7 | Розмовляємо Українською | 506-001-057 | INNSER'
+        ? 'Евакуатор Середмістя (центр Варшави) 24/7 | Розмовляємо Українською | 506-001-057 | INNSER'
         : `Евакуатор ${n} 24/7 | Розмовляємо Українською | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `Евакуатор у районі ${n} — приїзд 15–20 хв, 24/7. Говоримо українською. Ціна від 250 зл. INNSER: 506-001-057.`,

@@ -893,7 +893,7 @@ function seoMetaForTail(raw, localePathSeg, tail) {
     const kw = extractTranslationField(raw, langCl, `${id}_keywords`);
     if (!title) return null;
     return {
-      title: id === 'svc1' && (langCl === 'ru' || langCl === 'ua') ? tabTitleCase(title) : seoPageTitle(title),
+      title: id === 'svc1' && (langCl === 'ru' || langCl === 'ua' || langCl === 'en') ? tabTitleCase(title) : seoPageTitle(title),
       desc: truncSeoDesc(desc),
       kw,
     };

@@ -172,10 +172,10 @@ const COPY = {
     linkLaweta: (n) => `Laweta ${n}`,
     indexTitle: 'Laweta Warszawa — trasy i autostrady',
     indexDesc: 'Pomoc drogowa INNSER na A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 i obwodnicy Warszawy. Wybierz trasę — dojazd 24h.',
-    seoTitle: (n) => `Laweta na trasie ${n} 24h | 506-001-057 | INNSER`,
+    seoTitle: (n) => `Pomoc Drogowa na trasie ${n} 24h | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `Laweta i holowanie na ${n} przy Warszawie 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Trasy A2, S2, S7, S8 — laweta 24h | INNSER',
+    indexSeoTitle: 'Trasy A2, S2, S7, S8 — pomoc drogowa 24h | INNSER',
     indexSeoDesc:
       'Pomoc drogowa i laweta na autostradach i drogach wokół Warszawy — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.',
   },
