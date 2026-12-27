@@ -60,7 +60,6 @@ export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
   const cta = plain(extractField(langCl, 'cta_btn')) || '506-001-057';
   return SVC_DEFS.map((s) => {
     const title = plain(extractField(langCl, `${s.id}_t`)) || s.id;
-    const desc = plain(extractField(langCl, `${s.id}_d`)) || '';
     const href = `/${pathSeg}/${s.id}/`;
     const alt =
       s.id === 'svc1'
@@ -75,7 +74,7 @@ export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
       `<article class="svcc rv svc-clickable"${idAttr} data-page="${s.id}" data-svc-from="${esc(from)}">` +
       imgHTML +
       `<div class="svcc-body"><h3><a href="${href}" data-t="${s.id}_t">${esc(title)}</a></h3>` +
-      `<p data-t="${s.id}_d">${esc(desc)}</p>${phone}</div></article>`
+      `${phone}</div></article>`
     );
   }).join('');
 }
