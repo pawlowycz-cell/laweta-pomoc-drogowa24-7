@@ -997,28 +997,28 @@ function seoMetaForTail(raw, localePathSeg, tail) {
 const NAV_TITLE_OVERRIDE = {
   pl: {
     services: 'Usługi INNSER: laweta, odpalanie, holowanie 24h | 506-001-057',
-    prices: 'Ceny pomocy drogowej w Warszawie | INNSER',
+    prices: 'Pomoc Drogowa Warszawa Cena | Kalkulator za km | Policz koszt sam | 506-001-057 | INNSER',
     about: 'O firmie INNSER — pomoc drogowa w Warszawie 24h',
     map: 'Strefa obsługi INNSER — dzielnice i okolice',
     contact: 'Kontakt INNSER — 506-001-057, WhatsApp, Telegram, Viber',
   },
   ru: {
     services: 'Услуги INNSER: лавета, прикурка, эвакуация 24/7 | 506-001-057',
-    prices: 'Цены на эвакуатор в Варшаве | INNSER',
+    prices: 'Эвакуатор Варшава Цена | Калькулятор по км | Посчитай стоимость сам | 506-001-057 | INNSER',
     about: 'О компании INNSER — эвакуатор в Варшаве 24/7',
     map: 'Зона обслуживания INNSER — районы и пригороды',
     contact: 'Контакты INNSER — 506-001-057, WhatsApp, Telegram, Viber',
   },
   ua: {
     services: 'Послуги INNSER: лафета, прикур, евакуація 24/7 | 506-001-057',
-    prices: 'Ціни на евакуатор у Варшаві | INNSER',
+    prices: 'Евакуатор Варшава Ціна | Калькулятор за км | Порахуй вартість сам | 506-001-057 | INNSER',
     about: 'Про компанію INNSER — евакуатор у Варшаві 24/7',
     map: 'Зона обслуговування INNSER — райони та передмістя',
     contact: 'Контакти INNSER — 506-001-057, WhatsApp, Telegram, Viber',
   },
   en: {
     services: 'INNSER services: flatbed, jump start, towing 24/7 | 506-001-057',
-    prices: 'Tow truck prices in Warsaw | INNSER',
+    prices: 'Tow Truck Warsaw Price | Per-km Calculator | Check the Cost Yourself | 506-001-057 | INNSER',
     about: 'About INNSER — tow truck in Warsaw 24/7',
     map: 'INNSER service area — districts and suburbs',
     contact: 'INNSER contact — 506-001-057, WhatsApp, Telegram, Viber',
