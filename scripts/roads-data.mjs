@@ -1,6 +1,7 @@
 /** Highways / national roads near Warsaw — landing pages (/pl/trasy/{slug}/). */
 
 import { renderRoadRichHtml } from './roads-content.mjs';
+import { injectHomeLinkInFirstLead } from './home-lead-link.mjs';
 
 const LANGS = ['pl', 'en', 'ru', 'ua'];
 
@@ -161,7 +162,7 @@ function roadName(slug, lang) {
 
 const COPY = {
   pl: {
-    h1: (n) => `Laweta ${n} — pomoc drogowa 24h | Warszawa`,
+    h1: (n) => n,
     intro: (n, f) =>
       `INNSER — tania laweta i pomoc drogowa na trasie ${n}. Obszar: ${f}. Dojazd 15–20 minut, całodobowo.`,
     p2: (n) =>
@@ -171,15 +172,15 @@ const COPY = {
     linkLaweta: (n) => `Laweta ${n}`,
     indexTitle: 'Laweta Warszawa — trasy i autostrady',
     indexDesc: 'Pomoc drogowa INNSER na A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 i obwodnicy Warszawy. Wybierz trasę — dojazd 24h.',
-    seoTitle: (n) => `Laweta ${n} — pomoc drogowa 24h | INNSER`,
+    seoTitle: (n) => `Pomoc Drogowa na trasie ${n} 24h | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `Laweta i holowanie na ${n} przy Warszawie 24/7. Holowanie od 250 zł, dojazd 15–20 min. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Laweta Warszawa — trasy A2 S2 S7 S8 24/7 | INNSER',
+    indexSeoTitle: 'Trasy A2, S2, S7, S8 — pomoc drogowa 24h | INNSER',
     indexSeoDesc:
       'Pomoc drogowa i laweta na autostradach i drogach wokół Warszawy — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.',
   },
   en: {
-    h1: (n) => `Tow truck ${n} — roadside assistance 24/7 | Warsaw`,
+    h1: (n) => n,
     intro: (n, f) =>
       `INNSER — affordable tow truck and roadside help on ${n}. We know ${f}. Arrival 15–20 minutes, 24/7.`,
     p2: (n) =>
@@ -189,10 +190,10 @@ const COPY = {
     linkLaweta: (n) => `Tow truck ${n}`,
     indexTitle: 'Tow truck Warsaw — highways & roads',
     indexDesc: 'INNSER roadside assistance on A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 and the Warsaw ring. Pick a road — 24/7 arrival.',
-    seoTitle: (n) => `Tow truck ${n} — 24/7 roadside help | INNSER`,
+    seoTitle: (n) => `Tow Truck on ${n} 24/7 | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `Towing on ${n} near Warsaw 24/7. From 250 PLN, 15–20 min ETA. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Tow truck Warsaw — A2 S2 S7 S8 roads 24/7 | INNSER',
+    indexSeoTitle: 'Roads A2, S2, S7, S8 — tow truck 24/7 | INNSER',
     indexSeoDesc:
       'Roadside assistance on motorways and roads around Warsaw — A2, S2, S7, S8, S17, DK50. INNSER 24/7, 506-001-057.',
   },
@@ -207,10 +208,10 @@ const COPY = {
     linkLaweta: (n) => n,
     indexTitle: 'Трассы у Варшавы',
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 и окружной Варшавы. Выберите трассу — приезд 24/7.',
-    seoTitle: (n) => `${n} — трасса у Варшавы 24/7 | INNSER`,
+    seoTitle: (n) => `Эвакуатор на трассе ${n} 24/7 | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `${n}: помощь на трассе 24/7, приезд 15–20 мин. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Трассы у Варшавы | INNSER',
+    indexSeoTitle: 'Трассы A2, S2, S7, S8 — эвакуатор 24/7 | INNSER',
     indexSeoDesc:
       'Трассы вокруг Варшавы — A2, S2, S7, S8, S17, DK50. Эвакуатор: /ru/ и /ru/svc1/. Лавета Варшава: /ru/svc6/. INNSER 24/7.',
   },
@@ -225,10 +226,10 @@ const COPY = {
     linkLaweta: (n) => n,
     indexTitle: 'Траси біля Варшави',
     indexDesc: 'INNSER на A2, S2, S7, S8, S17, S79, DK7, DK8, DK17, DK50 та об’їзній Варшави. Оберіть трасу — приїзд 24/7.',
-    seoTitle: (n) => `${n} — траса біля Варшави 24/7 | INNSER`,
+    seoTitle: (n) => `Евакуатор на трасі ${n} 24/7 | 506-001-057 | INNSER`,
     seoDesc: (n) =>
       `${n}: допомога на трасі 24/7, приїзд 15–20 хв. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER: 506-001-057.`,
-    indexSeoTitle: 'Траси біля Варшави | INNSER',
+    indexSeoTitle: 'Траси A2, S2, S7, S8 — евакуатор 24/7 | INNSER',
     indexSeoDesc:
       'Траси навколо Варшави — A2, S2, S7, S8, S17, DK50. Евакуатор: /uk/ і /uk/svc1/. Лафета Варшава: /uk/svc6/. INNSER 24/7.',
   },
@@ -342,7 +343,7 @@ export function renderRoadStaticHtml(lang, slug, localePathSeg) {
   return `<article class="dist-article">
 <nav class="dist-crumb" aria-label="Breadcrumb"><a href="/${seg}/">${esc(homeLabel)}</a> · <a href="/${seg}/trasy/">${esc(roadsLabel)}</a> · <span>${esc(n)}</span></nav>
 <h1 class="sh">${esc(c.h1(n))}</h1>
-${renderRoadRichHtml(lang, slug)}
+${injectHomeLinkInFirstLead(renderRoadRichHtml(lang, slug), lang, seg)}
 <h2 class="ar-title">${esc(c.svc)}</h2>
 <ul class="dist-links">${svcItems}</ul>
 <h2 class="ar-title">${esc(c.near(n))}</h2>
