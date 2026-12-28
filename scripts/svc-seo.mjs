@@ -39,7 +39,7 @@ export const SVC_DEFS = [
   { id: 'svc6', icon: '🚛', img: '/assets/gallery/svc6-laweta-noca-policja-suv-warszawa-innser.jpg' },
   { id: 'svc7', icon: '💵', img: '/assets/gallery/svc7-skup-aut-laweta-noca-warszawa-innser.jpg' },
   { id: 'svc8', icon: '♻️', img: '/assets/gallery/svc8-skup-auta-na-czesci-laweta-warszawa-innser.jpg' },
-  { id: 'svc9', icon: '🅿️', img: '/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg' },
+  { id: 'svc9', icon: '🅿️', img: '/assets/gallery/svc9-jaguar-dolly-parking-podziemny-warszawa-innser.jpg' },
 ];
 
 function esc(s) {
