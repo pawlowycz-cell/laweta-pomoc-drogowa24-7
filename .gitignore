@@ -9,6 +9,6 @@ Thumbs.db
 
 node_modules/
 
-# Generated beside gallery JPGs during build; originals stay indexed.
+# Generated beside gallery JPG/PNG files during build; originals stay indexed.
 assets/gallery/*-480.webp
 assets/gallery/*-960.webp
