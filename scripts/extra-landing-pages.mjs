@@ -55,8 +55,16 @@ function contacts(lang) {
   return `Call ${tel}, or message ${wa}, ${tg} or ${vb}.`;
 }
 
+function galleryPicture(src, alt, w, h, loading, priority) {
+  const prio = priority ? ' fetchpriority="high"' : '';
+  const img = `<img src="${src}" alt="${esc(alt)}" width="${w}" height="${h}" loading="${loading}" decoding="async"${prio}>`;
+  if (!/\.jpe?g$/i.test(src)) return img;
+  const base = src.replace(/\.jpe?g$/i, '');
+  return `<picture><source type="image/webp" srcset="${base}-480.webp 480w, ${base}-960.webp 960w" sizes="(max-width:960px) 100vw, 660px">${img}</picture>`;
+}
+
 function fig(src, alt, w, h, cap) {
-  return `<figure class="svc-detail-photo"><img src="${src}" alt="${esc(alt)}" width="${w}" height="${h}" loading="lazy" decoding="async"><figcaption>${esc(cap)}</figcaption></figure>`;
+  return `<figure class="svc-detail-photo">${galleryPicture(src, alt, w, h, 'lazy')}<figcaption>${esc(cap)}</figcaption></figure>`;
 }
 
 function faqHtml(items) {
@@ -212,7 +220,7 @@ function pageShell({ id, back, h1, heroSrc, heroAlt, heroW, heroH, body, faqTitl
 <section class="svc-detail">
   <div class="mx">
     <div class="svc-detail-hero">
-      <div class="svc-detail-hero-img"><img src="${heroSrc}" alt="${esc(heroAlt)}" width="${heroW}" height="${heroH}" loading="eager" decoding="async"></div>
+      <div class="svc-detail-hero-img">${galleryPicture(heroSrc, heroAlt, heroW, heroH, 'eager', true)}</div>
       <div>
         <span class="stag">INNSER</span>
         <h1 class="sh">${esc(h1)}</h1>

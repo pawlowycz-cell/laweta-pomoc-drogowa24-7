@@ -58,6 +58,17 @@ function plain(s) {
 /**
  * @param {(langCl: string, field: string) => string|null} extractField
  */
+function galleryPicture(src, alt) {
+  const img = `<img src="${esc(src)}" alt="${esc(alt)}" width="360" height="220" loading="lazy" decoding="async">`;
+  if (!/\.jpe?g$/i.test(src)) return img;
+  const base = src.replace(/\.jpe?g$/i, '');
+  return (
+    `<picture><source type="image/webp" srcset="${esc(base)}-480.webp 480w, ${esc(base)}-960.webp 960w" sizes="(max-width:960px) 100vw, 660px">` +
+    img +
+    `</picture>`
+  );
+}
+
 export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
   const cta = plain(extractField(langCl, 'cta_btn')) || '506-001-057';
   return SVC_DEFS.map((s) => {
@@ -68,7 +79,7 @@ export function buildStaticSvcCardsHtml(extractField, langCl, pathSeg, from) {
         ? SVC1_CARD_ALT[langCl] || SVC1_CARD_ALT.pl
         : `${title} Warszawa INNSER`;
     const imgHTML = s.img
-      ? `<div class="svcc-img"><img src="${esc(s.img)}" alt="${esc(alt)}" width="360" height="220" loading="lazy"></div>`
+      ? `<div class="svcc-img">${galleryPicture(s.img, alt)}</div>`
       : `<div class="svcc-img svcc-img-icon">${s.icon}</div>`;
     const phone = `<a href="tel:+48506001057" class="svcc-phone" onclick="event.stopPropagation()">📞 <span data-t="cta_btn">${esc(cta)}</span></a>`;
     const idAttr = from === 'home' ? ` id="${s.id}"` : '';
