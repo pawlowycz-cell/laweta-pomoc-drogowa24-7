@@ -69,6 +69,7 @@ import {
   geoReviewsForRoadSlug,
 } from './geo-google-reviews.mjs';
 import { lastmodForPath, updateLastmodStore } from './page-lastmod.mjs';
+import { SAME_AS } from './same-as.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.join(__dirname, '..');
@@ -530,12 +531,6 @@ const LOCAL_BUSINESS_NAME = 'INNSER Pomoc Drogowa';
 const LOCAL_BUSINESS_HAS_MAP =
   'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%20P%C5%82owiecka%202%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw';
 const LOCAL_BUSINESS_LOGO = 'https://www.warszawa-laweta.com/assets/innser-logo.png';
-const LOCAL_BUSINESS_SAME_AS = [
-  LOCAL_BUSINESS_HAS_MAP,
-  'https://www.instagram.com/laweta_evakuator_warszawa',
-  'https://www.tiktok.com/@warszawa.pomoc.dr',
-  'https://www.youtube.com/@Pomoc_Drogowa_Warszawa_INNSER',
-];
 const LOCAL_BUSINESS_AREA_SERVED = [
   { '@type': 'City', name: 'Warszawa' },
   { '@type': 'City', name: 'Piaseczno' },
@@ -576,7 +571,7 @@ function applySharedLocalBusinessFields(obj) {
   obj.additionalType = 'http://www.productontology.org/id/Towing';
   obj.knowsAbout = LOCAL_BUSINESS_KNOWS_ABOUT.slice();
   obj.availableLanguage = ['pl', 'ru', 'uk', 'en'];
-  obj.sameAs = LOCAL_BUSINESS_SAME_AS.slice();
+  obj.sameAs = SAME_AS.slice();
   obj.logo = LOCAL_BUSINESS_LOGO;
   obj.image = LOCAL_BUSINESS_LOGO;
   obj.areaServed = JSON.parse(JSON.stringify(LOCAL_BUSINESS_AREA_SERVED));
@@ -715,6 +710,7 @@ function normalizeLocalBusinessNodes(node) {
   if (isRootLocalBusiness(node)) {
     node.name = LOCAL_BUSINESS_NAME;
     node.hasMap = LOCAL_BUSINESS_HAS_MAP;
+    node.sameAs = SAME_AS.slice();
   }
   for (const v of Object.values(node)) normalizeLocalBusinessNodes(v);
 }
