@@ -1918,10 +1918,10 @@ function splitGeoFromApp(appCode, langCl, pathSeg) {
     `LANDING_GALLERY=${JSON.stringify(slimGal)};\n`
   );
   const bytes = Buffer.byteLength(code);
-  // Soft cap for per-locale app chunks (raised for longer SEO titles and homepage links).
-  if (bytes > 214 * 1024) {
+  // Soft cap for per-locale app chunks (raised for svc9 parking copy and photo captions).
+  if (bytes > 220 * 1024) {
     throw new Error(
-      `innser-app-${pathSeg}.js is ${(bytes / 1024).toFixed(1)} KB, limit is 214 KB`
+      `innser-app-${pathSeg}.js is ${(bytes / 1024).toFixed(1)} KB, limit is 220 KB`
     );
   }
   return code;
