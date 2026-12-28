@@ -898,6 +898,7 @@ export function injectDiscoveryLinks(html, seg, kind) {
 }
 
 export function sitemapExtraXml(lastmod) {
+  const mod = (loc) => (typeof lastmod === 'function' ? lastmod(loc) : lastmod);
   const chunks = [];
   for (const cluster of Object.values(EXTRA_CLUSTERS)) {
     const alts = ['pl', 'en', 'ru', 'uk']
@@ -905,20 +906,22 @@ export function sitemapExtraXml(lastmod) {
       .join('\n');
     const xdef = `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/pl/${cluster.slugs.pl}/"/>`;
     for (const seg of ['pl', 'en', 'ru', 'uk']) {
+      const loc = `${SITE}/${seg}/${cluster.slugs[seg]}/`;
       chunks.push(`  <url>
-    <loc>${SITE}/${seg}/${cluster.slugs[seg]}/</loc>
+    <loc>${loc}</loc>
 ${alts}
 ${xdef}
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${mod(loc)}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`);
     }
   }
   for (const page of PL_ONLY) {
+    const loc = `${SITE}/pl/${page.slug}/`;
     chunks.push(`  <url>
-    <loc>${SITE}/pl/${page.slug}/</loc>
-    <lastmod>${lastmod}</lastmod>
+    <loc>${loc}</loc>
+    <lastmod>${mod(loc)}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>`);

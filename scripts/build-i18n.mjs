@@ -68,6 +68,7 @@ import {
   geoReviewsForDistrictSlug,
   geoReviewsForRoadSlug,
 } from './geo-google-reviews.mjs';
+import { lastmodForPath, updateLastmodStore } from './page-lastmod.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.join(__dirname, '..');
@@ -2318,8 +2319,42 @@ function appendTrailingSlashNetlify(lines, html) {
 }
 
 /** Google sitemap: главные URL, блог, посты и услуги из innser-v6.html × 4 языка; в каждом url — hreflang */
+function sitemapPathnames(html) {
+  const pathSegs = ['pl', 'en', 'ru', 'uk'];
+  const blogSlugs = discoverBlogPostSlugs(html);
+  const svcIds = discoverSvcPageIds(html);
+  const distSlugs = districtSlugs();
+  const rdSlugs = roadSlugs();
+  const tails = [
+    null,
+    'blog',
+    'gallery',
+    'dzielnice',
+    'trasy',
+    PRIVACY_PAGE_TAIL,
+    ...NAV_PAGE_TAILS,
+    ...blogSlugs.map((b) => `blog/${b}`),
+    ...svcIds,
+    ...distSlugs.map((s) => `dzielnice/${s}`),
+    ...rdSlugs.map((s) => `trasy/${s}`),
+  ];
+  const paths = [];
+  for (const tail of tails) {
+    for (const seg of pathSegs) {
+      if (tail == null) paths.push(`/${seg}/`);
+      else paths.push(`/${seg}/${publicRouteTail(tail, seg)}/`);
+    }
+  }
+  for (const route of extraSlugList()) {
+    paths.push(`/${route.seg}/${route.slug}/`);
+  }
+  return paths;
+}
+
 function writeSitemapAndRobots(html) {
-  const lastmod = new Date().toISOString().split('T')[0];
+  const pathnames = sitemapPathnames(html);
+  const lastmodStore = updateLastmodStore(OUT, pathnames);
+  const lastmodForLoc = (loc) => lastmodForPath(lastmodStore, new URL(loc).pathname);
   const pathSegs = ['pl', 'en', 'ru', 'uk'];
   const blogSlugs = discoverBlogPostSlugs(html);
   const svcIds = discoverSvcPageIds(html);
@@ -2418,7 +2453,7 @@ function writeSitemapAndRobots(html) {
       urlChunks.push(`  <url>
     <loc>${locFor(seg, tail)}</loc>
 ${alt}
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${lastmodForLoc(locFor(seg, tail))}</lastmod>
     <changefreq>${cf}</changefreq>
     <priority>${pr}</priority>
   </url>`);
@@ -2429,7 +2464,7 @@ ${alt}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urlChunks.join('\n')}
-${sitemapExtraXml(lastmod)}
+${sitemapExtraXml(lastmodForLoc)}
 </urlset>
 `;
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), xml, 'utf8');
@@ -2695,6 +2730,12 @@ function writeVercelProjectJson(html) {
         source: '/apple-touch-icon.png',
         headers: [
           { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' },
+        ],
+      },
+      {
+        source: '/llms.txt',
+        headers: [
+          { key: 'Content-Type', value: 'text/plain; charset=utf-8' },
         ],
       },
     ],
