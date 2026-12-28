@@ -186,7 +186,7 @@ document.addEventListener('click',function(e){
 .svc-bg{background:linear-gradient(180deg,var(--b),#0f0e00,var(--b));}.svc-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;align-items:stretch;width:100%;max-width:100%;min-width:0;}.svcc{background:var(--b3);border:1px solid rgba(255,209,0,.28);border-radius:var(--r);overflow:hidden;transition:.35s;position:relative;display:flex;flex-direction:column;height:100%;width:100%;max-width:100%;min-width:0;box-sizing:border-box;box-shadow:0 0 0 1px rgba(255,209,0,.06) inset;}.svcc:hover{border-color:var(--y);transform:translateY(-4px);box-shadow:0 12px 40px rgba(255,209,0,.12),0 0 0 1px rgba(255,209,0,.12) inset;}.svcc:hover .svcc-img img{transform:scale(1.06);}.svcc-img-icon{display:flex;align-items:center;justify-content:center;height:100%;font-size:5rem;background:linear-gradient(135deg,#0f0d00,#1a1500);}
 .svcc-img-inner{font-size:5.5rem;line-height:1;filter:drop-shadow(0 4px 20px rgba(255,209,0,.2));}.svcc-body{padding:28px 28px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;flex:1;min-height:0;width:100%;box-sizing:border-box;}.svcc-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:rgba(255,209,0,.1);border-radius:12px;font-size:1.4rem;margin-bottom:14px;}.svcc-icon-big{font-size:3.2rem;margin-bottom:18px;width:70px;height:70px;background:rgba(255,209,0,.08);border-radius:16px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,209,0,.15);}
 .svcc-img{height:220px;flex-shrink:0;overflow:hidden;border-bottom:1px solid rgba(255,209,0,.1);}.svcc-img img{width:100%;height:100%;object-fit:cover;object-position:center;transition:.4s;}.svcc:hover .svcc-img img{transform:scale(1.05);}.svcc-img-icon{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f0d00,#111);font-size:4rem;}
-.svcc h3{font-family:var(--ff-d);font-size:1.3rem;letter-spacing:1px;margin-bottom:18px;}.svcc-d,.svcc p{color:var(--w);font-weight:700;font-size:.9rem;line-height:1.6;max-width:360px;margin-left:auto;margin-right:auto;margin-bottom:22px;flex:0 1 auto;}
+.svcc h3{font-family:var(--ff-d);font-size:1.3rem;letter-spacing:1px;margin-bottom:18px;max-width:100%;overflow-wrap:break-word;word-break:normal;hyphens:manual;}.svcc h3 a{display:block;max-width:100%;overflow-wrap:break-word;word-break:normal;}.svcc-d,.svcc p{color:var(--w);font-weight:700;font-size:.9rem;line-height:1.6;max-width:360px;margin-left:auto;margin-right:auto;margin-bottom:22px;flex:0 1 auto;}
 .svcc-badge24{display:flex;justify-content:center;margin-bottom:12px;}.svcc-badge24 img{width:60px;height:60px;}
 .svcc-phone{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;margin-left:auto;margin-right:auto;background:var(--y);color:var(--b);font-family:var(--ff-b);font-size:.95rem;font-weight:700;letter-spacing:.02em;line-height:1.2;padding:13px 30px;border-radius:50px;text-decoration:none;transition:.3s;white-space:nowrap;width:100%;max-width:340px;box-sizing:border-box;border:none;cursor:pointer;}
 html[lang="uk"] .svcc-phone,html[lang="ru"] .svcc-phone{font-size:.9rem;padding:13px 16px;white-space:nowrap;text-align:center;}
@@ -546,7 +546,8 @@ html[lang="ru"] a.lang-only-ru{display:inline-flex!important;}
   .mx{padding-left:16px;padding-right:16px;box-sizing:border-box;}
   .svc-g{grid-template-columns:1fr!important;gap:16px;}
   .svcc-body{padding:22px 18px 24px;width:100%;box-sizing:border-box;}
-  .svcc-body h3,.svcc-body p,.svcc-d{overflow-wrap:anywhere;word-break:break-word;max-width:100%;}
+  .svcc-body h3,.svcc-body h3 a{overflow-wrap:break-word;word-break:normal;hyphens:manual;max-width:100%;}
+  .svcc-body p,.svcc-d{overflow-wrap:anywhere;word-break:break-word;max-width:100%;}
   /* iOS: fixed шапка + отступ body — убирает щель между системной полосой и меню */
   .site-header{
     position:fixed;
@@ -1428,7 +1429,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <p data-t="svc1_p10">Zajmujemy się <strong class="xb">transportem samochodów</strong>, które nie mogą jechać same — po awarii, po kolizji, po <strong class="xb">kontroli policji</strong> albo gdy trzeba dowieźć auto na przegląd czy do warsztatu. Nie jesteśmy „losowym numerem z internetu”. Budujemy sieć w dzielnicach i partnerów serwisowych. To właśnie <strong class="xb">pomoc drogowa</strong>, na którą możecie liczyć.</p>
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc1_link_jump">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc1_link_jump">Awaryjne odpalanie samochodu z kabli →</a></li>
           <li><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc1_link_wheel">Wymiana koła →</a></li>
           <li><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc_rel_hol">Laweta Warszawa 24h →</a></li>
         </ul>
@@ -1457,7 +1458,7 @@ body.menu-open .page-back-btn{display:none!important;}
       <div class="svc-detail-hero-img svc-detail-hero-img--js" data-svc="svc2"></div>
       <div>
         <span class="stag" data-t="svc_tag">Nasze usługi</span>
-        <h1 class="sh" data-t="svc2_t">Odpalanie na kable</h1>
+        <h1 class="sh" data-t="svc2_t">Awaryjne odpalanie samochodu z kabli</h1>
         <a href="tel:+48506001057" class="btn btn-y">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a>
       </div>
     </div>
@@ -1486,7 +1487,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <p data-t="svc2_p9">Potrzebujecie <strong class="xb">awaryjnego odpalania akumulatora</strong> albo <strong class="xb">pogotowia akumulatorowego</strong>? Zadzwońcie <strong class="xb">506-001-057</strong> — adres, typ pojazdu i sytuacja. <strong class="xb">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.</p>
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
-          <li><a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;" data-t="svc2_link_boost">Odpalanie z Boostera →</a></li>
+          <li><a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;" data-t="svc2_link_boost">Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe) →</a></li>
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc2_link_tow">Pomoc Drogowa w Warszawie 24h →</a></li>
           <li><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc2_link_wheel">Wymiana koła →</a></li>
         </ul>
@@ -1542,7 +1543,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc_rel_tow">Pomoc Drogowa w Warszawie 24h →</a></li>
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Awaryjne odpalanie samochodu z kabli →</a></li>
           <li><a href="/pl/svc5/" data-p="svc5" onclick="SP('svc5');return false;" data-t="svc_rel_lock">Awaryjne otwieranie auta →</a></li>
         </ul>
         <div class="svc-detail-tel-wrap"><a href="tel:+48506001057" class="btn btn-y svc-detail-mid-tel">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a></div>
@@ -1567,7 +1568,7 @@ body.menu-open .page-back-btn{display:none!important;}
       <div class="svc-detail-hero-img svc-detail-hero-img--js" data-svc="svc3"></div>
       <div>
         <span class="stag" data-t="svc_tag">Nasze usługi</span>
-        <h1 class="sh" data-t="svc3_t">Odpalanie z Boostera</h1>
+        <h1 class="sh" data-t="svc3_t">Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe)</h1>
         <a href="tel:+48506001057" class="btn btn-y">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a>
       </div>
     </div>
@@ -1594,7 +1595,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <p data-t="svc3_p9">Potrzebujecie <strong class="xb">awaryjnego odpalania akumulatora</strong> albo <strong class="xb">pogotowia akumulatorowego</strong> z Boostera? Zadzwońcie <strong class="xb">506-001-057</strong> — adres, typ pojazdu i sytuacja. <strong class="xb">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.</p>
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc3_link_cables">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc3_link_cables">Awaryjne odpalanie samochodu z kabli →</a></li>
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc3_link_tow">Pomoc Drogowa w Warszawie 24h →</a></li>
           <li><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc3_link_wheel">Wymiana koła →</a></li>
         </ul>
@@ -1644,7 +1645,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <h2 class="ar-title" data-t="svc_more">Inne usługi INNSER</h2>
         <ul class="dist-links">
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc_rel_tow">Pomoc Drogowa w Warszawie 24h →</a></li>
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Awaryjne odpalanie samochodu z kabli →</a></li>
           <li><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc_rel_wheel">Wymiana koła →</a></li>
         </ul>
         <div class="svc-detail-tel-wrap"><a href="tel:+48506001057" class="btn btn-y svc-detail-mid-tel">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a></div>
@@ -1709,7 +1710,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <ul class="dist-links">
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc_rel_assist">Pomoc Drogowa w Warszawie 24h →</a></li>
           <li><a href="/pl/svc9/" data-p="svc9" onclick="SP('svc9');return false;" data-t="svc_rel_laweta">Laweta z parkingu podziemnego i z rowu →</a></li>
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Awaryjne odpalanie samochodu z kabli →</a></li>
         </ul>
         <div class="svc-detail-tel-wrap"><a href="tel:+48506001057" class="btn btn-y svc-detail-mid-tel">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a></div>
       </div>
@@ -1893,7 +1894,7 @@ body.menu-open .page-back-btn{display:none!important;}
         <ul class="dist-links">
           <li><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc_rel_assist">Pomoc Drogowa w Warszawie 24h →</a></li>
           <li><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc_rel_hol">Holowanie pojazdów →</a></li>
-          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Odpalanie na kable →</a></li>
+          <li><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc_rel_jump">Awaryjne odpalanie samochodu z kabli →</a></li>
         </ul>
         <div class="svc-detail-tel-wrap"><a href="tel:+48506001057" class="btn btn-y svc-detail-mid-tel">📞 <span data-t="cta_btn">Zadzwoń: 506-001-057</span></a></div>
       </div>
@@ -1930,8 +1931,8 @@ pl:{
   svc_desc:"Oferujemy kompleksowe usługi pomocy drogowej w Warszawie i okolicach — w tym tanie holowanie i taną lawetę przy uczciwej wycenie. Działamy szybko i profesjonalnie, całą dobę.",
   svc_all:"Zobacz wszystkie usługi →",
   svc1_t:"Pomoc Drogowa w Warszawie 24h",svc1_d:"Pomoc Drogowa w Warszawie 24h — cena od 250 zł",svc1_seo_title:"Zamów Pomoc Drogową w Warszawie 24h | Tanio | 506-001-057 | Szybki dojazd 20 min | INNSER",svc1_seo_desc:"Pomoc drogowa Warszawa 24h — holowanie, partnerskie serwisy. Cena od 250 zł. Tel. 506-001-057.",svc1_keywords:"pomoc drogowa Warszawa, pomoc drogowa w Warszawie 24h, holowanie Warszawa, holowania aut, holownik 24h, INNSER",
-  svc2_t:"Odpalanie na kable",svc2_d:"Awaryjne odpalanie akumulatora i pogotowie akumulatorowe 24h. Odpalanie na kable — od 150 zł.",
-  svc3_t:"Odpalanie z Boostera",svc3_d:"Awaryjne odpalanie akumulatora z Boostera i pogotowie akumulatorowe 24h. Od 150 zł.",
+  svc2_t:"Awaryjne odpalanie samochodu z kabli",svc2_d:"Awaryjne odpalanie akumulatora i pogotowie akumulatorowe 24h. Odpalanie na kable — od 150 zł.",
+  svc3_t:"Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe)",svc3_d:"Awaryjne odpalanie akumulatora z Boostera i pogotowie akumulatorowe 24h. Od 150 zł.",
   svc4_t:"Wymiana koła",svc4_d:"Wymiana koła na drodze 24h — od 250 zł. Trasy, obwodnica, partnerska wulkanizacja.",
   svc5_t:"Awaryjne otwieranie auta",svc5_d:"Otworzymy auto ostrożnie — bez śladów i uszkodzeń zamka. 24h.",
   svc5_h2:"Awaryjne otwieranie auta — Warszawa 24h",svc5_p1:"Zatrzasnąłeś kluczyki w aucie? <strong class=\"xb\">INNSER</strong> to <strong class=\"xb\">awaryjne otwieranie auta</strong> w Warszawie — szybko, bez uszkodzeń lakieru i uszczelek. Działamy <strong class=\"xb\">24h</strong>. Numer: <strong class=\"xb\">506-001-057</strong> — PL / EN / RU / UA.",svc5_h3:"Brak dokumentów? Zgłaszamy otwarcie auta na policję",svc5_p3:"Jeśli dokumentów nie ma albo sytuacja jest niejasna — <strong class=\"xb\">zgłaszamy sprawę na policję</strong>, żeby funkcjonariusze sprawdzili właściciela i legalność. Nie otwieramy „na słowo” bez weryfikacji. Dzięki temu chronimy Was i innych kierowców.",svc5_h4:"Jak otwieramy — bez uszkodzeń",svc5_p4:"Używamy profesjonalnych narzędzi ślusarskich. Otwieramy zamki bez ryzyka dla lakieru, uszczelek i elektroniki. Doświadczenie z popularnymi markami — Volkswagen, Toyota, Ford, BMW, Audi i innymi.",svc5_faq1q:"Czy sprawdzacie dokumenty przed otwarciem?",svc5_faq1a:"Tak — weryfikujemy, że jesteście uprawnieni do auta. Bez dokumentów wzywamy policję.",svc5_faq2q:"Czy otwieranie uszkodzi lakier lub uszczelki?",svc5_faq2a:"Nie — pracujemy profesjonalnymi narzędziami ślusarskimi, bez uszkodzeń.",svc5_faq3q:"Czy przyjedziecie na przedmieścia?",svc5_faq3a:"Tak — Warszawa i okolice (Pruszków, Piaseczno, Legionowo i inne), 24h.",
@@ -1977,8 +1978,8 @@ pl:{
   svc_rel_hol:"Holowanie pojazdów →",
   svc_rel_lock:"Awaryjne otwieranie auta →",
   svc_rel_wheel:"Wymiana koła →",
-  svc_rel_boost:"Odpalanie z Boostera →",
-  svc_rel_jump:"Odpalanie na kable →",
+  svc_rel_boost:"Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe) →",
+  svc_rel_jump:"Awaryjne odpalanie samochodu z kabli →",
   svc_rel_assist:"Pomoc Drogowa w Warszawie 24h →",
   svc_rel_tow:"Pomoc Drogowa w Warszawie 24h →",
   svc_more:"Inne usługi INNSER",
@@ -2149,7 +2150,7 @@ pl:{
   svc2_ph1:"Odpalanie na kable — także nocą i na parkingu, Warszawa",
   svc2_link_wheel:"Wymiana koła →",
   svc2_link_tow:"Pomoc Drogowa w Warszawie 24h →",
-  svc2_link_boost:"Odpalanie z Boostera →",
+  svc2_link_boost:"Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe) →",
   svc2_more:"Inne usługi INNSER",
   svc2_p9:"Potrzebujecie <strong class=\"xb\">zamówić odpalanie na kable</strong>? Zadzwońcie <strong class=\"xb\">506-001-057</strong> — albo WhatsApp / Telegram / Viber. Działamy <strong class=\"xb\">całodobowo</strong>. <strong class=\"xb\">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.",
   svc2_p8:"<strong class=\"xb\">Odpalanie na kable</strong> w Warszawie — orientacyjnie <strong class=\"xb\">od 150 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href=\"/pl/svc3/\" data-p=\"svc3\" onclick=\"SP('svc3');return false;\"><strong class=\"xb\">odpalaniem z Boostera</strong></a> albo <a href=\"/pl/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">lawetą</strong></a> na serwis.",
@@ -2181,7 +2182,7 @@ pl:{
   svc3_ph1:"Odpalanie z Boostera — profesjonalny jump starter INNSER",
   svc3_link_wheel:"Wymiana koła →",
   svc3_link_tow:"Pomoc Drogowa w Warszawie 24h →",
-  svc3_link_cables:"Odpalanie na kable →",
+  svc3_link_cables:"Awaryjne odpalanie samochodu z kabli →",
   svc3_more:"Inne usługi INNSER",
   svc3_p9:"Potrzebujecie <strong class=\"xb\">awaryjnego odpalania akumulatora</strong> albo <strong class=\"xb\">pogotowia akumulatorowego</strong> z Boostera? Zadzwońcie <strong class=\"xb\">506-001-057</strong> — adres, typ pojazdu i sytuacja. <strong class=\"xb\">INNSER</strong>: szybki dojazd, spokojna praca, jasna cena.",
   svc3_p8:"<strong class=\"xb\">Odpalanie z Boostera</strong> w Warszawie — orientacyjnie <strong class=\"xb\">od 150 zł</strong>. Stałą kwotę podajemy przed startem. Jeśli akumulator pada od razu albo auto wymaga warsztatu, pomożemy z <a href=\"/pl/svc2/\" data-p=\"svc2\" onclick=\"SP('svc2');return false;\"><strong class=\"xb\">odpalaniem na kable</strong></a> albo <a href=\"/pl/svc1/\" data-p=\"svc1\" onclick=\"SP('svc1');return false;\"><strong class=\"xb\">lawetą</strong></a> na serwis.",
@@ -2434,7 +2435,7 @@ pl:{
   svc1_ph5:"Transport aut premium — Bentley, holowanie INNSER",
   svc1_ph6:"Transport powypadkowego auta — holowanie INNSER Warszawa",
   svc1_more:"Inne usługi INNSER",
-  svc1_link_jump:"Odpalanie na kable →",
+  svc1_link_jump:"Awaryjne odpalanie samochodu z kabli →",
   svc1_link_wheel:"Wymiana koła →",
   svc1_link_buy:"Skup Aut za Gotówkę →",
   svc1_faq1q:"Czy działacie <strong class=\"xb\">w nocy</strong>?",
@@ -4291,7 +4292,7 @@ function districtPageHref(slug,lang){
 }
 function districtSvcLabels(lang){
   var m={
-    pl:['Pomoc drogowa 24h','Holowanie / laweta','Odpalanie na kable','Wymiana koła','Otwieranie aut','Parking podziemny / rów','Cennik lawety'],
+    pl:['Pomoc drogowa 24h','Holowanie / laweta','Awaryjne odpalanie samochodu z kabli','Wymiana koła','Otwieranie aut','Parking podziemny / rów','Cennik lawety'],
     en:['Roadside assistance 24/7','Towing / flatbed','Jump start','Tyre change','Car lockout','Underground parking / ditch','Price calculator'],
     ru:['Помощь на дороге','Лавета Варшава','Прикур','Замена колеса','Открытие авто','Подземный паркинг / кювет','Цены'],
     ua:['Допомога на дорозі','Лафета Варшава','Прикур','Заміна колеса','Відкриття авто','Підземний паркінг / кювет','Ціни']
@@ -7973,7 +7974,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <footer class="foot"><div class="mx">
   <div class="foot-g">
     <div class="foot-brand"><div class="logo" style="cursor:default;">INNSER</div><p data-t="foot_desc"><strong>Pomoc drogowa 24/7</strong>. <strong>Tania laweta</strong>, <strong>tanie holowanie Warszawa</strong> — zadzwoń po wycenę.</p></div>
-    <div class="foot-col-svc"><div class="foot-h" data-t="foot_svc">USŁUGI</div><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc1_t">Pomoc Drogowa w Warszawie 24h</a><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc2_t">Odpalanie na kable</a><a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;" data-t="svc3_t">Odpalanie z Boostera</a><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc4_t">Wymiana koła</a><a href="/pl/svc5/" data-p="svc5" onclick="SP('svc5');return false;" data-t="svc5_t">Otwieranie</a><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc6_t">Laweta Warszawa 24h</a><a href="/pl/svc7/" data-p="svc7" onclick="SP('svc7');return false;" data-t="svc7_t">Skup aut za gotówkę</a><a href="/pl/svc8/" data-p="svc8" onclick="SP('svc8');return false;" data-t="svc8_t">Złomowanie pojazdów</a><a href="/pl/svc9/" data-p="svc9" onclick="SP('svc9');return false;" data-t="svc9_t">Laweta z parkingu podziemnego i wyciąganie z rowu</a></div>
+    <div class="foot-col-svc"><div class="foot-h" data-t="foot_svc">USŁUGI</div><a href="/pl/svc1/" data-p="svc1" onclick="SP('svc1');return false;" data-t="svc1_t">Pomoc Drogowa w Warszawie 24h</a><a href="/pl/svc2/" data-p="svc2" onclick="SP('svc2');return false;" data-t="svc2_t">Awaryjne odpalanie samochodu z kabli</a><a href="/pl/svc3/" data-p="svc3" onclick="SP('svc3');return false;" data-t="svc3_t">Awaryjne odpalanie samochodu z boostera (urządzenie rozruchowe)</a><a href="/pl/svc4/" data-p="svc4" onclick="SP('svc4');return false;" data-t="svc4_t">Wymiana koła</a><a href="/pl/svc5/" data-p="svc5" onclick="SP('svc5');return false;" data-t="svc5_t">Otwieranie</a><a href="/pl/svc6/" data-p="svc6" onclick="SP('svc6');return false;" data-t="svc6_t">Laweta Warszawa 24h</a><a href="/pl/svc7/" data-p="svc7" onclick="SP('svc7');return false;" data-t="svc7_t">Skup aut za gotówkę</a><a href="/pl/svc8/" data-p="svc8" onclick="SP('svc8');return false;" data-t="svc8_t">Złomowanie pojazdów</a><a href="/pl/svc9/" data-p="svc9" onclick="SP('svc9');return false;" data-t="svc9_t">Laweta z parkingu podziemnego i wyciąganie z rowu</a></div>
     <div><div class="foot-h" data-t="foot_nav">NAWIGACJA</div><a href="/pl/" data-p="home" onclick="SP('home');return false;" data-t="nav_home">Strona główna</a><a href="/pl/services/" data-p="services" onclick="SP('services');return false;" data-t="nav_svc">Usługi</a><a href="/pl/pomoc-drogowa-warszawa-cena/" data-p="prices" onclick="SP('prices');return false;" data-t="nav_prices">Ceny</a><a href="/pl/about/" data-p="about" onclick="SP('about');return false;" data-t="nav_about">Co robimy</a><a href="/pl/blog/" data-p="blog" onclick="SP('blog');return false;" data-t="nav_blog">Blog</a><a href="/pl/partners/" data-p="partners" onclick="SP('partners');return false;" data-t="nav_partners">Współpracja</a><a href="/pl/contact/" data-p="contact" onclick="SP('contact');return false;" data-t="nav_cnt">Kontakt</a><a href="/pl/polityka-prywatnosci/" data-p="privacy" onclick="SP('privacy');return false;" data-t="foot_priv">Polityka prywatności</a></div>
     <div><div class="foot-h" data-t="foot_cnt">KONTAKT</div><div class="foot-nap"><div class="foot-nap-name">INNSER Pomoc Drogowa</div><div class="foot-nap-addr">Płowiecka 2, 04-501 Warszawa</div><a class="foot-nap-phone" href="tel:+48506001057">+48 506 001 057</a><a class="foot-nap-maps" href="https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%20P%C5%82owiecka%202%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw" target="_blank" rel="noopener noreferrer" data-t="cnt_maps_link">Otwórz w Mapach Google</a></div></div>
   </div>
