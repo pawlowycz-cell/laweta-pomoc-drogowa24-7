@@ -211,11 +211,38 @@ export function buildSvcFaqJsonLd(extractField, langCl, svcId) {
   };
 }
 
+function collectBuiltSvcPhotos(html) {
+  const photos = [];
+  const figRe = /<figure class="svc-detail-photo">([\s\S]*?)<\/figure>/g;
+  let m;
+  while ((m = figRe.exec(html)) !== null) {
+    const body = m[1];
+    const src = (body.match(/\ssrc="([^"]+)"/) || [])[1];
+    if (!src) continue;
+    const alt = ((body.match(/\salt="([^"]*)"/) || [])[1] || '').trim();
+    const cap = ((body.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/) || [])[1] || '')
+      .replace(/<[^>]+>/g, '')
+      .trim();
+    const url = src.startsWith('http') ? src : `${SITE}${src}`;
+    photos.push({
+      '@type': 'ImageObject',
+      url,
+      contentUrl: url,
+      name: alt || cap,
+      caption: cap || alt,
+      description: alt || cap,
+    });
+  }
+  return photos;
+}
+
 export function injectSvcPageJsonLd(html, extractField, langCl, pathSeg, svcId) {
   html = stripGlobalServiceJsonLd(html);
   const chunks = [];
   const service = buildSvcServiceJsonLd(extractField, langCl, pathSeg, svcId);
   if (service) {
+    const photos = collectBuiltSvcPhotos(html);
+    if (photos.length) service.image = photos;
     chunks.push(
       `<script type="application/ld+json">${JSON.stringify(service)}</script>`
     );

@@ -95,6 +95,49 @@ export function altForLang(item, langSeg) {
   return String(item.alt || '');
 }
 
+/** Body photos on service pages (`figure.svc-detail-photo`). */
+export function collectSvcDetailImages(raw) {
+  const items = [];
+  const pageStarts = [];
+  for (const m of String(raw).matchAll(/id="p-(svc\d+)"/g)) {
+    pageStarts.push({ svcId: m[1], index: m.index });
+  }
+  const figRe = /<figure class="svc-detail-photo">([\s\S]*?)<\/figure>/g;
+  let m;
+  while ((m = figRe.exec(raw)) !== null) {
+    const body = m[1];
+    const src = (body.match(/\ssrc="([^"]+)"/) || [])[1];
+    if (!src) continue;
+    let svcId = null;
+    for (const p of pageStarts) {
+      if (p.index < m.index) svcId = p.svcId;
+    }
+    if (!svcId) continue;
+    const pick = (name) => {
+      const a = body.match(new RegExp(`\\s${name}="([^"]*)"`));
+      return a ? a[1] : '';
+    };
+    const capKey = (body.match(/data-t="([^"]+)"/) || [])[1] || '';
+    const capText = ((body.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/) || [])[1] || '')
+      .replace(/<[^>]+>/g, '')
+      .trim();
+    const pl = pick('data-alt-pl') || pick('alt') || capText;
+    items.push({
+      svcId,
+      src,
+      capKey,
+      alt: {
+        pl,
+        en: pick('data-alt-en') || pl,
+        ru: pick('data-alt-ru') || pl,
+        ua: pick('data-alt-uk') || pl,
+      },
+      capFallback: capText || pl,
+    });
+  }
+  return items;
+}
+
 export function captionForLang(item, langSeg) {
   const cl = LANG_CL[langSeg] || 'pl';
   if (item.cap && typeof item.cap === 'object') {
@@ -179,26 +222,34 @@ export function injectGalleryJsonLd(html, jsonLd) {
   );
 }
 
-export function buildImageSitemapXml(items, siteOrigin, galleryPageUrls) {
-  const urlBlocks = galleryPageUrls.map((pageUrl) => {
-    const seg = (pageUrl.match(/\/(pl|en|ru|uk)\/gallery\//) || [])[1] || 'pl';
-    const images = items
-      .map((item) => {
-        const imgUrl = item.src.startsWith('http') ? item.src : `${siteOrigin}${item.src}`;
-        const title = escHtmlAttr(altForLang(item, seg));
-        const caption = escHtmlAttr(captionForLang(item, seg));
-        return `    <image:image>
+function imageSitemapBlock(pageUrl, items, siteOrigin, langSeg) {
+  const images = items
+    .map((item) => {
+      const imgUrl = item.src.startsWith('http') ? item.src : `${siteOrigin}${item.src}`;
+      const title = escHtmlAttr(altForLang(item, langSeg));
+      const caption = escHtmlAttr(captionForLang(item, langSeg));
+      return `    <image:image>
       <image:loc>${escHtmlAttr(imgUrl)}</image:loc>
       <image:title>${title}</image:title>
       <image:caption>${caption}</image:caption>
     </image:image>`;
-      })
-      .join('\n');
-    return `  <url>
+    })
+    .join('\n');
+  return `  <url>
     <loc>${escHtmlAttr(pageUrl)}</loc>
 ${images}
   </url>`;
+}
+
+export function buildImageSitemapXml(items, siteOrigin, galleryPageUrls, extraPages = []) {
+  const urlBlocks = galleryPageUrls.map((pageUrl) => {
+    const seg = (pageUrl.match(/\/(pl|en|ru|uk)\/gallery\//) || [])[1] || 'pl';
+    return imageSitemapBlock(pageUrl, items, siteOrigin, seg);
   });
+  for (const page of extraPages) {
+    if (!page?.url || !page.items?.length) continue;
+    urlBlocks.push(imageSitemapBlock(page.url, page.items, siteOrigin, page.langSeg || 'pl'));
+  }
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">

@@ -14,6 +14,7 @@ import {
   buildGalleryJsonLd,
   buildImageSitemapXml,
   collectGalleryItems,
+  collectSvcDetailImages,
   injectGalleryJsonLd,
   injectGalleryStaticHtml,
 } from './gallery-seo.mjs';
@@ -2010,10 +2011,18 @@ function bakeLocaleImgAlts(html, langCl) {
     const m = tag.match(new RegExp(`\\sdata-alt-${suf}="([^"]*)"`, 'i'));
     if (!m) return tag;
     const alt = m[1];
-    if (/\salt="/i.test(tag)) {
-      return tag.replace(/\salt="[^"]*"/i, ` alt="${alt}"`);
+    let out = tag;
+    if (/\salt="/i.test(out)) {
+      out = out.replace(/\salt="[^"]*"/i, ` alt="${alt}"`);
+    } else {
+      out = out.replace(/<img\b/i, `<img alt="${alt}"`);
     }
-    return tag.replace(/<img\b/i, `<img alt="${alt}"`);
+    if (/\stitle="/i.test(out)) {
+      out = out.replace(/\stitle="[^"]*"/i, ` title="${alt}"`);
+    } else {
+      out = out.replace(/<img\b/i, `<img title="${alt}"`);
+    }
+    return out;
   });
 }
 
@@ -2424,9 +2433,42 @@ function writeImageSitemap(raw) {
     return;
   }
   const galleryPageUrls = ['pl', 'en', 'ru', 'uk'].map((seg) => `${SITE}/${seg}/gallery/`);
-  const xml = buildImageSitemapXml(items, SITE, galleryPageUrls);
+  const langClBySeg = { pl: 'pl', en: 'en', ru: 'ru', uk: 'ua' };
+  const svcImages = collectSvcDetailImages(raw);
+  const extraPages = [];
+  for (const seg of ['pl', 'en', 'ru', 'uk']) {
+    const langCl = langClBySeg[seg];
+    const bySvc = new Map();
+    for (const item of svcImages) {
+      const cap =
+        (item.capKey && extractTranslationField(raw, langCl, item.capKey)) ||
+        item.capFallback;
+      const localized = {
+        src: item.src,
+        alt: item.alt,
+        cap: {
+          pl: cap,
+          en: cap,
+          ru: cap,
+          ua: cap,
+        },
+      };
+      if (!bySvc.has(item.svcId)) bySvc.set(item.svcId, []);
+      bySvc.get(item.svcId).push(localized);
+    }
+    for (const [svcId, pageItems] of bySvc) {
+      extraPages.push({
+        url: `${SITE}/${seg}/${svcId}/`,
+        langSeg: seg,
+        items: pageItems,
+      });
+    }
+  }
+  const xml = buildImageSitemapXml(items, SITE, galleryPageUrls, extraPages);
   fs.writeFileSync(path.join(OUT, 'sitemap-images.xml'), xml, 'utf8');
-  console.log(`Wrote image sitemap (${items.length} images × ${galleryPageUrls.length} gallery pages)`);
+  console.log(
+    `Wrote image sitemap (${items.length} gallery images × ${galleryPageUrls.length} pages, ${svcImages.length} service photos)`
+  );
 }
 
 /**
