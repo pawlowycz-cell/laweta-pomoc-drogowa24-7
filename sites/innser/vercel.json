@@ -258,6 +258,36 @@
       "permanent": true
     },
     {
+      "source": "/assets/gallery/svc9-laweta-rampa-parking-podziemny-warszawa-innser.jpg",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/gallery/svc9-laweta-rampa-parking-podziemny-warszawa-innser.webp",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/gallery/svc9-laweta-rampa-parking-podziemny-nomera-warszawa-innser.jpg",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/gallery/svc9-laweta-rampa-parking-podziemny-nomera-warszawa-innser.webp",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/gallery/svc9-laweta-wyjazd-z-garazu-podziemnego-warszawa-innser.jpg",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/gallery/svc9-laweta-wyjazd-z-garazu-podziemnego-warszawa-innser.webp",
+      "destination": "/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg",
+      "statusCode": 301
+    },
+    {
       "source": "/pl/svc10",
       "destination": "/pl/svc9/",
       "permanent": true
