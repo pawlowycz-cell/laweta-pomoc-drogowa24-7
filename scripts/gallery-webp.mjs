@@ -22,12 +22,12 @@ function loadSharp() {
 export async function generateGalleryWebp() {
   if (!fs.existsSync(GALLERY)) return { made: 0, skipped: 0 };
   const sharp = loadSharp();
-  const jpgs = fs.readdirSync(GALLERY).filter((name) => /\.jpe?g$/i.test(name));
+  const sources = fs.readdirSync(GALLERY).filter((name) => /\.(jpe?g|png)$/i.test(name));
   let made = 0;
   let skipped = 0;
-  for (const name of jpgs) {
+  for (const name of sources) {
     const src = path.join(GALLERY, name);
-    const base = name.replace(/\.jpe?g$/i, '');
+    const base = name.replace(/\.(jpe?g|png)$/i, '');
     const srcMtime = fs.statSync(src).mtimeMs;
     for (const width of WIDTHS) {
       const dest = path.join(GALLERY, `${base}-${width}.webp`);
@@ -53,11 +53,11 @@ function alreadyWrapped(html, index) {
   return open > close;
 }
 
-function wrapGalleryJpgs(html) {
+function wrapGalleryImages(html) {
   return html.replace(/<img\b[^>]*>/gi, (tag, index) => {
-    const src = (tag.match(/\ssrc="(\/assets\/gallery\/[^"]+\.jpe?g)"/i) || [])[1];
+    const src = (tag.match(/\ssrc="(\/assets\/gallery\/[^"]+\.(?:jpe?g|png))"/i) || [])[1];
     if (!src || alreadyWrapped(html, index)) return tag;
-    const base = src.replace(/\.jpe?g$/i, '');
+    const base = src.replace(/\.(?:jpe?g|png)$/i, '');
     return (
       `<picture><source type="image/webp" srcset="${base}-480.webp 480w, ${base}-960.webp 960w" sizes="(max-width:960px) 100vw, 660px">` +
       tag +
@@ -110,7 +110,7 @@ export async function optimizeDistHtml(distDir) {
   walk(distDir);
   for (const file of files) {
     let html = fs.readFileSync(file, 'utf8');
-    html = wrapGalleryJpgs(html);
+    html = wrapGalleryImages(html);
     html = html.replace(/<img\b[^>]*>/gi, (tag) => tuneImgTag(tag));
     html = await fillMissingDimensions(html, sharp);
     fs.writeFileSync(file, html);

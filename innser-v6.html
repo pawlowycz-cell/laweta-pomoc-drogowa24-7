@@ -5547,10 +5547,10 @@ function applySvcDetailHeroPhotos(){
     img.width=360;
     img.height=220;
     if(page)img.alt=svcDetailAltFromPage(page);
-    if(/\.jpe?g$/i.test(photo)){
+    if(/\.(jpe?g|png)$/i.test(photo)){
       var pic=document.createElement('picture');
       var source=document.createElement('source');
-      var base=photo.replace(/\.jpe?g$/i,'');
+      var base=photo.replace(/\.(jpe?g|png)$/i,'');
       source.type='image/webp';
       source.srcset=base+'-480.webp 480w, '+base+'-960.webp 960w';
       source.sizes='(max-width:960px) 100vw, 660px';
@@ -5562,8 +5562,8 @@ function applySvcDetailHeroPhotos(){
 }
 function galleryPictureHtml(src, attrs){
   var img='<img src="'+src+'"'+attrs+'>';
-  if(!/\/assets\/gallery\/.+\.jpe?g$/i.test(src))return img;
-  var base=src.replace(/\.jpe?g$/i,'');
+  if(!/\/assets\/gallery\/.+\.(jpe?g|png)$/i.test(src))return img;
+  var base=src.replace(/\.(jpe?g|png)$/i,'');
   return '<picture><source type="image/webp" srcset="'+base+'-480.webp 480w, '+base+'-960.webp 960w" sizes="(max-width:960px) 100vw, 660px">'+img+'</picture>';
 }
 function buildSvcCard(s,from){
@@ -6407,10 +6407,10 @@ function renderGalleryPage(){
     newImg.decoding = 'async';
     newImg.style.cssText = 'width:100%;height:220px;object-fit:cover;border-radius:10px;display:block;';
     var media = newImg;
-    if(/\/assets\/gallery\/.+\.jpe?g$/i.test(item.src)){
+    if(/\/assets\/gallery\/.+\.(jpe?g|png)$/i.test(item.src)){
       var pic = document.createElement('picture');
       var source = document.createElement('source');
-      var base = item.src.replace(/\.jpe?g$/i,'');
+      var base = item.src.replace(/\.(jpe?g|png)$/i,'');
       source.type = 'image/webp';
       source.srcset = base+'-480.webp 480w, '+base+'-960.webp 960w';
       source.sizes = '(max-width:960px) 100vw, 660px';
