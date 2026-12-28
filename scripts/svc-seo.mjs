@@ -2,6 +2,8 @@
  * Crawlable service cards + per-page Service/FAQ JSON-LD for INNSER build.
  */
 
+import { SAME_AS } from './same-as.mjs';
+
 const SITE = 'https://www.warszawa-laweta.com';
 
 function stripHtmlForSeo(s) {
@@ -151,9 +153,7 @@ export function buildSvcServiceJsonLd(extractField, langCl, pathSeg, svcId) {
         addressCountry: 'PL',
       },
       openingHours: 'Mo-Su 00:00-23:59',
-      sameAs: [
-        'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%20P%C5%82owiecka%202%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw',
-      ],
+      sameAs: SAME_AS.slice(),
       hasMap:
         'https://www.google.com/maps/search/?api=1&query=INNSER%20Pomoc%20Drogowa%20P%C5%82owiecka%202%20Warszawa&query_place_id=ChIJwfawkL_THkcRMYzVRrnwmbw',
     },
