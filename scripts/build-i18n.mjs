@@ -938,7 +938,7 @@ function seoMetaForTail(raw, localePathSeg, tail) {
     prices: { title: 'prices_title', desc: 'prices_desc' },
     about: { title: 'abt_title', desc: 'abt_desc' },
     map: { title: 'map_title', desc: 'map_desc' },
-    contact: { title: 'cnt_title', desc: 'cnt_desc' },
+    contact: { title: 'cnt_title', desc: 'cnt_seo_desc' },
     partners: { title: 'coop_seo_title', desc: 'coop_seo_desc', kw: 'coop_keywords' },
   };
   if (NAV_SEO[seoKey]) {
