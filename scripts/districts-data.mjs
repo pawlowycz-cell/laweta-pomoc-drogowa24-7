@@ -599,7 +599,7 @@ const SVC_LABELS = {
   pl: [
     'Pomoc drogowa 24h',
     'Holowanie / laweta',
-    'Odpalanie na kable',
+    'Awaryjne odpalanie samochodu z kabli',
     'Wymiana koła',
     'Otwieranie aut',
     'Parking podziemny / rów',
