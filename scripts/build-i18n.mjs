@@ -70,6 +70,7 @@ import {
 } from './geo-google-reviews.mjs';
 import { lastmodForPath, updateLastmodStore } from './page-lastmod.mjs';
 import { SAME_AS } from './same-as.mjs';
+import { generateGalleryWebp, optimizeDistHtml } from './gallery-webp.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.join(__dirname, '..');
@@ -3123,6 +3124,8 @@ async function main() {
   writeVercelProjectJson(raw);
   console.log('Wrote', path.relative(REPO_ROOT, path.join(INNSER_DIST_ROOT, 'vercel.json')));
 
+  await generateGalleryWebp();
+  await optimizeDistHtml(OUT);
   copyAssetsIntoDist();
   flushExternalScripts();
   copyServiceImagesIntoDist();

@@ -16,5 +16,6 @@ const run = (rel) => {
   if (r.status !== 0) process.exit(r.status ?? 1);
 };
 
+run('gallery-webp.mjs');
 run('build-i18n.mjs');
 console.log('OK: sites/innser/dist (INNSER). Визитка: ~/Desktop/MINI COD → отдельный деплой.');
