@@ -1,8 +1,8 @@
 const HOME_LINK = {
-  pl: { text: 'pomoc drogowa Warszawa', lead: 'Miasto:' },
-  en: { text: 'tow truck Warsaw', lead: 'Citywide:' },
-  ru: { text: 'эвакуатор Варшава', lead: 'Общий вызов:' },
-  ua: { text: 'евакуатор Варшава', lead: 'Загальний виклик:' },
+  pl: { text: 'pomoc drogowa Warszawa', lead: 'Działamy w całej Warszawie 24h —' },
+  en: { text: 'tow truck Warsaw', lead: 'We cover all of Warsaw 24/7 —' },
+  ru: { text: 'эвакуатор Варшава', lead: 'Работаем по всей Варшаве 24/7 —' },
+  ua: { text: 'евакуатор Варшава', lead: 'Працюємо по всій Варшаві 24/7 —' },
 };
 
 /** One homepage link in the first paragraph, same language only. */
