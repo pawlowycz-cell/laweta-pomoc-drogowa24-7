@@ -2102,6 +2102,23 @@ function appendLegacyPricesNetlify(lines) {
   }
 }
 
+/** Removed svc9 ramp photos: old image URLs → current svc9 header photo. */
+const REMOVED_SVC9_PHOTO_URLS = [
+  '/assets/gallery/svc9-laweta-rampa-parking-podziemny-warszawa-innser.jpg',
+  '/assets/gallery/svc9-laweta-rampa-parking-podziemny-warszawa-innser.webp',
+  '/assets/gallery/svc9-laweta-rampa-parking-podziemny-nomera-warszawa-innser.jpg',
+  '/assets/gallery/svc9-laweta-rampa-parking-podziemny-nomera-warszawa-innser.webp',
+  '/assets/gallery/svc9-laweta-wyjazd-z-garazu-podziemnego-warszawa-innser.jpg',
+  '/assets/gallery/svc9-laweta-wyjazd-z-garazu-podziemnego-warszawa-innser.webp',
+];
+const SVC9_HEADER_PHOTO = '/assets/gallery/svc9-laweta-parking-podziemny-dom-warszawa-innser.jpg';
+
+function appendRemovedSvc9PhotoRedirects(redirects) {
+  for (const source of REMOVED_SVC9_PHOTO_URLS) {
+    redirects.push({ source, destination: SVC9_HEADER_PHOTO, statusCode: 301 });
+  }
+}
+
 /** Removed service: keep old /svc10 URLs alive → ditch/parking recovery (svc9). */
 function appendRetiredSvcRedirects(redirects) {
   for (const seg of ['pl', 'en', 'ru', 'uk']) {
@@ -2611,6 +2628,7 @@ function writeVercelProjectJson(html) {
     );
   }
   // Retired / legacy URLs first so /svc10 and old blog paths never hit SPA/orphan HTML.
+  appendRemovedSvc9PhotoRedirects(redirects);
   appendRetiredSvcRedirects(redirects);
   appendLegacyBlogPostPathRedirects(redirects, html);
   appendRetiredBlogRedirects(redirects);
